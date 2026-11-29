@@ -1,365 +1,25 @@
 {
- "genere": "2026-11-28T06:34:20+00:00",
- "jour": "2026-11-28",
+ "genere": "2026-11-29T14:31:25+00:00",
+ "jour": "2026-11-29",
  "api_ok": true,
- "total": 336,
+ "total": 330,
  "par_tarif": {
-  "gratuit": 184,
+  "gratuit": 178,
   "gratuit_sous_condition": 10,
   "payant": 142,
   "inconnu": 0
  },
  "nouvelles": [
-  "qfap-123185",
-  "qfap-123186",
-  "qfap-123182"
+  "qfap-127851",
+  "qfap-128052",
+  "qfap-128369",
+  "qfap-128523",
+  "qfap-128083",
+  "qfap-128485",
+  "qfap-128513"
  ],
  "avec_affluence": 63,
  "expositions": [
-  {
-   "id": "qfap-115627",
-   "titre": "Exposition \"Chaussez vos bottes\" avec Chloé du Colombier",
-   "resume": "à l'occasion de l'automne de la science consacrée au thème de la nature, une exposition originale concoctée par l'artiste",
-   "debut": "2026-10-01",
-   "fin": "2026-11-28",
-   "horaires": "Du jeudi 01 octobre 2026 au samedi 28 novembre 2026 :",
-   "lieu": "Bibliothèque Jacqueline Dreyfus-Weill",
-   "adresse": "6 rue Fessart, 75019 Paris",
-   "lat": 48.876269,
-   "lon": 2.388184,
-   "thematiques": [
-    "Sciences & nature"
-   ],
-   "tarif": {
-    "type": "gratuit",
-    "detail": "accès libre aux horaires d'ouverture de la bibliothèque ; Vernissage le jeudi 29 octobre à 18h",
-    "prix_min": 0
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/07/04/huge-29097430223cc21a4efb1ed38e04e999.jpg",
-   "lien": "https://www.paris.fr/evenements/exposition-chaussez-vos-bottes-avec-chloe-du-colombier-115627",
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-11-03"
-  },
-  {
-   "id": "qfap-127183",
-   "titre": "Exposition Herbiers et herbe & Herbiers d'écluses",
-   "resume": "Comme chaque année, les enfants du 18e exposent le patrimoine végétal de l’arrondissement.",
-   "debut": "2026-11-04",
-   "fin": "2026-11-28",
-   "horaires": "Du mercredi 04 novembre 2026 au samedi 28 novembre 2026 :",
-   "lieu": "Centre Paris Anim' Jean-Michel Martial",
-   "adresse": "9, rue Tchaïkovski, 75018 Paris",
-   "lat": 48.894165,
-   "lon": 2.364585,
-   "thematiques": [
-    "Histoire & patrimoine",
-    "Sciences & nature",
-    "Jeunesse"
-   ],
-   "tarif": {
-    "type": "gratuit",
-    "prix_min": 0
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/05/huge-e51f92f7642b396a23684c4202ea420c.jpg",
-   "lien": "https://www.paris.fr/evenements/exposition-herbiers-et-herbe-herbiers-d-ecluses-127183",
-   "accessible": true,
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-11-07"
-  },
-  {
-   "id": "qfap-125777",
-   "titre": "Exposition « Ma chanson ne sera qu’un silence » | Avec l'association Solenciel",
-   "resume": "Un projet photographique sur les parcours de reconstruction de personnes victimes de la prostitution, réalisé par Steve Fiehl, à découvrir du 4 au 28 novembre, en écho à la Journée de lutte contre les violences faites aux femmes. Avec la Maison des réfugiés.",
-   "debut": "2026-11-04",
-   "fin": "2026-11-28",
-   "horaires": "Du mercredi 04 novembre 2026 au samedi 28 novembre 2026 :",
-   "lieu": "Médiathèque James Baldwin",
-   "adresse": "10 Bis rue Henri Ribière, 75019 Paris",
-   "lat": 48.876568,
-   "lon": 2.395622,
-   "thematiques": [
-    "Photographie"
-   ],
-   "tarif": {
-    "type": "gratuit",
-    "detail": "Entrée libre",
-    "prix_min": 0
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/10/09/huge-c31020970c77fc72244def3b7f801ff7.png",
-   "lien": "https://www.paris.fr/evenements/exposition-ma-chanson-ne-sera-qu-un-silence-avec-l-association-solenciel-125777",
-   "accessible": true,
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-11-03"
-  },
-  {
-   "id": "qfap-127644",
-   "titre": "Exposition Âmes insulaires : Les îles par l'artiste Marielle Durand",
-   "resume": "De la Nouvelle-Calédonie au Cap Vert en passant par Lanzarote, la Galice, le Cap Vert, La Réunion représentées dans une centaine d'œuvres à L'Ephémère Galerie dans le 5ème arrondissement à Paris.",
-   "debut": "2026-11-19",
-   "fin": "2026-11-28",
-   "horaires": "Du jeudi 19 novembre 2026 au samedi 28 novembre 2026 : samedi de 11h30 à 18h30 lundi, mardi, mercredi, jeudi, vendredi de 15h00 à 18h30",
-   "lieu": "L'Ephémère Galerie",
-   "adresse": "12 rue Saint Victor, 75005 Paris",
-   "lat": 48.8481899811179,
-   "lon": 2.35127102693136,
-   "thematiques": [
-    "Art contemporain",
-    "Beaux-arts"
-   ],
-   "tarif": {
-    "type": "gratuit",
-    "detail": "Vernissage le 19/11 de 17h30 à 20h",
-    "prix_min": 0,
-    "billetterie": "https://www.comptoirdesvoyages.fr/blog-voyage/ici-et-ailleurs/exposition-ames-insulaires"
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/17/huge-dea4338ae56f18246e4cc54d0a6a75ae.jpg",
-   "lien": "https://www.paris.fr/evenements/exposition-ames-insulaires-les-iles-par-l-artiste-marielle-durand-127644",
-   "accessible": true,
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-11-18"
-  },
-  {
-   "id": "sel-photosaintgermain-2026",
-   "titre": "Festival PhotoSaintGermain 2026",
-   "resume": "Parcours d'expositions photo dans les galeries, librairies et institutions de Saint-Germain-des-Prés.",
-   "debut": "2026-11-05",
-   "fin": "2026-11-28",
-   "lieu": "Quartier Saint-Germain-des-Prés (plusieurs lieux)",
-   "adresse": "Saint-Germain-des-Prés, 75006 Paris",
-   "lat": 48.8539,
-   "lon": 2.3338,
-   "thematiques": [
-    "Photographie"
-   ],
-   "tarif": {
-    "type": "gratuit",
-    "prix_min": 0,
-    "detail": "Expositions en accès libre"
-   },
-   "source": "Sélection manuelle",
-   "vu_le": "2026-11-03"
-  },
-  {
-   "id": "qfap-127568",
-   "titre": "L\\'ANGLE MORT",
-   "resume": "Une exposition collective sur la place des hommes dans la lutte contre les violences sexistes et sexuelles, au profit de la Maison des Femmes Restart.",
-   "debut": "2026-11-24",
-   "fin": "2026-11-28",
-   "horaires": "Du mardi 24 novembre 2026 au samedi 28 novembre 2026 : samedi de 10h00 à 16h00 vendredi de 10h00 à 23h00 mercredi, jeudi de 17h00 à 21h00 mardi de 18h00 à 22h00",
-   "lieu": "la Rotonde Stalingrad",
-   "adresse": "place de la bataille stalingrad, 75019 Paris",
-   "lat": 48.8831861879156,
-   "lon": 2.36950645923004,
-   "thematiques": [
-    "Art contemporain"
-   ],
-   "tarif": {
-    "type": "gratuit",
-    "prix_min": 0
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/13/huge-29b75c1ec2c5a4caa2e30179c4e40b7d.png",
-   "lien": "https://www.paris.fr/evenements/l-angle-mort-127568",
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-11-17"
-  },
-  {
-   "id": "qfap-123366",
-   "titre": "Nocturne festive avec Élysée Moon",
-   "resume": "Pour cette nocturne spéciale, le Musée du Luxembourg invite Élysée Moon, drag queen, chanteuse lyrique et guide-conférencière, à une série d’interventions performées au fil de la soirée.",
-   "debut": "2026-11-28",
-   "fin": "2026-11-28",
-   "horaires": "Le samedi 28 novembre 2026 de 19h30 à 23h00",
-   "lieu": "Musée du Luxembourg",
-   "adresse": "19, rue de Vaugirard, 75006 Paris",
-   "lat": 48.84889100159,
-   "lon": 2.33407396000533,
-   "thematiques": [
-    "Autres"
-   ],
-   "tarif": {
-    "type": "gratuit",
-    "detail": "Entrée libre et gratuite, sans réservation, dans la limite des places disponibles.",
-    "prix_min": 0,
-    "billetterie": "https://museeduluxembourg.fr/fr/agenda/evenement/nocturne-festive-avec-elysee-moon"
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/09/08/huge-a0f4a3183a9dc6b6656eec26c04eca97.jpg",
-   "lien": "https://www.paris.fr/evenements/nocturne-festive-avec-elysee-moon-123366",
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-11-03"
-  },
-  {
-   "id": "qfap-127135",
-   "titre": "Park Chan-wook : Quand l’horloger immobilise le temps",
-   "resume": "Pour le public international, Park Chan-wook évoque une virtuosité cinématographique flamboyante et des récits baroques traversés par une violence stylisée. Pourtant, la photographie révèle une autre facette de son génie créatif : un espace de liberté où le cinéaste s’affranchit des contraintes du scénario et du tournage.",
-   "debut": "2026-10-30",
-   "fin": "2026-11-28",
-   "horaires": "Du vendredi 30 octobre 2026 au samedi 28 novembre 2026 : mardi, mercredi, jeudi, vendredi, samedi de 11h00 à 18h00",
-   "lieu": "Galerie VU’",
-   "adresse": "60, avenue de Saxe, 75015 Paris",
-   "lat": 48.8463320065505,
-   "lon": 2.31270203474568,
-   "thematiques": [
-    "Photographie",
-    "Sciences & nature"
-   ],
-   "tarif": {
-    "type": "gratuit",
-    "prix_min": 0,
-    "billetterie": "https://galerievu.com/fat-event/park-chan-wook/#prev"
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/05/huge-5eddef66c9cb1a6d8e3ec4e5240bb72d.jpg",
-   "lien": "https://www.paris.fr/evenements/park-chan-wook-quand-l-horloger-immobilise-le-temps-127135",
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-11-06"
-  },
-  {
-   "id": "qfap-126350",
-   "titre": "Plats de fêtes : la part dessinée",
-   "resume": "Exposition dans le cadre de Ici et Ailleurs : Histoires de cuisine",
-   "debut": "2026-11-03",
-   "fin": "2026-11-28",
-   "horaires": "Du mardi 03 novembre 2026 au samedi 28 novembre 2026 :",
-   "lieu": "Bibliothèque Goutte d'Or",
-   "adresse": "2-4 rue Fleury, 75018 Paris",
-   "lat": 48.884463,
-   "lon": 2.354142,
-   "thematiques": [
-    "Beaux-arts",
-    "Histoire & patrimoine"
-   ],
-   "tarif": {
-    "type": "gratuit",
-    "detail": "Entrée libre et gratuite",
-    "prix_min": 0
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/10/20/huge-593a730d62f535a26f25f927d244648d.jpg",
-   "lien": "https://www.paris.fr/evenements/plates-de-fetes-la-part-dessinee-126350",
-   "accessible": true,
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-11-03"
-  },
-  {
-   "id": "qfap-126828",
-   "titre": "SATURATION(S), une exposition photo à Tendance 19",
-   "resume": "Jusqu’au 28 novembre, découvrez à Tendance 19 les photographies de Kimma Chou : un regard intime sur le burn-out, où les couleurs du monde font écho à la saturation intérieure.",
-   "debut": "2026-10-24",
-   "fin": "2026-11-28",
-   "horaires": "Du samedi 24 octobre 2026 au samedi 28 novembre 2026 :",
-   "lieu": "Tendance 19",
-   "adresse": "143 rue de Crimée, 75019 Paris",
-   "lat": 48.8870189799401,
-   "lon": 2.38083601108792,
-   "thematiques": [
-    "Photographie",
-    "Société & monde"
-   ],
-   "tarif": {
-    "type": "gratuit",
-    "prix_min": 0
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/10/29/huge-2ca89ed7c7099c2b8c9b38569bceeec0.png",
-   "lien": "https://www.paris.fr/evenements/saturation-s-une-exposition-photo-a-tendance-19-126828",
-   "accessible": true,
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-11-03"
-  },
-  {
-   "id": "qfap-127439",
-   "titre": "TitreBiennale de Dakar 2026 – OFF à Paris : ENSEMBLE’, 30 ans de peinture de Babacar Badiane",
-   "resume": "Découvrez l’univers de Babacar Badiane à travers ENSEMBLE’, une exposition présentée à Paris dans le cadre du OFF de la Biennale de Dakar 2026.",
-   "debut": "2026-11-19",
-   "fin": "2026-11-28",
-   "horaires": "Du jeudi 19 novembre 2026 au lundi 30 novembre 2026 : samedi de 13h30 à 17h00 jeudi, vendredi de 14h30 à 18h00 mardi de 15h00 à 18h00",
-   "lieu": "Commune D'Aligre / Maison des ensembles",
-   "adresse": "3-5 rue d'Aligre, 75012 Paris",
-   "lat": 48.856578,
-   "lon": 2.351828,
-   "thematiques": [
-    "Art contemporain",
-    "Beaux-arts"
-   ],
-   "tarif": {
-    "type": "gratuit",
-    "prix_min": 0
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/12/huge-d181107cb2480388facadf0a37c162a9.jpg",
-   "lien": "https://www.paris.fr/evenements/titre-ensemble-30-ans-de-peinture-de-babacar-badiane-au-coeur-du-off-de-dakar-a-paris-127439",
-   "accessible": true,
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-11-17"
-  },
-  {
-   "id": "qfap-126362",
-   "titre": "« Des aveugles. La collection photographique de l’INJA »",
-   "resume": "En 2026, la photographie célèbre le bicentenaire de ses premières expérimentations. À cette occasion, l’Institut National des Jeunes Aveugles (INJA-Louis Braille) ouvre pour la première fois au public sa collection photographique et propose, du 5 au 28 novembre 2026, l’exposition « Des aveugles. La collection photographique de l’INJA ».",
-   "debut": "2026-11-05",
-   "fin": "2026-11-28",
-   "horaires": "Du jeudi 05 novembre 2026 au samedi 28 novembre 2026 :",
-   "lieu": "Inja Louise Braille",
-   "adresse": "56, boulevard des Invalides, 75007 Paris",
-   "lat": 48.847458995342,
-   "lon": 2.3159340127911,
-   "thematiques": [
-    "Photographie"
-   ],
-   "tarif": {
-    "type": "gratuit",
-    "prix_min": 0,
-    "billetterie": "https://injalouisbraille.fr/Default/actualites.aspx"
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/10/21/huge-aef78829c027f16aff66d51e516142e5.png",
-   "lien": "https://www.paris.fr/evenements/des-aveugles-la-collection-photographique-de-l-inja-126362",
-   "accessible": true,
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-11-03"
-  },
-  {
-   "id": "qfap-126689",
-   "titre": "« Souvenirs en couleurs » une exposition de Sandrine Surendar Kumar",
-   "resume": "Du 2 au 28 novembre 2026, venez découvrir, sur les murs du centre Paris Anim' Richard Wright, le travail de peinture de cette jeune artiste autodidacte.",
-   "debut": "2026-11-02",
-   "fin": "2026-11-28",
-   "horaires": "Du lundi 02 novembre 2026 au samedi 28 novembre 2026 :",
-   "lieu": "Centre Paris Anim' Richard Wright",
-   "adresse": "76 bis rue de Rennes, 75006 Paris",
-   "lat": 48.850982,
-   "lon": 2.330376,
-   "thematiques": [
-    "Beaux-arts"
-   ],
-   "tarif": {
-    "type": "gratuit",
-    "detail": "Visite de l'exposition aux heures d'ouverture du centre.",
-    "prix_min": 0
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/10/28/huge-79d1af02a503dd52aaa7ab1a24def288.jpeg",
-   "lien": "https://www.paris.fr/evenements/souvenirs-en-couleurs-une-exposition-de-sandrine-surendar-kumar-126689",
-   "accessible": true,
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-11-03"
-  },
-  {
-   "id": "qfap-127499",
-   "titre": "Âmes insulaires",
-   "resume": "À travers ses aquarelles, Marielle Durand saisit la diversité des paysages insulaires et la vie qui les anime.",
-   "debut": "2026-11-19",
-   "fin": "2026-11-28",
-   "horaires": "Du vendredi 20 novembre 2026 au samedi 28 novembre 2026 : samedi de 11h30 à 18h30 lundi, mardi, mercredi, jeudi, vendredi de 15h30 à 18h30",
-   "thematiques": [
-    "Art contemporain",
-    "Beaux-arts",
-    "Architecture & ville"
-   ],
-   "tarif": {
-    "type": "gratuit",
-    "prix_min": 0,
-    "billetterie": "https://www.comptoirdesvoyages.fr/blog-voyage/ici-et-ailleurs/exposition-ames-insulaires"
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/13/huge-b66104aef3a28f60185449ef02e4f902.jpg",
-   "lien": "https://www.paris.fr/evenements/ames-insulaires-127499",
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-11-14"
-  },
   {
    "id": "qfap-123369",
    "titre": "EXPOSITION Envisage au FIAP Paris",
@@ -682,6 +342,32 @@
    "vu_le": "2026-11-03"
   },
   {
+   "id": "qfap-126350",
+   "titre": "Plats de fêtes : la part dessinée",
+   "resume": "Exposition dans le cadre de Ici et Ailleurs : Histoires de cuisine",
+   "debut": "2026-11-03",
+   "fin": "2026-12-02",
+   "horaires": "Du mardi 03 novembre 2026 au mercredi 02 décembre 2026 :",
+   "lieu": "Bibliothèque Goutte d'Or",
+   "adresse": "2-4 rue Fleury, 75018 Paris",
+   "lat": 48.884463,
+   "lon": 2.354142,
+   "thematiques": [
+    "Beaux-arts",
+    "Histoire & patrimoine"
+   ],
+   "tarif": {
+    "type": "gratuit",
+    "detail": "Entrée libre et gratuite",
+    "prix_min": 0
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/10/20/huge-593a730d62f535a26f25f927d244648d.jpg",
+   "lien": "https://www.paris.fr/evenements/plates-de-fetes-la-part-dessinee-126350",
+   "accessible": true,
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-11-03"
+  },
+  {
    "id": "qfap-127621",
    "titre": "« Métamorphoses, le cabaret ! », une soirée performance gratuite à la Galerie du 19M",
    "resume": "À l’occasion de la dernière nocturne de l’exposition « Métamorphoses, les chapeaux de Maison Michel », la Galerie du 19M accueille une soirée cabaret, clin d’œil aux nombreuses coiffes réalisées par la Maison d’art pour les plus grands cabarets parisiens.",
@@ -815,7 +501,7 @@
    "resume": "Une sortie au musée et un atelier collage organisé par le CPA Mado Robin",
    "debut": "2026-11-28",
    "fin": "2026-12-05",
-   "horaires": "Le samedi 05 décembre 2026 de 14h00 à 15h30 Le samedi 28 novembre 2026 de 12h45 à 15h45",
+   "horaires": "Le samedi 05 décembre 2026 de 14h00 à 15h30",
    "lieu": "Centre Paris Anim’ Mado Robin",
    "adresse": "84 rue Mstislav Rostropovitch, 75017 Paris",
    "lat": 48.891928,
@@ -2616,7 +2302,7 @@
    "resume": "Une visite guidée en famille, à la découverte de la nouvelle exposition temporaire du musée Bourdelle",
    "debut": "2026-10-14",
    "fin": "2026-12-24",
-   "horaires": "Le jeudi 24 décembre 2026 de 15h00 à 16h30 Le mercredi 23 décembre 2026 de 16h00 à 17h30 Le mercredi 16 décembre 2026 de 16h00 à 17h30 Le mercredi 02 décembre 2026 de 16h00 à 17h30 Le samedi 28 novembre 2026 de 16h00 à 17h30",
+   "horaires": "Le jeudi 24 décembre 2026 de 15h00 à 16h30 Le mercredi 23 décembre 2026 de 16h00 à 17h30 Le mercredi 16 décembre 2026 de 16h00 à 17h30 Le mercredi 02 décembre 2026 de 16h00 à 17h30",
    "lieu": "Musée Bourdelle",
    "adresse": "18, rue Antoine Bourdelle, 75015 Paris",
    "lat": 48.842975,
@@ -4910,6 +4596,32 @@
    "vu_le": "2026-11-03"
   },
   {
+   "id": "qfap-128083",
+   "titre": "Moments d'enfance, découverte sensorielle avec le Louvre",
+   "resume": "Depuis 1793, le musée du Louvre conserve et expose une importante collection d’œuvres d’art. Aujourd’hui, il accueille plus de 9 millions de visiteurs par an qui viennent y admirer plus de 30 000 œuvres. Le musée développe aussi des actions afin d’aller à la rencontre des publics.",
+   "debut": "2027-01-19",
+   "fin": "2027-01-19",
+   "horaires": "Le mardi 19 janvier 2027 de 14h30 à 16h00",
+   "lieu": "Médiathèque Marguerite Duras",
+   "adresse": "115, rue de Bagnolet, 75020 Paris",
+   "lat": 48.859839,
+   "lon": 2.403227,
+   "thematiques": [
+    "Autres"
+   ],
+   "tarif": {
+    "type": "gratuit",
+    "detail": "réservation au 01.55.25.49.10 ou mediatheque.marguerite-duras@paris.fr",
+    "prix_min": 0,
+    "reservation": true
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/11/24/huge-51ffa9bfa4400b23e7e84be8849f7025.jpg",
+   "lien": "https://www.paris.fr/evenements/moments-d-enfance-decouverte-sensorielle-avec-le-louvre-128083",
+   "accessible": true,
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-11-29"
+  },
+  {
    "id": "qfap-125069",
    "titre": "« Qui habite ici ? », une exposition sur le pont Saint-Ange",
    "resume": "À partir du 24 octobre 2026, le Fonds d'art contemporain – Paris Collections investit le pont Saint-Ange avec « Qui habite ici ? », une exposition photographique en plein air, gratuite et accessible à toutes et tous.",
@@ -6321,6 +6033,30 @@
    "vu_le": "2026-11-03"
   },
   {
+   "id": "qfap-127851",
+   "titre": "Ròt-Bò-Krik : l'exposition",
+   "resume": "Dans le cadre du Festival de la Voix des Indés, la bibliothèque Václav Havel célèbre la maison d’édition « indépendante, polyphonique, joyeuse et baroque » Ròt-Bò-Krik, en exposant l’important travail graphique de son équipe.",
+   "debut": "2027-01-15",
+   "fin": "2027-02-16",
+   "horaires": "Du vendredi 15 janvier 2027 au mardi 16 février 2027 :",
+   "lieu": "Bibliothèque Václav Havel",
+   "adresse": "26 esplanade Nathalie Sarraute, 75018 Paris",
+   "lat": 48.889075,
+   "lon": 2.363,
+   "thematiques": [
+    "Autres"
+   ],
+   "tarif": {
+    "type": "gratuit",
+    "prix_min": 0
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/11/20/huge-36712878ac583330ab58b3ad352c98a7.jpg",
+   "lien": "https://www.paris.fr/evenements/rot-bo-krik-l-exposition-127851",
+   "accessible": true,
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-11-29"
+  },
+  {
    "id": "qfap-127552",
    "titre": "Dessinez, gravez, encrez, imprimez ! Atelier de linogravure",
    "resume": "Initiez-vous étape par étape, à la technique de la linogravure et repartez avec votre impression originale !",
@@ -6656,6 +6392,32 @@
    }
   },
   {
+   "id": "qfap-128369",
+   "titre": "Livres d'artistes : un panorama de la collection de la médiathèque Marguerite Duras",
+   "resume": "Exposition – Salon du livre d’artiste – Ateliers - Animations – Visites",
+   "debut": "2027-01-09",
+   "fin": "2027-02-25",
+   "horaires": "Du samedi 09 janvier 2027 au jeudi 25 février 2027 :",
+   "lieu": "Médiathèque Marguerite Duras",
+   "adresse": "115, rue de Bagnolet, 75020 Paris",
+   "lat": 48.859839,
+   "lon": 2.403227,
+   "thematiques": [
+    "Art contemporain"
+   ],
+   "tarif": {
+    "type": "gratuit",
+    "detail": "Inscription pour les ateliers au 01.55.25.49.10 ou mediatheque.marguerite-duras@paris.fr",
+    "prix_min": 0,
+    "reservation": true
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/11/28/huge-f73691ce5f2c5f0cb9287275d8053f85.png",
+   "lien": "https://www.paris.fr/evenements/livres-d-artistes-un-panorama-de-la-collection-de-la-mediatheque-marguerite-duras-128369",
+   "accessible": true,
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-11-29"
+  },
+  {
    "id": "qfap-123864",
    "titre": "L’Université Paris Cité dévoile l’exposition « La couleur de nos métiers » à travers l’objectif du photographe Pascal Maitre",
    "resume": "À partir du 14 septembre 2026, le Grand hall et les grilles du site Odéon (Paris 6e) accueillent l’exposition photographique « La couleur de nos métiers », signée par le photojournaliste de renom Pascal Maitre.",
@@ -6757,6 +6519,29 @@
    "vu_le": "2026-11-03"
   },
   {
+   "id": "qfap-128523",
+   "titre": "La Voix des Indés : Exposition La Meute à la Bibliothèque Aimé Césaire",
+   "resume": "Exposition et présentation de la toute jeune maison d'édition spécialisée dans l'édition d'ouvrage féministe",
+   "debut": "2027-01-12",
+   "fin": "2027-02-27",
+   "horaires": "Du mardi 12 janvier 2027 au samedi 27 février 2027 :",
+   "lieu": "Bibliothèque Aimé Césaire",
+   "adresse": "5 rue de Ridder, 75014 Paris",
+   "lat": 48.8312310021516,
+   "lon": 2.31166200819968,
+   "thematiques": [
+    "Société & monde"
+   ],
+   "tarif": {
+    "type": "gratuit",
+    "prix_min": 0
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/11/28/huge-3a1b50e5939b875d08fdcb20dacc7e0e.jpg",
+   "lien": "https://www.paris.fr/evenements/la-voix-des-indes-exposition-la-meute-a-la-bibliotheque-aime-cesaire-128523",
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-11-29"
+  },
+  {
    "id": "qfap-127131",
    "titre": "Marek Piasecki. A Friday Person",
    "resume": "Marek Piasecki est né un samedi, le 23 février 1935.",
@@ -6812,7 +6597,7 @@
    "resume": "Inspirez vous de l’univers de Zadkine pour créer votre propre planche dessinée.",
    "debut": "2026-11-28",
    "fin": "2027-02-28",
-   "horaires": "Le dimanche 28 février 2027 de 14h30 à 16h30 Le samedi 23 janvier 2027 de 14h30 à 16h30 Le vendredi 18 décembre 2026 de 11h00 à 13h00 Le samedi 28 novembre 2026 de 14h30 à 16h30",
+   "horaires": "Le dimanche 28 février 2027 de 14h30 à 16h30 Le samedi 23 janvier 2027 de 14h30 à 16h30 Le vendredi 18 décembre 2026 de 11h00 à 13h00",
    "lieu": "Musée Zadkine",
    "adresse": "100 bis, rue d'Assas, 75006 Paris",
    "lat": 48.843099,
@@ -6840,6 +6625,30 @@
     "score": 4.687,
     "source": "Fréquentation des Musées de France (ministère de la Culture, data.gouv.fr)"
    }
+  },
+  {
+   "id": "qfap-128513",
+   "titre": "Exposition participative \"la matière de nos rêves\" : appel à contribution",
+   "resume": "Participez à la prochaine exposition de la médiathèque !",
+   "debut": "2027-01-05",
+   "fin": "2027-02-28",
+   "horaires": "Du mardi 05 janvier 2027 au dimanche 28 février 2027 :",
+   "lieu": "Médiathèque Marguerite Yourcenar",
+   "adresse": "41, rue d'Alleray, 75015 Paris",
+   "lat": 48.836807,
+   "lon": 2.303481,
+   "thematiques": [
+    "Autres"
+   ],
+   "tarif": {
+    "type": "gratuit",
+    "prix_min": 0
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/11/28/huge-5b8de78394b86db40679aaddcdf15181.jpg",
+   "lien": "https://www.paris.fr/evenements/exposition-participative-la-matiere-de-nos-reves-appel-a-contribution-128513",
+   "accessible": true,
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-11-29"
   },
   {
    "id": "qfap-117950",
@@ -6909,7 +6718,7 @@
    "resume": "Inspirez vous de l’univers de Zadkine pour créer votre propre planche dessinée.",
    "debut": "2026-11-28",
    "fin": "2027-02-28",
-   "horaires": "Le dimanche 28 février 2027 de 11h00 à 13h00 Le mercredi 17 février 2027 de 10h30 à 12h30 Le mardi 16 février 2027 de 10h30 à 12h30 Le mercredi 03 février 2027 de 14h30 à 16h30 Le samedi 23 janvier 2027 de 11h00 à 13h00 Le samedi 28 novembre 2026 de 11h00 à 13h00 Le mercredi 06 janvier 2027 de 14h30",
+   "horaires": "Le dimanche 28 février 2027 de 11h00 à 13h00 Le mercredi 17 février 2027 de 10h30 à 12h30 Le mardi 16 février 2027 de 10h30 à 12h30 Le mercredi 03 février 2027 de 14h30 à 16h30 Le samedi 23 janvier 2027 de 11h00 à 13h00 Le mercredi 06 janvier 2027 de 14h30 à 16h30 Le mercredi 30 décembre 2026 de 14h",
    "lieu": "Musée Zadkine",
    "adresse": "100 bis, rue d'Assas, 75006 Paris",
    "lat": 48.843099,
@@ -7408,6 +7217,33 @@
    "vu_le": "2026-11-03"
   },
   {
+   "id": "qfap-128485",
+   "titre": "Voyages en Algérie(s) : une exposition de Claire et Reno Marca",
+   "resume": "Une exposition d'œuvres et de travaux de Claire et Réno Marca, voyageurs, carnettistes, auteure et dessinateur à la rencontre de l'Algérie et de ses visages.",
+   "debut": "2027-02-04",
+   "fin": "2027-04-03",
+   "horaires": "Le samedi 03 avril 2027 de à Le jeudi 04 février 2027 de à",
+   "lieu": "Bibliothèque du tourisme et des voyages - Germaine Tillion (BTV)",
+   "adresse": "6 rue du Commandant Schloesing, 75016 Paris",
+   "lat": 48.861836,
+   "lon": 2.284271,
+   "thematiques": [
+    "Photographie",
+    "Beaux-arts",
+    "Société & monde"
+   ],
+   "tarif": {
+    "type": "gratuit",
+    "detail": "En accès libre à l'espace exposition de la Bibliothèque Germaine Tillion",
+    "prix_min": 0
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/11/27/huge-c4b676f2eb45c7b67df4e88d0e32a2a2.jpg",
+   "lien": "https://www.paris.fr/evenements/voyages-en-algerie-s-une-exposition-de-claire-et-reno-marca-128485",
+   "accessible": true,
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-11-29"
+  },
+  {
    "id": "qfap-117960",
    "titre": "L'appel des profondeurs. Une aventure sous les mers de l'Antiquité à nos jours",
    "resume": "À Paris, l’exposition « L’appel des profondeurs. Une aventure sous les mers de l’Antiquité à nos jours » du 14 octobre 2026 au 4 avril 2027 constitue le point d’orgue du cycle « L'appel des profondeurs ». Elle explore, à travers près de 280 œuvres, la fascination humaine pour les abysses, entre sciences, imaginaires et conquête des profondeurs.",
@@ -7786,6 +7622,33 @@
    "lien": "https://www.paris.fr/evenements/toutes-les-expositions-gratuites-de-la-ville-91521",
    "source": "Que faire à Paris (Open Data Ville de Paris)",
    "vu_le": "2026-11-03"
+  },
+  {
+   "id": "qfap-128052",
+   "titre": "Exposition « Photographier la scène »",
+   "resume": "Dans le cadre de l'année du bicentenaire de la photographie, cette exposition propose un parcours historique dans la photographie de spectacle du 19e au 20e siècle. Présentant des pièces rarement exposées issues des collections de l’Association de la régie théâtrale et de fonds récemment acquis par la BHVP, elle met en lumière les questions techniques et esthétiques qui conditionnent ce genre phot",
+   "debut": "2027-01-21",
+   "fin": "2027-05-01",
+   "horaires": "Du jeudi 21 janvier 2027 au samedi 01 mai 2027 :",
+   "lieu": "Bibliothèque historique de la Ville de Paris (BHVP)",
+   "adresse": "24 rue Pavée, 75004 Paris",
+   "lat": 48.857065,
+   "lon": 2.361696,
+   "thematiques": [
+    "Photographie",
+    "Histoire & patrimoine"
+   ],
+   "tarif": {
+    "type": "gratuit",
+    "detail": "Réserver",
+    "prix_min": 0,
+    "reservation": true
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/11/28/huge-a60e1f6200b29c0aeea80980e1b1c447.png",
+   "lien": "https://www.paris.fr/evenements/exposition-photographier-la-scene-128052",
+   "accessible": true,
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-11-29"
   },
   {
    "id": "qfap-127375",
