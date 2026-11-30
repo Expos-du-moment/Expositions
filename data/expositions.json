@@ -1,181 +1,25 @@
 {
- "genere": "2026-11-29T14:31:25+00:00",
- "jour": "2026-11-29",
+ "genere": "2026-11-30T17:23:32+00:00",
+ "jour": "2026-11-30",
  "api_ok": true,
- "total": 330,
+ "total": 331,
  "par_tarif": {
-  "gratuit": 178,
-  "gratuit_sous_condition": 10,
-  "payant": 142,
+  "gratuit": 181,
+  "gratuit_sous_condition": 9,
+  "payant": 141,
   "inconnu": 0
  },
  "nouvelles": [
-  "qfap-127851",
-  "qfap-128052",
-  "qfap-128369",
-  "qfap-128523",
-  "qfap-128083",
-  "qfap-128485",
-  "qfap-128513"
+  "qfap-128544",
+  "qfap-128517",
+  "qfap-128581",
+  "qfap-128452",
+  "qfap-128582",
+  "qfap-128330",
+  "qfap-128593"
  ],
- "avec_affluence": 63,
+ "avec_affluence": 64,
  "expositions": [
-  {
-   "id": "qfap-123369",
-   "titre": "EXPOSITION Envisage au FIAP Paris",
-   "resume": "Vous êtes chaleureusement invité(e) au vernissage de l’exposition \"Envisage\" de Kati Béal",
-   "debut": "2026-10-01",
-   "fin": "2026-11-29",
-   "horaires": "Du jeudi 01 octobre 2026 au dimanche 29 novembre 2026 :",
-   "lieu": "FIAP Paris",
-   "adresse": "30 Rue Cabanis, 75014 Paris",
-   "lat": 48.8304029958464,
-   "lon": 2.33815301318566,
-   "thematiques": [
-    "Beaux-arts"
-   ],
-   "tarif": {
-    "type": "gratuit_sous_condition",
-    "prix_min": 0,
-    "reservation": true,
-    "billetterie": "https://shotgun.live/fr/events/exposition-envisage"
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/09/08/huge-febc582f207473a4876f3427c03de5f1.jpg",
-   "lien": "https://www.paris.fr/evenements/exposition-envisage-au-fiap-paris-123369",
-   "accessible": true,
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-11-03"
-  },
-  {
-   "id": "qfap-127619",
-   "titre": "Exposition collective : UN UNIVERS AU RYTHME DE LA LAQUE",
-   "resume": "Du 23 au 29 novembre 2026, LooLooLook Gallery vous invite à découvrir une exposition collective consacrée à la peinture chinoise contemporaine à la laque. Entre tradition et expérimentation, les artistes révèlent toute la richesse de cette matière singulière, où se rencontrent mémoire, lumière, profondeur et gestes contemporains. Une invitation à découvrir un langage artistique qui traverse les si",
-   "debut": "2026-11-23",
-   "fin": "2026-11-29",
-   "horaires": "Du lundi 23 novembre 2026 au dimanche 29 novembre 2026 :",
-   "lieu": "LooLooLook Gallery",
-   "adresse": "12 rue de la Sourdière, 75001 Paris",
-   "lat": 48.8656550174885,
-   "lon": 2.33207202625093,
-   "thematiques": [
-    "Art contemporain",
-    "Beaux-arts",
-    "Histoire & patrimoine",
-    "Société & monde"
-   ],
-   "tarif": {
-    "type": "gratuit",
-    "prix_min": 0
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/16/huge-d00c92a51259b3da422eb912d49d168c.jpg",
-   "lien": "https://www.paris.fr/evenements/exposition-collective-un-univers-au-rythme-de-la-laque-127619",
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-11-17"
-  },
-  {
-   "id": "qfap-118327",
-   "titre": "Exposition d'œuvres sur carton et papier recyclé",
-   "resume": "Découvrez l’exposition « Envisage… » de Kati Béal au FIAP Paris, du 1er octobre au 29 novembre 2026.",
-   "debut": "2026-10-01",
-   "fin": "2026-11-29",
-   "horaires": "Du jeudi 01 octobre 2026 au dimanche 29 novembre 2026 :",
-   "lieu": "FIAP Paris",
-   "adresse": "30 rue cabanis, 75014 Paris",
-   "lat": 48.856578,
-   "lon": 2.351828,
-   "thematiques": [
-    "Autres"
-   ],
-   "tarif": {
-    "type": "gratuit",
-    "detail": "Vernissage sur inscription",
-    "prix_min": 0,
-    "reservation": true,
-    "billetterie": "https://shotgun.live/fr/venues/fiap-paris"
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/10/26/huge-2b3ed769c956603f068b51b05cbf5b48.jpg",
-   "lien": "https://www.paris.fr/evenements/exposition-d-oeuvres-sur-carton-et-papier-recycle-118327",
-   "accessible": true,
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-11-03"
-  },
-  {
-   "id": "qfap-126973",
-   "titre": "Exposition «Crépuscules» : la rencontre peinture / photo",
-   "resume": "Le crépuscule révélé par un peintre et un photographe.",
-   "debut": "2026-11-21",
-   "fin": "2026-11-29",
-   "horaires": "Du samedi 21 novembre 2026 au dimanche 29 novembre 2026 : lundi, mardi, mercredi, jeudi, vendredi, samedi, dimanche de 15h00 à 19h00",
-   "lieu": "Atelier des Cascades",
-   "adresse": "82 rue des Cascades, 75019 Paris",
-   "lat": 48.8727660145949,
-   "lon": 2.38979701995373,
-   "thematiques": [
-    "Photographie",
-    "Beaux-arts"
-   ],
-   "tarif": {
-    "type": "gratuit",
-    "prix_min": 0
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/02/huge-608bd52e52d17681b20d8048c3e2b99f.jpg",
-   "lien": "https://www.paris.fr/evenements/exposition-crepuscules-la-rencontre-peinture-photo-126973",
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-11-03"
-  },
-  {
-   "id": "qfap-117998",
-   "titre": "Nanténé Traoré — pays des merveilles",
-   "resume": "Du 30 septembre au 29 novembre 2026, le MEP Studio accueille pays des merveilles, la première exposition monographique muséale de Nanténé Traoré. À travers une iconographie vivante de l’intime, son travail propose une méditation sur la mémoire, l'attachement et la disparition.",
-   "debut": "2026-09-30",
-   "fin": "2026-11-29",
-   "horaires": "Du mercredi 30 septembre 2026 au dimanche 29 novembre 2026 : jeudi de 11h00 à 21h45 mercredi, vendredi, samedi, dimanche de 11h00 à 19h45",
-   "lieu": "Maison Européenne de la Photographie",
-   "adresse": "5/7 rue de fourcy, 75004 Paris",
-   "lat": 48.85508,
-   "lon": 2.359244,
-   "thematiques": [
-    "Photographie",
-    "Histoire & patrimoine"
-   ],
-   "tarif": {
-    "type": "payant",
-    "detail": "De 0 à 13 euros.",
-    "prix_min": 13.0,
-    "reservation": true,
-    "billetterie": "https://www.mep-fr.org/event/nantene-traore-pays-des-merveilles/"
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/08/25/huge-624a6fa7b3caebf8438038678677ab48.jpeg",
-   "lien": "https://www.paris.fr/evenements/nantene-traore-pays-des-merveilles-117998",
-   "accessible": true,
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-11-03"
-  },
-  {
-   "id": "qfap-127194",
-   "titre": "Patrice & Françoise Huguier : la peinture face à la photo",
-   "resume": "À la galerie Le Bonheur est dans l’Instant, découvrez les peintures de Patrice Huguier avec, en regard, une sélection de photographies de mode de Françoise Huguier. Une exposition gratuite dans le 11e arrondissement de Paris.",
-   "debut": "2026-11-17",
-   "fin": "2026-11-29",
-   "horaires": "Du mardi 17 novembre 2026 au dimanche 29 novembre 2026 : lundi, mardi, mercredi, jeudi, vendredi, samedi, dimanche de 14h00 à 19h00",
-   "lieu": "Galerie Le bonheur est dans l'instant",
-   "adresse": "72 rue Amelot, 75011 Paris",
-   "lat": 48.8604219857885,
-   "lon": 2.36802796012165,
-   "thematiques": [
-    "Photographie",
-    "Beaux-arts",
-    "Design, mode & arts déco"
-   ],
-   "tarif": {
-    "type": "gratuit",
-    "prix_min": 0
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/06/huge-6126de3bbdc53d8487267e357287d36e.jpg",
-   "lien": "https://www.paris.fr/evenements/patrice-francoise-huguier-la-peinture-face-a-la-photo-127194",
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-11-10"
-  },
   {
    "id": "qfap-87076",
    "titre": "Découvrez l'expo photo « Nature sauvage à Paris »",
@@ -772,6 +616,40 @@
    "vu_le": "2026-11-04"
   },
   {
+   "id": "qfap-128452",
+   "titre": "«Ruy Blas» : concert et master classe pianoforte",
+   "resume": "En lien avec l'exposition « Ruy Blas », ce concert vous propose une exploration de l’imaginaire musical espagnol au XIXe siècle.",
+   "debut": "2026-12-02",
+   "fin": "2026-12-05",
+   "horaires": "Du mercredi 02 décembre 2026 au samedi 05 décembre 2026 : jeudi, samedi de 19h00 à 20h00 mercredi, jeudi de 10h00 à 12h00",
+   "lieu": "Maison de Victor Hugo",
+   "adresse": "6 place des Vosges, 75004 Paris",
+   "lat": 48.854821,
+   "lon": 2.366132,
+   "thematiques": [
+    "Histoire & patrimoine"
+   ],
+   "tarif": {
+    "type": "gratuit",
+    "prix_min": 0,
+    "reservation": true,
+    "billetterie": "https://framaforms.org/concert-a-la-maison-de-victor-hugo-ruy-blas-1794997910"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/11/27/huge-17a79c0af5e485ee2c5646e647e4f665.jpg",
+   "lien": "https://www.paris.fr/evenements/ruy-blas-concert-et-master-classe-pianoforte-128452",
+   "accessible": true,
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-11-30",
+   "affluence": {
+    "visiteurs": 100,
+    "annee": 2019,
+    "lieu": "maison de Victor Hugo",
+    "niveau": 0,
+    "score": 2.0,
+    "source": "Fréquentation des Musées de France (ministère de la Culture, data.gouv.fr)"
+   }
+  },
+  {
    "id": "qfap-127240",
    "titre": "Exposition « Mimi Cracra, c'est moi ! »",
    "resume": "Pour la première fois en galerie, une exposition-vente consacrée à l’oeuvre d’Agnès Rosenstiehl, la créatrice de l’iconique Mimi Cracra.",
@@ -847,6 +725,31 @@
    "lien": "https://www.paris.fr/evenements/griffe-ii-dandy-diwangkara-et-ysh-une-meme-fascination-pour-le-monde-animal-126908",
    "source": "Que faire à Paris (Open Data Ville de Paris)",
    "vu_le": "2026-11-03"
+  },
+  {
+   "id": "qfap-128517",
+   "titre": "Grigri · Flash Store les 2 - 6 Décembre · Artisanat et Voyages à Paris 11e",
+   "resume": "Grigri pose ses valises à Oberkampf : 5 jours, 30 artisans, 5 pays, pour un flash store d'objets faits main introuvables ailleurs.",
+   "debut": "2026-12-02",
+   "fin": "2026-12-06",
+   "horaires": "Du mercredi 02 décembre 2026 au dimanche 06 décembre 2026 : mercredi de 15h00 à 20h00 jeudi, vendredi, samedi, dimanche de 11h00 à 20h00",
+   "lieu": "Le Petit Prieuré",
+   "adresse": "5 rue du Grand Prieuré, 75011 Paris",
+   "lat": 48.8648819964681,
+   "lon": 2.36906102968803,
+   "thematiques": [
+    "Design, mode & arts déco",
+    "Société & monde"
+   ],
+   "tarif": {
+    "type": "gratuit",
+    "prix_min": 0
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/11/28/huge-6be54a57ea0578cfb2fe9c7f333c26af.jpeg",
+   "lien": "https://www.paris.fr/evenements/grigri-flash-store-2-6-decembre-artisanat-et-voyages-paris-11e-128517",
+   "accessible": true,
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-11-30"
   },
   {
    "id": "qfap-125426",
@@ -1019,7 +922,7 @@
   },
   {
    "id": "qfap-128022",
-   "titre": "QJ fête ses 5 ans & \"Quartier Libres\" fête ses 10 ans",
+   "titre": "QJ fête ses 5 ans & «Quartier Libres» fête ses 10 ans",
    "resume": "Une soirée qui réunit expo photo, rencontres, escape game et DJ set.",
    "debut": "2026-12-11",
    "fin": "2026-12-11",
@@ -1348,6 +1251,31 @@
    "lien": "https://www.paris.fr/evenements/parcours-des-ateliers-de-ceramique-du-20e-128190",
    "source": "Que faire à Paris (Open Data Ville de Paris)",
    "vu_le": "2026-11-25"
+  },
+  {
+   "id": "qfap-128330",
+   "titre": "Révolutions !",
+   "resume": "Exposition collective d'artistes sur le thème «Révolutions».",
+   "debut": "2026-12-09",
+   "fin": "2026-12-13",
+   "horaires": "Le mercredi 09 décembre 2026 de 18h00 à 22h00 Du jeudi 10 décembre 2026 au dimanche 13 décembre 2026 : jeudi, vendredi, samedi, dimanche de 11h00 à 19h00",
+   "lieu": "Galerie Épisodique",
+   "adresse": "23, passage Ménilmontant, 75011 Paris",
+   "lat": 48.8652909914336,
+   "lon": 2.38317397534064,
+   "thematiques": [
+    "Art contemporain",
+    "Beaux-arts"
+   ],
+   "tarif": {
+    "type": "gratuit",
+    "prix_min": 0,
+    "billetterie": "https://www.salaisons.org/"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/11/30/huge-9e1fadc309fb6cfc62fc7431f5a04a56.png",
+   "lien": "https://www.paris.fr/evenements/revolutions-128330",
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-11-30"
   },
   {
    "id": "qfap-125202",
@@ -1754,6 +1682,31 @@
    "vu_le": "2026-11-11"
   },
   {
+   "id": "qfap-128582",
+   "titre": "Exposition : Carte Blanche à Thibault Le Forestier",
+   "resume": "Questions de Lumière. Exposition Collective de : Thomas Cartron, Zélie Doffémont, Morgane Fourey, Marc-Antoine Garnier, Kacha Legrand, Laurent Martin, Rosa Quillien, Christian Tangre, François Trocquet. Sous le patronage de Thibault Le Forestier. « Questions de lumière », une exposition collective à la Galerie du Haut-Pavé qui explore la lumière comme matière artistique, moyen de perception et enj",
+   "debut": "2026-12-08",
+   "fin": "2026-12-19",
+   "horaires": "Du mardi 08 décembre 2026 au samedi 19 décembre 2026 : mardi, mercredi, jeudi, vendredi, samedi de 14h30 à 18h30",
+   "lieu": "Galerie du Haut Pavé",
+   "adresse": "3 quai Montebello, 75005 Paris",
+   "lat": 48.8514820154996,
+   "lon": 2.34995397848542,
+   "thematiques": [
+    "Art contemporain"
+   ],
+   "tarif": {
+    "type": "gratuit",
+    "prix_min": 0,
+    "billetterie": "https://www.haut-pave.org"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/11/30/huge-2e7201c8c232e390a667c1eac3daaf25.jpg",
+   "lien": "https://www.paris.fr/evenements/carte-blanche-a-thibault-le-forestier-128582",
+   "accessible": true,
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-11-30"
+  },
+  {
    "id": "qfap-114754",
    "titre": "Exposition les imprimés du cinéma - Vidocq, Fantômas, James Bond et autres univers transmédiatiques",
    "resume": "La BiLiPo expose une partie de ses collections autour des imprimés du cinéma : affiches, ciné-romans, fascicules…",
@@ -1776,6 +1729,33 @@
    "accessible": true,
    "source": "Que faire à Paris (Open Data Ville de Paris)",
    "vu_le": "2026-11-03"
+  },
+  {
+   "id": "qfap-128544",
+   "titre": "LEGACY – Exposition photographique internationale",
+   "resume": "Du 16 au 19 décembre 2026, Ajanaku Gallery présente LEGACY, une exposition internationale de photographie consacrée à la mémoire, à l'héritage et à la transmission culturelle, au cœur de Saint-Germain-des-Prés, à Paris.",
+   "debut": "2026-12-16",
+   "fin": "2026-12-19",
+   "horaires": "Du mercredi 16 décembre 2026 au samedi 19 décembre 2026 : mercredi, jeudi, vendredi, samedi de 17h00 à 22h00",
+   "lieu": "Galerie ÄMU",
+   "adresse": "11 rue Guénégaud, Paris 75006",
+   "lat": 48.8560149906464,
+   "lon": 2.33926001113804,
+   "thematiques": [
+    "Photographie",
+    "Art contemporain",
+    "Histoire & patrimoine"
+   ],
+   "tarif": {
+    "type": "gratuit",
+    "prix_min": 0,
+    "reservation": true,
+    "billetterie": "https://docs.google.com/forms/d/e/1FAIpQLSfc2w7ZEE4lvl46BZvEhxup1U_-SWQjjU7Jx4lklKXzb-Xh_g/viewform"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/11/29/huge-565c460d018c5b3418a14b8b66e1662f.jpg",
+   "lien": "https://www.paris.fr/evenements/legacy-exposition-photographique-internationale-128544",
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-11-30"
   },
   {
    "id": "qfap-127580",
@@ -2362,7 +2342,7 @@
    "resume": "Après une découverte de l'exposition « L’étoffe de l’artiste », cousez à la main votre faluche d'artiste !",
    "debut": "2026-10-25",
    "fin": "2026-12-27",
-   "horaires": "Le dimanche 27 décembre 2026 de 10h30 à 12h30 Le dimanche 29 novembre 2026 de 10h30 à 12h30",
+   "horaires": "Le dimanche 27 décembre 2026 de 10h30 à 12h30",
    "lieu": "Musée Bourdelle",
    "adresse": "18, rue Antoine Bourdelle, 75015 Paris",
    "lat": 48.842975,
@@ -2446,7 +2426,7 @@
    "resume": "Après une découverte de l'exposition temporaire « L’étoffe de l’artiste », réalisez la silhouette de votre artiste !",
    "debut": "2026-10-11",
    "fin": "2026-12-29",
-   "horaires": "Le mardi 29 décembre 2026 de 10h30 à 12h00 Le dimanche 27 décembre 2026 de 14h30 à 16h00 Le mardi 22 décembre 2026 de 10h30 à 12h00 Le dimanche 20 décembre 2026 de 14h30 à 16h00 Le dimanche 06 décembre 2026 de 14h30 à 16h00 Le dimanche 29 novembre 2026 de 14h30 à 16h00",
+   "horaires": "Le mardi 29 décembre 2026 de 10h30 à 12h00 Le dimanche 27 décembre 2026 de 14h30 à 16h00 Le mardi 22 décembre 2026 de 10h30 à 12h00 Le dimanche 20 décembre 2026 de 14h30 à 16h00 Le dimanche 06 décembre 2026 de 14h30 à 16h00",
    "lieu": "Musée Bourdelle",
    "adresse": "18, rue Antoine Bourdelle, 75015 Paris",
    "lat": 48.842975,
@@ -2480,7 +2460,7 @@
    "resume": "Un atelier textile en famille, à la découverte de la technique du \"punch needle\"",
    "debut": "2026-10-11",
    "fin": "2026-12-30",
-   "horaires": "Le mercredi 30 décembre 2026 de 10h30 à 12h30 Le dimanche 27 décembre 2026 de 16h00 à 18h00 Le mercredi 23 décembre 2026 de 10h30 à 12h30 Le dimanche 20 décembre 2026 de 16h00 à 18h00 Le dimanche 06 décembre 2026 de 16h00 à 18h00 Le dimanche 29 novembre 2026 de 16h00 à 18h00",
+   "horaires": "Le mercredi 30 décembre 2026 de 10h30 à 12h30 Le dimanche 27 décembre 2026 de 16h00 à 18h00 Le mercredi 23 décembre 2026 de 10h30 à 12h30 Le dimanche 20 décembre 2026 de 16h00 à 18h00 Le dimanche 06 décembre 2026 de 16h00 à 18h00",
    "lieu": "Musée Bourdelle",
    "adresse": "18, rue Antoine Bourdelle, 75015 Paris",
    "lat": 48.842975,
@@ -4372,6 +4352,30 @@
    "vu_le": "2026-11-06"
   },
   {
+   "id": "qfap-128593",
+   "titre": "Rive gauche : le festival de la décoration à ciel ouvert",
+   "resume": "Du 13 au 16 janvier 2027, plus de 80 maisons de décoration ouvrent leurs showrooms et espaces éphémères de la Rive Gauche (6e et 7e arrondissements) au public, en accès libre, pour un parcours rythmé par la musique.",
+   "debut": "2027-01-13",
+   "fin": "2027-01-16",
+   "horaires": "Du mercredi 13 janvier 2027 au samedi 16 janvier 2027 : mercredi, jeudi, vendredi, samedi de 09h30 à 19h30",
+   "lieu": "Palais abbatial de Saint-Germain des Prés",
+   "adresse": "3 rue de l'Abbaye, 75006 Paris",
+   "lat": 48.8539279805748,
+   "lon": 2.33552897457756,
+   "thematiques": [
+    "Sciences & nature"
+   ],
+   "tarif": {
+    "type": "gratuit",
+    "prix_min": 0,
+    "billetterie": "https://www.paris-deco-home.com/"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/11/30/huge-1d05603027266bba699243fa6bb20372.png",
+   "lien": "https://www.paris.fr/evenements/rive-gauche-le-concert-des-savoir-faire-de-la-decoration-a-ciel-ouvert-128593",
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-11-30"
+  },
+  {
    "id": "qfap-126887",
    "titre": "Steve McCurry. Immersion",
    "resume": "Après Joel Meyerowitz, Polka consacre la deuxième édition d’Immersion à Steve McCurry. À la croisée de l’exposition photographique et du film, ce projet original invite à entrer dans l’univers d’un photographe pour mieux comprendre son œuvre. Car derrière les images qui ont fait le tour du monde se dessinent un regard, une méthode, une exigence. Et une certaine idée de la photographie.",
@@ -6089,6 +6093,29 @@
     "score": 4.687,
     "source": "Fréquentation des Musées de France (ministère de la Culture, data.gouv.fr)"
    }
+  },
+  {
+   "id": "qfap-128581",
+   "titre": "Exposition Edo Tokyo Kirari",
+   "resume": "Du 20 janvier au 20 février découvrez les pièces imaginées par des designers parisiens en collaboration avec des manufactures japonaises.",
+   "debut": "2027-01-20",
+   "fin": "2027-02-20",
+   "horaires": "Du mercredi 20 janvier 2027 au samedi 20 février 2027 : samedi de 14h00 à 19h00 mardi, mercredi, jeudi, vendredi de 10h00 à 18h30",
+   "lieu": "Bureau du Design de la Mode et Métiers d'art",
+   "adresse": "30 rue du Faubourg Saint-Antoine, 75011 Paris",
+   "lat": 48.8524070004245,
+   "lon": 2.37164500279894,
+   "thematiques": [
+    "Design, mode & arts déco"
+   ],
+   "tarif": {
+    "type": "gratuit",
+    "prix_min": 0
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/11/30/huge-21709f65916dbcc7a2be2770b0c14339.jpg",
+   "lien": "https://www.paris.fr/evenements/exposition-edo-tokyo-kirari-128581",
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-11-30"
   },
   {
    "id": "qfap-127551",
