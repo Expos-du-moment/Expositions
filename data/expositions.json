@@ -1,190 +1,24 @@
 {
- "genere": "2026-11-30T17:23:32+00:00",
- "jour": "2026-11-30",
+ "genere": "2026-12-02T00:17:44+00:00",
+ "jour": "2026-12-02",
  "api_ok": true,
- "total": 331,
+ "total": 330,
  "par_tarif": {
-  "gratuit": 181,
-  "gratuit_sous_condition": 9,
-  "payant": 141,
+  "gratuit": 180,
+  "gratuit_sous_condition": 8,
+  "payant": 142,
   "inconnu": 0
  },
  "nouvelles": [
-  "qfap-128544",
-  "qfap-128517",
-  "qfap-128581",
-  "qfap-128452",
-  "qfap-128582",
-  "qfap-128330",
-  "qfap-128593"
+  "qfap-128356",
+  "qfap-128638",
+  "qfap-128626",
+  "qfap-128648",
+  "qfap-128417",
+  "qfap-128599"
  ],
  "avec_affluence": 64,
  "expositions": [
-  {
-   "id": "qfap-87076",
-   "titre": "Découvrez l'expo photo « Nature sauvage à Paris »",
-   "resume": "La biodiversité parisienne se dévoile au Square du Clos Feuquières à travers ces photos prises par les Parisiennes et Parisiens.",
-   "debut": "2026-09-20",
-   "fin": "2026-11-30",
-   "horaires": "Du dimanche 20 septembre 2026 au lundi 30 novembre 2026 :",
-   "lieu": "Square du Clos Feuquières",
-   "adresse": "30 rue Desnouettes, 75015 Paris",
-   "lat": 48.836091,
-   "lon": 2.290522,
-   "thematiques": [
-    "Photographie",
-    "Sciences & nature"
-   ],
-   "tarif": {
-    "type": "gratuit",
-    "prix_min": 0
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2025/06/06/huge-979f42911a7d4a9306f60017aa9a4923.jpg",
-   "lien": "https://www.paris.fr/evenements/expo-photo-nature-sauvage-a-paris-87076",
-   "accessible": true,
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-11-03"
-  },
-  {
-   "id": "qfap-123422",
-   "titre": "Exposition \"LALA photographie sa ville\" - Jardin Villemin - Mahsa Jîna Amini",
-   "resume": "Après une exposition remarquée sur les grilles de l'Hôtel de Ville durant l'été 2025, l'oeuvre de Nicole LALA s'installe dans le 10e arrondissement, sur les grilles du jardin Villemin-Mahsa Jîna Amini. Photographe-reporter dès 1960 pour la revue Regards, puis photographe de plateau et témoin discrète des marges et de l'intime, elle a laissé à sa disparition en 2015 un fonds de près de 20 000 clich",
-   "debut": "2026-09-01",
-   "fin": "2026-11-30",
-   "horaires": "Du mardi 01 septembre 2026 au lundi 30 novembre 2026 :",
-   "lieu": "Jardin Villemin - Mahsa Jîna Amini",
-   "adresse": "105 quai de Valmy, 75010 Paris",
-   "lat": 48.8747800182899,
-   "lon": 2.36283402999996,
-   "thematiques": [
-    "Photographie",
-    "Histoire & patrimoine",
-    "Sciences & nature",
-    "Architecture & ville"
-   ],
-   "tarif": {
-    "type": "gratuit",
-    "prix_min": 0
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/09/09/huge-c763868f10743580ff48723b4bb42f8b.png",
-   "lien": "https://www.paris.fr/evenements/exposition-lala-photographie-sa-ville-jardin-villemin-mahsa-jina-amini-123422",
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-11-03"
-  },
-  {
-   "id": "qfap-126694",
-   "titre": "Festival des Fiertés - Centre paris Anim'rené Goscinny",
-   "resume": "Du 3 au 30 novembre 2026 le centre Paris Anim’ René Goscinny accueille le Festival des Fiertés, un événement qui met à l’honneur la diversité des identités, l’expression de soi et la lutte contre les discriminations à travers l’art et la culture. Au programme : des expositions et des films engagés ! Venez découvrir des univers artistiques singuliers qui questionnent les normes, célèbrent les diffé",
-   "debut": "2026-11-03",
-   "fin": "2026-11-30",
-   "horaires": "Du mardi 03 novembre 2026 au lundi 30 novembre 2026 :",
-   "lieu": "Centre paris Anim'René Goscinny",
-   "adresse": "14, rue René Goscinny, 75013 Paris",
-   "lat": 48.8306200033196,
-   "lon": 2.37973798177194,
-   "thematiques": [
-    "Autres"
-   ],
-   "tarif": {
-    "type": "gratuit",
-    "prix_min": 0,
-    "reservation": true,
-    "billetterie": "https://www.billetweb.fr/projection-films-documentaires-quitter-chouchou-et-vers-la-tendresse"
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/10/28/huge-2ea9bfbce27bc680f6edd7d2e69e29b0.jpeg",
-   "lien": "https://www.paris.fr/evenements/festival-des-fiertes-centre-paris-anim-rene-goscinny-126694",
-   "accessible": true,
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-11-03"
-  },
-  {
-   "id": "qfap-127063",
-   "titre": "Festival des Fiertés dans les Centres Paris Anim’",
-   "resume": "Découvrez l’ensemble des évènements des Centres Paris Anim’ du 12e et 13e arrondissements dans le cadre du Festival des Fiertés !",
-   "debut": "2026-11-01",
-   "fin": "2026-11-30",
-   "horaires": "Du dimanche 01 novembre 2026 au lundi 30 novembre 2026 :",
-   "lat": 48.856578,
-   "lon": 2.351828,
-   "thematiques": [
-    "Autres"
-   ],
-   "tarif": {
-    "type": "gratuit",
-    "prix_min": 0,
-    "reservation": true
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/05/huge-70b041ffe9e326f69650f147c44bba58.png",
-   "lien": "https://www.paris.fr/evenements/festival-des-fiertes-dans-les-centres-paris-anim-127063",
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-11-11"
-  },
-  {
-   "id": "qfap-118011",
-   "titre": "Le Mois du doc dans les bibliothèques de la Ville de Paris",
-   "resume": "Pour cette nouvelle édition « À contre courant », le Mois du doc réinvestit pendant un mois les bibliothèques de Paris avec des projections, rencontres et même des expositions.",
-   "debut": "2026-11-01",
-   "fin": "2026-11-30",
-   "horaires": "Du dimanche 01 novembre 2026 au lundi 30 novembre 2026 :",
-   "lat": 48.856578,
-   "lon": 2.351828,
-   "thematiques": [
-    "Architecture & ville"
-   ],
-   "tarif": {
-    "type": "gratuit",
-    "prix_min": 0,
-    "reservation": true
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/08/25/huge-ec6c82f0d8efdc1f781ee2e098478888.jpg",
-   "lien": "https://www.paris.fr/evenements/le-mois-du-doc-dans-les-bibliotheques-de-la-ville-de-paris-118011",
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-11-03"
-  },
-  {
-   "id": "qfap-126448",
-   "titre": "Photo Days 2026",
-   "resume": "Depuis 2020, Photo Days offre une carte blanche à des artistes français et internationaux pour des lieux atypiques, et vous invite à un parcours photographique unique dans Paris et sa région. Pendant un mois, musées, institutions culturelles, galeries, fondations, foires et festivals s’engagent dans Photo Days pour faire découvrir aux amateurs et aux curieux toute l’étendue de la production photog",
-   "debut": "2026-11-02",
-   "fin": "2026-11-30",
-   "horaires": "Du lundi 02 novembre 2026 au lundi 30 novembre 2026 :",
-   "lat": 48.856578,
-   "lon": 2.351828,
-   "thematiques": [
-    "Photographie"
-   ],
-   "tarif": {
-    "type": "gratuit_sous_condition",
-    "prix_min": 0,
-    "reservation": true,
-    "billetterie": "https://photodays.paris/"
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2024/02/29/huge-65e8f824c1945c9a07cc8a0119e38b33.jpg",
-   "lien": "https://www.paris.fr/evenements/photo-days-2026-126448",
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-11-03"
-  },
-  {
-   "id": "qfap-125287",
-   "titre": "Exposition « Dans les coulisses de la SACEM »",
-   "debut": "2026-10-01",
-   "fin": "2026-12-01",
-   "horaires": "Du jeudi 01 octobre 2026 au mardi 01 décembre 2026 :",
-   "lat": 48.856578,
-   "lon": 2.351828,
-   "thematiques": [
-    "Photographie",
-    "Histoire & patrimoine"
-   ],
-   "tarif": {
-    "type": "gratuit",
-    "prix_min": 0
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/10/02/huge-74e6d52d7213680870c10208bb6d7e96.jpg",
-   "lien": "https://www.paris.fr/evenements/exposition-dans-les-coulisses-de-la-sacem-125287",
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-11-03"
-  },
   {
    "id": "qfap-126350",
    "titre": "Plats de fêtes : la part dessinée",
@@ -650,6 +484,31 @@
    }
   },
   {
+   "id": "qfap-128417",
+   "titre": "Expo-vente d'artisanat africain organisée par l'association Ecole Fatou Kaba",
+   "resume": "Expo-vente de Noël au profit de l'école Keur Fatou Kaba au Sénégal.",
+   "debut": "2026-12-05",
+   "fin": "2026-12-06",
+   "horaires": "Du samedi 05 décembre 2026 au dimanche 06 décembre 2026 : dimanche de 10h30 à 17h00 samedi de 14h00 à 19h00",
+   "lieu": "Maison de la Place des Fêtes",
+   "adresse": "10 rue Augustin Thierry, 75019 Paris",
+   "lat": 48.8762619806809,
+   "lon": 2.39368395991329,
+   "thematiques": [
+    "Design, mode & arts déco"
+   ],
+   "tarif": {
+    "type": "gratuit",
+    "prix_min": 0,
+    "billetterie": "https://www.fatoukaba.org"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/11/30/huge-c6337e3881b0b96557898b0181dcfba4.jpg",
+   "lien": "https://www.paris.fr/evenements/expo-vente-d-artisanat-africain-les-5-et-6-decembre-2026-organisee-par-l-association-ecole-fatou-kaba-128417",
+   "accessible": true,
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-02"
+  },
+  {
    "id": "qfap-127240",
    "titre": "Exposition « Mimi Cracra, c'est moi ! »",
    "resume": "Pour la première fois en galerie, une exposition-vente consacrée à l’oeuvre d’Agnès Rosenstiehl, la créatrice de l’iconique Mimi Cracra.",
@@ -752,6 +611,31 @@
    "vu_le": "2026-11-30"
   },
   {
+   "id": "qfap-128599",
+   "titre": "Marché des Créatrices - édition de Noël 2026",
+   "resume": "Notre atelier situé au 35 rue de la Tombe Issoire dans le 14ème arrondissement de Paris, ouvre ses portes pour un week-end festif placé sous le signe de la découverte et du savoir-faire. Une dizaine de créateur.ices seront présents. Bijoux, estampes, céramiques, cyanotypes, savons naturels. Une sélection d'objets uniques, fait main, idéal pour trouver des cadeaux authentiques ou se faire plaisir t",
+   "debut": "2026-12-04",
+   "fin": "2026-12-06",
+   "horaires": "Du vendredi 04 décembre 2026 au dimanche 06 décembre 2026 : dimanche de 11h00 à 18h00 samedi de 15h00 à 19h00 vendredi de 15h00 à 21h00",
+   "lieu": "ATELIER",
+   "adresse": "35 rue de la Tombe Issoire, 75014 Paris",
+   "lat": 48.8314029988048,
+   "lon": 2.33503704068019,
+   "thematiques": [
+    "Sciences & nature",
+    "Design, mode & arts déco"
+   ],
+   "tarif": {
+    "type": "gratuit",
+    "prix_min": 0
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/11/30/huge-4cf0bde033607bfa796e92a55aff7156.jpg",
+   "lien": "https://www.paris.fr/evenements/marche-des-creatrices-edition-de-noel-2026-128599",
+   "accessible": true,
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-02"
+  },
+  {
    "id": "qfap-125426",
    "titre": "Pull d'artiste : atelier textile autour de l'exposition « L’étoffe de l’artiste »",
    "resume": "Après une découverte de l'exposition « L’étoffe de l’artiste », donnez une nouvelle vie à vos pulls !",
@@ -784,6 +668,32 @@
     "score": 5.224,
     "source": "Fréquentation des Musées de France (ministère de la Culture, data.gouv.fr)"
    }
+  },
+  {
+   "id": "qfap-127273",
+   "titre": "SoBD 2026, salon de la bande dessinée",
+   "resume": "La 16e édition du SoBD, salon de la bande dessinée au cœur de Paris, se tient du vendredi 4 au dimanche 6 décembre 2026 à la Halle des Blancs Manteaux. L’entrée est libre et gratuite. Près de 70 exposants et près de 150 auteurs sont attendus.",
+   "debut": "2026-12-04",
+   "fin": "2026-12-06",
+   "horaires": "Le vendredi 04 décembre 2026 de 16h00 à 20h00 Du samedi 05 décembre 2026 au dimanche 06 décembre 2026 : samedi, dimanche de 11h00 à 19h00",
+   "lieu": "Halle des Blancs Manteaux",
+   "adresse": "48, rue Vielle du Temple, 75004 Paris",
+   "lat": 48.8582610054213,
+   "lon": 2.35839204041213,
+   "thematiques": [
+    "Beaux-arts",
+    "Street art & BD"
+   ],
+   "tarif": {
+    "type": "gratuit",
+    "prix_min": 0,
+    "billetterie": "https://sobd2026.com"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/11/09/huge-f488fe72623ea4dfec0a6c5f003214b5.jpg",
+   "lien": "https://www.paris.fr/evenements/sobd-2026-127273",
+   "accessible": true,
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-11-10"
   },
   {
    "id": "qfap-127590",
@@ -1453,6 +1363,32 @@
    "accessible": true,
    "source": "Que faire à Paris (Open Data Ville de Paris)",
    "vu_le": "2026-11-25"
+  },
+  {
+   "id": "qfap-128638",
+   "titre": "Un marché de Noël artistique à la piscine Thérèse et Jeanne Brûlé",
+   "resume": "Le mercredi 16 décembre 2026, de 13h30 à 20h, la piscine Thérèse et Jeanne Brûlé vous invite à découvrir son marché de Noël. Une occasion originale de dénicher des cadeaux uniques, de découvrir des créations artistiques et de partager un moment convivial à l’approche des fêtes.",
+   "debut": "2026-12-16",
+   "fin": "2026-12-16",
+   "horaires": "Le mercredi 16 décembre 2026 de 13h30 à 20h00",
+   "lieu": "Piscine Thérèse et Jeanne Brulé",
+   "adresse": "1, place Edith Thomas, 75014 Paris",
+   "lat": 48.821666,
+   "lon": 2.325983,
+   "thematiques": [
+    "Photographie",
+    "Beaux-arts"
+   ],
+   "tarif": {
+    "type": "gratuit",
+    "prix_min": 0,
+    "billetterie": "https://www.piscine-brule.com/"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/01/huge-79ad09332d8693eca7d50cb793d8b2ed.png",
+   "lien": "https://www.paris.fr/evenements/un-marche-de-noel-artistique-a-la-piscine-therese-et-jeanne-brule-128638",
+   "accessible": true,
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-02"
   },
   {
    "id": "qfap-126203",
@@ -2223,6 +2159,31 @@
    "lien": "https://www.paris.fr/evenements/exposition-solo-la-gravite-ascendante-xia-jiqing-127878",
    "source": "Que faire à Paris (Open Data Ville de Paris)",
    "vu_le": "2026-11-21"
+  },
+  {
+   "id": "qfap-128356",
+   "titre": "Hokkaido à Paris : œuvres et collection d'hiver d'ARC+",
+   "resume": "Le collectif associatif ARC+ présente des œuvres et une collection d'hiver nées d'un voyage à Hokkaido, au nord du Japon.",
+   "debut": "2026-12-21",
+   "fin": "2026-12-24",
+   "horaires": "Du lundi 21 décembre 2026 au jeudi 24 décembre 2026 : lundi, mardi, mercredi, jeudi de 10h00 à 20h00",
+   "lieu": "17 Rue des Filles du Calvaire",
+   "adresse": "17 Rue des Filles du Calvaire, 75003 Paris",
+   "lat": 48.8627809886182,
+   "lon": 2.36592603026233,
+   "thematiques": [
+    "Art contemporain",
+    "Société & monde"
+   ],
+   "tarif": {
+    "type": "gratuit",
+    "prix_min": 0
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/11/26/huge-e39b1de1e830456e1e9c28178a1d8a87.jpg",
+   "lien": "https://www.paris.fr/evenements/hokkaido-a-paris-oeuvres-et-collection-d-hiver-d-arc-128356",
+   "accessible": true,
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-02"
   },
   {
    "id": "qfap-116280",
@@ -5092,6 +5053,32 @@
    }
   },
   {
+   "id": "qfap-128626",
+   "titre": "La Nuit au Panthéon 2026",
+   "resume": "La Nuit au Panthéon revient pour sa dixième édition ! Le 16 décembre 2026 ainsi que les 13 et 27 janvier 2027, le monument vous rouvre ses portes dès la nuit tombée pour une expérience insolite.",
+   "debut": "2026-12-16",
+   "fin": "2027-01-27",
+   "horaires": "Le mercredi 27 janvier 2027 de 19h00 à 21h30 Le mercredi 13 janvier 2027 de 19h00 à 21h30 Le mercredi 16 décembre 2026 de 19h00 à 21h30",
+   "lieu": "Le Panthéon",
+   "adresse": "Place du Panthéon, 75005 Paris",
+   "lat": 48.856578,
+   "lon": 2.351828,
+   "thematiques": [
+    "Autres"
+   ],
+   "tarif": {
+    "type": "payant",
+    "detail": "Tarif unique&nbsp;: 16€ - nombre de places limité - réservation en ligne obligatoire",
+    "prix_min": 16.0,
+    "reservation": true,
+    "billetterie": "https://www.paris-pantheon.fr/agenda/la-nuit-au-pantheon-2026"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/01/huge-c459e6aa0fa4e236569e7b24516444d6.png",
+   "lien": "https://www.paris.fr/evenements/la-nuit-au-pantheon-2026-128626",
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-02"
+  },
+  {
    "id": "qfap-117930",
    "titre": "Auguste Bartholdi. La Liberté éclairant le monde",
    "resume": "Du 15 septembre 2026 au 31 janvier 2027 le musée d’Orsay consacre une exposition ainsi qu’une expérience immersive en réalité virtuelle à Auguste Bartholdi, figure majeure de la sculpture française du XIXe siècle et auteur d’œuvres emblématiques, ainsi qu'à son chef d'œuvre « La Liberté éclairant le monde ».",
@@ -5526,6 +5513,27 @@
    "accessible": true,
    "source": "Que faire à Paris (Open Data Ville de Paris)",
    "vu_le": "2026-11-11"
+  },
+  {
+   "id": "qfap-128648",
+   "titre": "The Ace Of Clubs - Exposition photographique de Stencer Saintelange",
+   "resume": "Du 11 janvier au 4 février 2027, le Renaissance Paris République accueille The Ace Of Clubs, une exposition du photographe Stencer Saintelange, sous le commissariat de Gladys Bazaine et en collaboration avec Nice Piece Vintage.",
+   "debut": "2027-01-11",
+   "fin": "2027-02-04",
+   "horaires": "Du lundi 11 janvier 2027 au jeudi 04 février 2027 :",
+   "thematiques": [
+    "Photographie",
+    "Art contemporain"
+   ],
+   "tarif": {
+    "type": "gratuit",
+    "detail": "Entrée libre et gratuite, sans réservation. L’exposition est accessible à tous dans le lobby du Renaissance Paris République, indépendamment de tout séjour à l’hôtel. Aucune consommation obligatoire.",
+    "prix_min": 0
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/01/huge-3cb1f20b8e6d67402bf0c400b168a653.png",
+   "lien": "https://www.paris.fr/evenements/the-ace-of-clubs-exposition-photographique-de-stencer-saintelange-128648",
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-02"
   },
   {
    "id": "qfap-126834",
@@ -6357,32 +6365,6 @@
    "vu_le": "2026-11-03"
   },
   {
-   "id": "qfap-127273",
-   "titre": "SoBD 2026, salon de la bande dessinée",
-   "resume": "La 16e édition du SoBD, salon de la bande dessinée au cœur de Paris, se tiendra du vendredi 4 au dimanche 6 décembre 2026 à la Halle des Blancs Manteaux (48 rue Vieille du Temple, Paris 4e). L’entrée est libre et gratuite ; une inscription gratuite, qui donne droit à un badge, est exigée pour les tables rondes et les ateliers. Horaires : vendredi de 16h à 20h, samedi et dimanche de 11h à 19h. Près",
-   "debut": "2026-11-17",
-   "fin": "2027-02-22",
-   "horaires": "Du samedi 05 décembre 2026 au dimanche 06 décembre 2026 : samedi, dimanche de 11h00 à 19h00 vendredi de 13h00 à 19h00 Du mardi 17 novembre 2026 au lundi 22 février 2027 :",
-   "lieu": "Halle des Blancs Manteaux",
-   "adresse": "48, rue Vielle du Temple, 75004 Paris",
-   "lat": 48.8582610054213,
-   "lon": 2.35839204041213,
-   "thematiques": [
-    "Beaux-arts",
-    "Street art & BD"
-   ],
-   "tarif": {
-    "type": "gratuit",
-    "prix_min": 0,
-    "billetterie": "https://sobd2026.com"
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/09/huge-f488fe72623ea4dfec0a6c5f003214b5.jpg",
-   "lien": "https://www.paris.fr/evenements/sobd-2026-127273",
-   "accessible": true,
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-11-10"
-  },
-  {
    "id": "qfap-116964",
    "titre": "Zadkine et les héros de la mythologie - visite dessinée",
    "resume": "Diane, Vénus, Hercule, Orphée, Pomone… Laissez-vous conter leurs histoires et dessinez votre figure héroïque en vous inspirant de Zadkine !",
@@ -6563,7 +6545,7 @@
     "type": "gratuit",
     "prix_min": 0
    },
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/28/huge-3a1b50e5939b875d08fdcb20dacc7e0e.jpg",
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/01/huge-6ddeff49d183807df6212d85d4f7cabd.jpg",
    "lien": "https://www.paris.fr/evenements/la-voix-des-indes-exposition-la-meute-a-la-bibliotheque-aime-cesaire-128523",
    "source": "Que faire à Paris (Open Data Ville de Paris)",
    "vu_le": "2026-11-29"

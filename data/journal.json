@@ -392,5 +392,20 @@
    "Révolutions !",
    "Rive gauche : le festival de la décoration à ciel ouvert"
   ]
+ },
+ {
+  "jour": "2026-12-02",
+  "total": 330,
+  "ajoutees": 6,
+  "retirees": 7,
+  "api_ok": true,
+  "titres_ajoutes": [
+   "Hokkaido à Paris : œuvres et collection d'hiver d'ARC+",
+   "Un marché de Noël artistique à la piscine Thérèse et Jeanne Brûlé",
+   "La Nuit au Panthéon 2026",
+   "The Ace Of Clubs - Exposition photographique de Stencer Saintelange",
+   "Expo-vente d'artisanat africain organisée par l'association Ecole Fatou Kaba",
+   "Marché des Créatrices - édition de Noël 2026"
+  ]
  }
 ]
