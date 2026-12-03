@@ -407,5 +407,18 @@
    "Expo-vente d'artisanat africain organisée par l'association Ecole Fatou Kaba",
    "Marché des Créatrices - édition de Noël 2026"
   ]
+ },
+ {
+  "jour": "2026-12-03",
+  "total": 332,
+  "ajoutees": 4,
+  "retirees": 2,
+  "api_ok": true,
+  "titres_ajoutes": [
+   "Marché de Noël à Césure",
+   "Cinéma, Exposition, Concert : Slava - L'archet de la liberté",
+   "Exposition Clémence Pollet et ses petits mondes aux éditions Hong-Feï",
+   "Exposition «Habiter - Hier, aujourd'hui, demain» au Château de Vincennes"
+  ]
  }
 ]

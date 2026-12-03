@@ -1,76 +1,22 @@
 {
- "genere": "2026-12-02T00:17:44+00:00",
- "jour": "2026-12-02",
+ "genere": "2026-12-03T05:33:06+00:00",
+ "jour": "2026-12-03",
  "api_ok": true,
- "total": 330,
+ "total": 332,
  "par_tarif": {
-  "gratuit": 180,
-  "gratuit_sous_condition": 8,
+  "gratuit": 181,
+  "gratuit_sous_condition": 9,
   "payant": 142,
   "inconnu": 0
  },
  "nouvelles": [
-  "qfap-128356",
-  "qfap-128638",
-  "qfap-128626",
-  "qfap-128648",
-  "qfap-128417",
-  "qfap-128599"
+  "qfap-128667",
+  "qfap-128709",
+  "qfap-128692",
+  "qfap-128704"
  ],
  "avec_affluence": 64,
  "expositions": [
-  {
-   "id": "qfap-126350",
-   "titre": "Plats de fêtes : la part dessinée",
-   "resume": "Exposition dans le cadre de Ici et Ailleurs : Histoires de cuisine",
-   "debut": "2026-11-03",
-   "fin": "2026-12-02",
-   "horaires": "Du mardi 03 novembre 2026 au mercredi 02 décembre 2026 :",
-   "lieu": "Bibliothèque Goutte d'Or",
-   "adresse": "2-4 rue Fleury, 75018 Paris",
-   "lat": 48.884463,
-   "lon": 2.354142,
-   "thematiques": [
-    "Beaux-arts",
-    "Histoire & patrimoine"
-   ],
-   "tarif": {
-    "type": "gratuit",
-    "detail": "Entrée libre et gratuite",
-    "prix_min": 0
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/10/20/huge-593a730d62f535a26f25f927d244648d.jpg",
-   "lien": "https://www.paris.fr/evenements/plates-de-fetes-la-part-dessinee-126350",
-   "accessible": true,
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-11-03"
-  },
-  {
-   "id": "qfap-127621",
-   "titre": "« Métamorphoses, le cabaret ! », une soirée performance gratuite à la Galerie du 19M",
-   "resume": "À l’occasion de la dernière nocturne de l’exposition « Métamorphoses, les chapeaux de Maison Michel », la Galerie du 19M accueille une soirée cabaret, clin d’œil aux nombreuses coiffes réalisées par la Maison d’art pour les plus grands cabarets parisiens.",
-   "debut": "2026-12-02",
-   "fin": "2026-12-02",
-   "horaires": "Le mercredi 02 décembre 2026 de 19h00 à 22h00",
-   "lieu": "le19M",
-   "adresse": "2, place de Skanderbeg, 75019 Paris",
-   "lat": 48.9013260085607,
-   "lon": 2.37174600473222,
-   "thematiques": [
-    "Autres"
-   ],
-   "tarif": {
-    "type": "gratuit",
-    "prix_min": 0,
-    "reservation": true,
-    "billetterie": "https://www.le19m.com/fr/agenda/metamorphoses-le-cabaret"
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/19/huge-806aafa8c5ce21ab603dec4863f01068.jpg",
-   "lien": "https://www.paris.fr/evenements/metamorphoses-le-cabaret-une-soiree-performance-gratuite-a-la-galerie-du-19m-127621",
-   "accessible": true,
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-11-20"
-  },
   {
    "id": "qfap-127703",
    "titre": "Artichaut de Décembre : apéro et concert baroque",
@@ -375,6 +321,31 @@
    "lien": "https://www.paris.fr/evenements/les-metiers-d-art-dans-les-photographies-de-francois-kollar-115512",
    "source": "Que faire à Paris (Open Data Ville de Paris)",
    "vu_le": "2026-11-03"
+  },
+  {
+   "id": "qfap-128667",
+   "titre": "Marché de Noël à Césure",
+   "resume": "Pour célébrer la fin d’année 2026, Césure (5e) vous invite à son marché annuel entre stands de créations et ateliers ludiques sous un prisme toujours plus solidaire et inclusif.",
+   "debut": "2026-12-05",
+   "fin": "2026-12-05",
+   "horaires": "Le samedi 05 décembre 2026 de 13h00 à 20h00",
+   "lieu": "Césure",
+   "adresse": "13 rue Santeuil, 75005 Paris",
+   "lat": 48.8401410071366,
+   "lon": 2.35418097225678,
+   "thematiques": [
+    "Autres"
+   ],
+   "tarif": {
+    "type": "gratuit",
+    "prix_min": 0,
+    "billetterie": "https://cesure.paris/evenements/marche-dhiver-2026/"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/02/huge-c199f88c535a86c2307b6f0241921e57.png",
+   "lien": "https://www.paris.fr/evenements/marche-de-noel-a-cesure-128667",
+   "accessible": true,
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-03"
   },
   {
    "id": "qfap-128031",
@@ -2243,7 +2214,7 @@
    "resume": "Une visite guidée en famille, à la découverte de la nouvelle exposition temporaire du musée Bourdelle",
    "debut": "2026-10-14",
    "fin": "2026-12-24",
-   "horaires": "Le jeudi 24 décembre 2026 de 15h00 à 16h30 Le mercredi 23 décembre 2026 de 16h00 à 17h30 Le mercredi 16 décembre 2026 de 16h00 à 17h30 Le mercredi 02 décembre 2026 de 16h00 à 17h30",
+   "horaires": "Le jeudi 24 décembre 2026 de 15h00 à 16h30 Le mercredi 23 décembre 2026 de 16h00 à 17h30 Le mercredi 16 décembre 2026 de 16h00 à 17h30",
    "lieu": "Musée Bourdelle",
    "adresse": "18, rue Antoine Bourdelle, 75015 Paris",
    "lat": 48.842975,
@@ -4185,6 +4156,32 @@
    }
   },
   {
+   "id": "qfap-128704",
+   "titre": "Exposition «Habiter - Hier, aujourd'hui, demain» au Château de Vincennes",
+   "resume": "En partenariat avec l'association Aurore, nous avons le plaisir de vous convier à l'exposition «Habiter - Hier, aujourd'hui, demain» au donjon du château de Vincennes à partir du samedi 5 décembre à partir de 17h.",
+   "debut": "2026-12-05",
+   "fin": "2027-01-13",
+   "horaires": "Du samedi 05 décembre 2026 au mercredi 13 janvier 2027 : lundi, mardi, mercredi, jeudi, vendredi, samedi, dimanche de 10h00 à 17h00 Le samedi 05 décembre 2026 de 17h00 à 19h00",
+   "lieu": "Château de Vincennes - Chambre du Roi (Dans le Donjon)",
+   "adresse": "Av. de Paris, 94300 Vincennes",
+   "lat": 48.8455103296908,
+   "lon": 2.42806381276569,
+   "thematiques": [
+    "Autres"
+   ],
+   "tarif": {
+    "type": "gratuit_sous_condition",
+    "detail": "Le château de Vincennes étant un site militaire, &nbsp;l'inscription est obligatoire pour le vernissage. Attention, l'entrée sera uniquement possible jusqu'à 18h.",
+    "prix_min": 0,
+    "reservation": true
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/02/huge-dce9d0a1a9263114539de80d073f6678.jpg",
+   "lien": "https://www.paris.fr/evenements/exposition-habiter-hier-aujourd-hui-demain-au-chateau-de-vincennes-128704",
+   "accessible": true,
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-03"
+  },
+  {
    "id": "qfap-127154",
    "titre": "«5e étage», ou les vues de Paris de Paul Duru, à découvrir à la SLOW Galerie",
    "resume": "Depuis un cinquième étage, Paris ne se regarde plus tout à fait de la même manière. La ville s’éloigne de son agitation pour devenir un paysage de fenêtres éclairées, de façades nocturnes et de silhouettes saisies dans le rythme du quotidien.",
@@ -4566,7 +4563,7 @@
    "resume": "Depuis 1793, le musée du Louvre conserve et expose une importante collection d’œuvres d’art. Aujourd’hui, il accueille plus de 9 millions de visiteurs par an qui viennent y admirer plus de 30 000 œuvres. Le musée développe aussi des actions afin d’aller à la rencontre des publics.",
    "debut": "2027-01-19",
    "fin": "2027-01-19",
-   "horaires": "Le mardi 19 janvier 2027 de 14h30 à 16h00",
+   "horaires": "Le mardi 19 janvier 2027 de 15h30 à 17h00",
    "lieu": "Médiathèque Marguerite Duras",
    "adresse": "115, rue de Bagnolet, 75020 Paris",
    "lat": 48.859839,
@@ -5515,6 +5512,32 @@
    "vu_le": "2026-11-11"
   },
   {
+   "id": "qfap-128709",
+   "titre": "Cinéma, Exposition, Concert : Slava - L'archet de la liberté",
+   "resume": "À l'occasion du prochain centenaire de la naissance de Mstislav Rostropovitch (1927-2007), surnommé affectueusement « Slava », les classes de violoncelle se réunissent pour rendre hommage à l'un des plus grands musiciens du XXe siècle.",
+   "debut": "2027-01-08",
+   "fin": "2027-02-04",
+   "horaires": "Du vendredi 08 janvier 2027 au jeudi 04 février 2027 :",
+   "lieu": "Conservatoire Municipal Jean-Philippe Rameau",
+   "adresse": "3 Ter rue Mabillon, 75006 Paris",
+   "lat": 48.852599,
+   "lon": 2.335269,
+   "thematiques": [
+    "Photographie",
+    "Histoire & patrimoine"
+   ],
+   "tarif": {
+    "type": "gratuit",
+    "detail": "Entrée libre selon les places disponibles.",
+    "prix_min": 0
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/02/huge-844c28038aad6474cc7700dfd79734de.jpg",
+   "lien": "https://www.paris.fr/evenements/cinema-exposition-concert-slava-l-archet-de-la-liberte-128709",
+   "accessible": true,
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-03"
+  },
+  {
    "id": "qfap-128648",
    "titre": "The Ace Of Clubs - Exposition photographique de Stencer Saintelange",
    "resume": "Du 11 janvier au 4 février 2027, le Renaissance Paris République accueille The Ace Of Clubs, une exposition du photographe Stencer Saintelange, sous le commissariat de Gladys Bazaine et en collaboration avec Nice Piece Vintage.",
@@ -5790,6 +5813,40 @@
    "vu_le": "2026-11-03"
   },
   {
+   "id": "qfap-116772",
+   "titre": "Décrochez des billets pour l’expo « Paris à l’arraché. Jacques Villeglé et l’art urbain », au musée Carnavalet",
+   "resume": "À l’occasion du centenaire de la naissance de Jacques Villeglé (1926-2022), le musée Carnavalet présente l’expo « Paris à l’arraché. Jacques Villeglé et l’art urbain ». On a glissé dans les pas de l’artiste et voici un aperçu de notre déambulation !",
+   "debut": "2026-10-14",
+   "fin": "2027-02-14",
+   "horaires": "Du mercredi 14 octobre 2026 au dimanche 14 février 2027 : mardi, mercredi, jeudi, vendredi, samedi, dimanche de 10h00 à 18h00",
+   "lieu": "Musée Carnavalet - Histoire de Paris",
+   "adresse": "23, rue Madame de Sévigné, 75003 Paris",
+   "lat": 48.856981,
+   "lon": 2.36279,
+   "thematiques": [
+    "Art contemporain",
+    "Architecture & ville"
+   ],
+   "tarif": {
+    "type": "payant",
+    "detail": "De 0 à 15&nbsp;euros.",
+    "reservation": true,
+    "billetterie": "https://www.carnavalet.paris.fr/"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/07/21/huge-76225b53b4b145d8a98c8080a9e2dd5d.jpeg",
+   "lien": "https://www.paris.fr/evenements/paris-a-l-arrache-jacques-villegle-et-l-art-urbain-116772",
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-11-03",
+   "affluence": {
+    "visiteurs": 8187,
+    "annee": 2016,
+    "lieu": "musée Carnavalet - histoire de Paris",
+    "niveau": 0,
+    "score": 3.913,
+    "source": "Fréquentation des Musées de France (ministère de la Culture, data.gouv.fr)"
+   }
+  },
+  {
    "id": "qfap-116769",
    "titre": "Georges Perec, modes d'emploi",
    "resume": "La BnF consacre à l’écrivain Georges Perec (1936-1982), figure majeure de la littérature française du XXe siècle et membre emblématique de l’Oulipo, une grande exposition de près de 300 pièces. Auteur notamment des Choses, de La Disparition et de La Vie mode d’emploi, traduit dans de très nombreuses langues, Perec demeure un écrivain de référence dont l’œuvre continue d’inspirer nombre de créateur",
@@ -5869,40 +5926,6 @@
    "lien": "https://www.paris.fr/evenements/la-source-de-la-loire-et-autres-films-rose-lowder-117957",
    "source": "Que faire à Paris (Open Data Ville de Paris)",
    "vu_le": "2026-11-03"
-  },
-  {
-   "id": "qfap-116772",
-   "titre": "On a vu, on a (plus qu’) aimé l’expo « Paris à l’arraché. Jacques Villeglé et l’art urbain », au musée Carnavalet",
-   "resume": "À l’occasion du centenaire de la naissance de Jacques Villeglé (1926-2022), le musée Carnavalet présente l’expo « Paris à l’arraché. Jacques Villeglé et l’art urbain ». On a glissé dans les pas de l’artiste et voici un aperçu de notre déambulation !",
-   "debut": "2026-10-14",
-   "fin": "2027-02-14",
-   "horaires": "Du mercredi 14 octobre 2026 au dimanche 14 février 2027 : mardi, mercredi, jeudi, vendredi, samedi, dimanche de 10h00 à 18h00",
-   "lieu": "Musée Carnavalet - Histoire de Paris",
-   "adresse": "23, rue Madame de Sévigné, 75003 Paris",
-   "lat": 48.856981,
-   "lon": 2.36279,
-   "thematiques": [
-    "Art contemporain",
-    "Architecture & ville"
-   ],
-   "tarif": {
-    "type": "payant",
-    "detail": "De 0 à 15&nbsp;euros.",
-    "reservation": true,
-    "billetterie": "https://www.carnavalet.paris.fr/"
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/07/21/huge-76225b53b4b145d8a98c8080a9e2dd5d.jpeg",
-   "lien": "https://www.paris.fr/evenements/paris-a-l-arrache-jacques-villegle-et-l-art-urbain-116772",
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-11-03",
-   "affluence": {
-    "visiteurs": 8187,
-    "annee": 2016,
-    "lieu": "musée Carnavalet - histoire de Paris",
-    "niveau": 0,
-    "score": 3.913,
-    "source": "Fréquentation des Musées de France (ministère de la Culture, data.gouv.fr)"
-   }
   },
   {
    "id": "qfap-117953",
@@ -6370,7 +6393,7 @@
    "resume": "Diane, Vénus, Hercule, Orphée, Pomone… Laissez-vous conter leurs histoires et dessinez votre figure héroïque en vous inspirant de Zadkine !",
    "debut": "2026-12-02",
    "fin": "2027-02-24",
-   "horaires": "Le mercredi 02 décembre 2026 de 11h00 à 12h30 Le mercredi 13 janvier 2027 de 10h30 à 12h00 Le mercredi 17 février 2027 de 14h30 à 16h00 Le jeudi 18 février 2027 de 10h30 à 12h00 Le mercredi 24 février 2027 de 14h30 à 16h00",
+   "horaires": "Le mercredi 13 janvier 2027 de 10h30 à 12h00 Le mercredi 17 février 2027 de 14h30 à 16h00 Le jeudi 18 février 2027 de 10h30 à 12h00 Le mercredi 24 février 2027 de 14h30 à 16h00",
    "lieu": "Musée Zadkine",
    "adresse": "100 bis, rue d'Assas, 75006 Paris",
    "lat": 48.843099,
@@ -6634,6 +6657,31 @@
     "score": 4.687,
     "source": "Fréquentation des Musées de France (ministère de la Culture, data.gouv.fr)"
    }
+  },
+  {
+   "id": "qfap-128692",
+   "titre": "Exposition Clémence Pollet et ses petits mondes aux éditions Hong-Feï",
+   "resume": "A l'occasion du Mois du livre et de la petite enfance dans les bibliothèques du 19ème",
+   "debut": "2027-01-15",
+   "fin": "2027-02-28",
+   "horaires": "Le samedi 16 janvier 2027 de 12h30 à 13h00 Du vendredi 15 janvier 2027 au dimanche 28 février 2027 :",
+   "lieu": "Bibliothèque Jacqueline Dreyfus-Weill",
+   "adresse": "6 rue Fessart, 75019 Paris",
+   "lat": 48.876269,
+   "lon": 2.388184,
+   "thematiques": [
+    "Société & monde",
+    "Jeunesse"
+   ],
+   "tarif": {
+    "type": "gratuit",
+    "detail": "accès libre aux horaires d'ouverture de la bibliothèque",
+    "prix_min": 0
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/02/huge-50f7884a180e5bfab6f7ffdf14ce7425.jpg",
+   "lien": "https://www.paris.fr/evenements/exposition-clemence-pollet-et-ses-petits-mondes-128692",
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-03"
   },
   {
    "id": "qfap-128513",
