@@ -420,5 +420,32 @@
    "Exposition Clémence Pollet et ses petits mondes aux éditions Hong-Feï",
    "Exposition «Habiter - Hier, aujourd'hui, demain» au Château de Vincennes"
   ]
+ },
+ {
+  "jour": "2026-12-04",
+  "total": 347,
+  "ajoutees": 18,
+  "retirees": 3,
+  "api_ok": true,
+  "titres_ajoutes": [
+   "Écrans sous contraintes : le cinéma pendant l'Occupation",
+   "Benoit Marini. Turbulence / Empreintes invisibles",
+   "SURF ! Une (brève) histoire de la glisse",
+   "Urbex & Graffiti : Immersion en raffinerie",
+   "Machine arrière #3 : l'autochrome",
+   "Kennedy Yanko. Ce qui nous rassemble",
+   "\"Lucky Luke, icône de la pop culture\" en exposition !",
+   "Le cirque, fabrique de l'art moderne",
+   "Chefs-d'œuvre en résonance avec le Centre Pompidou",
+   "Open Studio Lisa Ouakil : « Dans les échelles de la lumière »",
+   "Johanna Calle. Photo Graphias, 2007-2027",
+   "André Derain. L'art est un jeu",
+   "Ma Kelu. Le souffle et le vide",
+   "Les Maîtres d’art et le Japon : la transmission des savoir-faire",
+   "En volume ! Donner corps à la mode",
+   "Plier, déplier. Cacher, célébrer. L'art du paravent japonais",
+   "Corée. Le royaume des lettrés (1600-1900)",
+   "Épices et merveilles. Naviguer sur l'océan Indien"
+  ]
  }
 ]

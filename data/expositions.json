@@ -1,98 +1,36 @@
 {
- "genere": "2026-12-03T05:33:06+00:00",
- "jour": "2026-12-03",
+ "genere": "2026-12-04T06:18:34+00:00",
+ "jour": "2026-12-04",
  "api_ok": true,
- "total": 332,
+ "total": 347,
  "par_tarif": {
-  "gratuit": 181,
+  "gratuit": 182,
   "gratuit_sous_condition": 9,
-  "payant": 142,
+  "payant": 156,
   "inconnu": 0
  },
  "nouvelles": [
-  "qfap-128667",
-  "qfap-128709",
-  "qfap-128692",
-  "qfap-128704"
+  "qfap-128779",
+  "qfap-128732",
+  "qfap-128736",
+  "qfap-128750",
+  "qfap-128747",
+  "qfap-124908",
+  "qfap-126429",
+  "qfap-127379",
+  "qfap-128734",
+  "qfap-128790",
+  "qfap-128746",
+  "qfap-128726",
+  "qfap-124909",
+  "qfap-128730",
+  "qfap-128741",
+  "qfap-128742",
+  "qfap-128731",
+  "qfap-128743"
  ],
- "avec_affluence": 64,
+ "avec_affluence": 68,
  "expositions": [
-  {
-   "id": "qfap-127703",
-   "titre": "Artichaut de Décembre : apéro et concert baroque",
-   "resume": "Le jeudi 3 décembre, l’Atelier AOFLO ouvre ses portes le temps d’un apéro, avec un concert baroque du duo Folia Barroca à 20h.",
-   "debut": "2026-12-03",
-   "fin": "2026-12-03",
-   "horaires": "Le jeudi 03 décembre 2026 de 18h30 à 21h30",
-   "lieu": "Atelier AOFLO",
-   "adresse": "32 rue Rebeval, 75019 Paris",
-   "lat": 48.8743030041802,
-   "lon": 2.37805497943333,
-   "thematiques": [
-    "Autres"
-   ],
-   "tarif": {
-    "type": "gratuit",
-    "prix_min": 0,
-    "billetterie": "https://www.monbendo.fr/fr/events/artichaut-de-decembre-2026"
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/17/huge-853e2bab4271c83589c6a03af0a1bb1e.png",
-   "lien": "https://www.paris.fr/evenements/artichaut-de-decembre-apero-et-concert-baroque-127703",
-   "accessible": true,
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-11-19"
-  },
-  {
-   "id": "qfap-128250",
-   "titre": "Exposition - Echo",
-   "resume": "Exposition photographique de Firas Abdullah. Vernissage : mardi 8 décembre à 19h.",
-   "debut": "2026-12-03",
-   "fin": "2026-12-03",
-   "horaires": "Le jeudi 03 décembre 2026 de à Fermé du jeudi 03 décembre 2026 au jeudi 24 décembre 2026",
-   "lieu": "Centre Paris Anim Victoire Tinayre - Ligue de l'enseignement",
-   "adresse": "24 Rue Daviel, 75013 Paris",
-   "lat": 48.856578,
-   "lon": 2.351828,
-   "thematiques": [
-    "Photographie",
-    "Histoire & patrimoine"
-   ],
-   "tarif": {
-    "type": "gratuit",
-    "prix_min": 0
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2025/10/16/huge-401ad951d9caeb0526565c6dfaf20bcd.jpg",
-   "lien": "https://www.paris.fr/evenements/exposition-echo-128250",
-   "accessible": true,
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-11-26"
-  },
-  {
-   "id": "qfap-126561",
-   "titre": "Reminiscence – exposition de KR",
-   "resume": "Première exposition personnelle de KR : une histoire d’amour entre Dieu et une âme, racontée en neuf tableaux écrits à la main à l’encre dorée. Entrée libre.",
-   "debut": "2026-11-22",
-   "fin": "2026-12-03",
-   "horaires": "Du dimanche 22 novembre 2026 au jeudi 03 décembre 2026 : samedi, dimanche de 11h00 à 20h00 vendredi de 17h00 à 21h00 jeudi de 14h00 à 21h00 lundi, mardi, mercredi de 14h00 à 20h00",
-   "lieu": "Galerie Le Cerisier",
-   "adresse": "42, quai des Célestins, 75004 Paris",
-   "lat": 48.8532350067297,
-   "lon": 2.35860200708666,
-   "thematiques": [
-    "Art contemporain",
-    "Histoire & patrimoine"
-   ],
-   "tarif": {
-    "type": "gratuit",
-    "detail": "Horaires de Jeudi 3 décembre : 11h – 17h.",
-    "prix_min": 0,
-    "billetterie": "https://www.instagram.com/kindreminiscence"
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/10/29/huge-326808a9307d2c6edc5eceb462990dd0.png",
-   "lien": "https://www.paris.fr/evenements/reminiscence-exposition-de-kr-126561",
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-11-03"
-  },
   {
    "id": "qfap-127356",
    "titre": "Street art : 70 artistes exposent leurs œuvres à la mairie du 5e arrondissement de Paris",
@@ -1409,6 +1347,31 @@
    "accessible": true,
    "source": "Que faire à Paris (Open Data Ville de Paris)",
    "vu_le": "2026-11-03"
+  },
+  {
+   "id": "qfap-128790",
+   "titre": "Open Studio Lisa Ouakil : « Dans les échelles de la lumière »",
+   "resume": "Rejoignez-nous pour « Dans les échelles de la lumière », une résidence-exposition personnelle de l’artiste parisienne Lisa Ouakil. Se déroulant à l’historique Atelier 11 de la Cité Falguière et organisée par L’AiR Arts, l’exposition présente un corpus d’œuvres récentes, en dialogue avec l’histoire du lieu et des artistes qui y ont travaillé.",
+   "debut": "2026-12-05",
+   "fin": "2026-12-17",
+   "horaires": "Le jeudi 17 décembre 2026 de 16h00 à 20h00 Le samedi 05 décembre 2026 de 16h00 à 20h00",
+   "lieu": "Atelier 11",
+   "adresse": "11 cité Falguière, 75015 Paris",
+   "lat": 48.8406680192988,
+   "lon": 2.31207900788266,
+   "thematiques": [
+    "Art contemporain"
+   ],
+   "tarif": {
+    "type": "gratuit",
+    "prix_min": 0,
+    "reservation": true,
+    "billetterie": "https://www.helloasso.com/associations/l-air-arts/evenements/dans-les-echelles-de-la-lumiere"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/03/huge-73f2bee387ca3a2ff0b16190791c4da8.jpg",
+   "lien": "https://www.paris.fr/evenements/open-studio-lisa-ouakil-dans-les-echelles-de-la-lumiere-128790",
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-04"
   },
   {
    "id": "qfap-126885",
@@ -3044,6 +3007,34 @@
    "vu_le": "2026-11-03"
   },
   {
+   "id": "qfap-128732",
+   "titre": "Benoit Marini. Turbulence / Empreintes invisibles",
+   "resume": "Dans le cadre du programme dédié au dialogue entre l’architecture et l'art contemporain, la Cité de l’architecture et du patrimoine invite Benoit Marini au sein de la salle Montoire / Galerie des peintures murales. Il y présente deux oeuvres, Turbulence (2025) et Empreintes invisibles (2026).",
+   "debut": "2026-10-16",
+   "fin": "2027-01-03",
+   "horaires": "Du vendredi 16 octobre 2026 au dimanche 03 janvier 2027 : jeudi de 11h00 à 21h00 lundi, mercredi, vendredi, samedi, dimanche de 11h00 à 19h00",
+   "lieu": "Cité de l'architecture et du patrimoine",
+   "adresse": "1 , place du Trocadéro et du 11 Novembre, 75016 Paris",
+   "lat": 48.8629049988756,
+   "lon": 2.28834196100399,
+   "thematiques": [
+    "Art contemporain",
+    "Beaux-arts",
+    "Histoire & patrimoine"
+   ],
+   "tarif": {
+    "type": "payant",
+    "detail": "De 10 à 13 euros.",
+    "prix_min": 13.0,
+    "reservation": true,
+    "billetterie": "https://www.citedelarchitecture.fr/fr/agenda/exposition/benoit-marini"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/03/huge-c451df91a622bd40881088fc445fbb63.jpg",
+   "lien": "https://www.paris.fr/evenements/benoit-marini-turbulence-empreintes-invisibles-128732",
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-04"
+  },
+  {
    "id": "qfap-117737",
    "titre": "Daniel Dezeuze",
    "resume": "Le Musée d’Art Moderne de Paris entretient, par son histoire, un lien privilégié avec le groupe Supports/Surfaces, qu’il présenta pour la première fois sous cette appellation à l’ARC en 1970. Parmi ses fondateurs, Daniel Dezeuze (né en 1942) occupe une place déterminante.",
@@ -3236,6 +3227,33 @@
    }
   },
   {
+   "id": "qfap-124908",
+   "titre": "Kennedy Yanko. Ce qui nous rassemble",
+   "resume": "Artiste américaine de renom, Kennedy Yanko présente un ensemble inédit d’œuvres en regard des moulages de la Cité.",
+   "debut": "2026-10-16",
+   "fin": "2027-01-03",
+   "horaires": "Du vendredi 16 octobre 2026 au dimanche 03 janvier 2027 : jeudi de 11h00 à 21h00 lundi, mercredi, vendredi, samedi, dimanche de 11h00 à 19h00",
+   "lieu": "Cité de l'architecture et du patrimoine",
+   "adresse": "1, place du Trocadéro et du 11 Novembre, 75016 Paris",
+   "lat": 48.8629049988756,
+   "lon": 2.28834196100399,
+   "thematiques": [
+    "Art contemporain"
+   ],
+   "tarif": {
+    "type": "payant",
+    "detail": "De 0 à 13 euros.",
+    "prix_min": 13.0,
+    "reservation": true,
+    "billetterie": "https://billetterie.citedelarchitecture.fr/Exhibitions/Register?ID=88e54dde-aa8d-ed11-a2dd-b6a507c45f96"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/11/12/huge-db36fafb47c3d649e83d3f85d1e8c23c.jpg",
+   "lien": "https://www.paris.fr/evenements/kennedy-yanco-124908",
+   "accessible": true,
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-04"
+  },
+  {
    "id": "qfap-127436",
    "titre": "Kennedy Yanko. Ce qui nous rassemble",
    "resume": "Dans le cadre du programme dédié au dialogue entre l’architecture et l'art contemporain, la Cité de l’architecture et du patrimoine invite Kennedy Yanko, artiste américaine de premier plan, à investir ses espaces. Elle y présente un ensemble inédit de sculptures conçu en résonance avec les moulages de la galerie Carlu, offrant un regard contemporain sur cet espace.",
@@ -3319,6 +3337,34 @@
    "accessible": true,
    "source": "Que faire à Paris (Open Data Ville de Paris)",
    "vu_le": "2026-11-03"
+  },
+  {
+   "id": "qfap-124909",
+   "titre": "Ma Kelu. Le souffle et le vide",
+   "resume": "Pour sa première exposition en France, l’artiste chinois Ma Kelu fait dialoguer ses peintures abstraites avec les fresques médiévales de la Cité.",
+   "debut": "2026-10-16",
+   "fin": "2027-01-03",
+   "horaires": "Du vendredi 16 octobre 2026 au dimanche 03 janvier 2027 : jeudi de 11h00 à 21h00 lundi, mercredi, vendredi, samedi, dimanche de 11h00 à 19h00",
+   "lieu": "Cité de l'architecture et du patrimoine",
+   "adresse": "1, place du Trocadéro et du 11 Novembre, 75016 Paris",
+   "lat": 48.8629049988756,
+   "lon": 2.28834196100399,
+   "thematiques": [
+    "Art contemporain",
+    "Beaux-arts"
+   ],
+   "tarif": {
+    "type": "payant",
+    "detail": "De 10 à 13 euros.",
+    "prix_min": 13.0,
+    "reservation": true,
+    "billetterie": "https://billetterie.citedelarchitecture.fr/Exhibitions/Register?ID=88e54dde-aa8d-ed11-a2dd-b6a507c45f96"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/03/huge-3fd814c26c87c2e16f477279cb1edb8a.jpg",
+   "lien": "https://www.paris.fr/evenements/ma-kelu-124909",
+   "accessible": true,
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-04"
   },
   {
    "id": "qfap-117739",
@@ -4285,6 +4331,32 @@
    "vu_le": "2026-11-03"
   },
   {
+   "id": "qfap-128730",
+   "titre": "Les Maîtres d’art et le Japon : la transmission des savoir-faire",
+   "resume": "La France et le Japon partagent la même attention portée à la préservation, à la transmission et à l’enrichissement des savoir-faire d’exception. Les métiers d'art sont vivants et constituent un véritable patrimoine immatériel de l'humanité. Le titre de Maître d'art a été créé par le ministère de la Culture français à l'instar du titre de Trésor national vivant au Japon. Ces deux dispositifs désig",
+   "debut": "2026-12-08",
+   "fin": "2027-01-16",
+   "horaires": "Du mardi 08 décembre 2026 au samedi 16 janvier 2027 : mardi, mercredi, jeudi, vendredi, samedi de 11h00 à 19h00",
+   "lieu": "Maison de la culture du Japon à Paris",
+   "adresse": "101 bis, quai Jacques Chirac, 75015 Paris",
+   "lat": 48.8547789952042,
+   "lon": 2.28934200587187,
+   "thematiques": [
+    "Beaux-arts",
+    "Histoire & patrimoine",
+    "Design, mode & arts déco"
+   ],
+   "tarif": {
+    "type": "gratuit",
+    "prix_min": 0,
+    "billetterie": "https://www.mcjp.fr/fr/la-mcjp/actualites/les-maitres-d-art-et-le-japon"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/03/huge-b42ac35c2bf636be28424f320d8ba57c.jpg",
+   "lien": "https://www.paris.fr/evenements/les-maitres-d-art-et-le-japon-la-transmission-des-savoir-faire-128730",
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-04"
+  },
+  {
    "id": "qfap-127128",
    "titre": "Rebekka Deubner. Strip",
    "resume": "Un fond rouge-orangé, presque incandescent. Une boucle jaune irrégulière, attachée par un petit anneau à ce qui semble être un fragment de tissu dont on distingue les coutures desquelles s’échappent quelques fils élimés. La matière a été portée, s’est même certainement adaptée à la forme d’un corps. Quelque chose semble s’être inscrit là, dans la tension même de la matière, à la surface brillante ",
@@ -4494,6 +4566,31 @@
     "score": 6.104,
     "source": "Liste Wikipédia (Club Innovation Culture / ministère de la Culture)"
    }
+  },
+  {
+   "id": "qfap-126429",
+   "titre": "\"Lucky Luke, icône de la pop culture\" en exposition !",
+   "resume": "À l’occasion des 80 ans de Lucky Luke, France Télévisions et la Ville de Paris mettent à l’honneur ce personnage emblématique de la bande dessinée en proposant une exposition gratuite du 15 décembre 2026 au 18 janvier 2027 rue de Rivoli près de l’Hôtel de Ville.",
+   "debut": "2026-12-15",
+   "fin": "2027-01-18",
+   "horaires": "Du mardi 15 décembre 2026 au lundi 18 janvier 2027 :",
+   "lieu": "Grilles de l'Hôtel de Ville",
+   "adresse": "29 rue de Rivoli, 75004 Paris",
+   "lat": 48.8570190169183,
+   "lon": 2.35284799819479,
+   "thematiques": [
+    "Beaux-arts",
+    "Architecture & ville",
+    "Street art & BD"
+   ],
+   "tarif": {
+    "type": "gratuit",
+    "prix_min": 0
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/03/huge-46272a65a641a9c388ef7aa52fcc5565.png",
+   "lien": "https://www.paris.fr/evenements/lucky-luke-icone-de-la-pop-culture-en-exposition-126429",
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-04"
   },
   {
    "id": "qfap-117964",
@@ -5928,6 +6025,43 @@
    "vu_le": "2026-11-03"
   },
   {
+   "id": "qfap-127379",
+   "titre": "Le cirque, fabrique de l'art moderne",
+   "resume": "Pendant près d’un siècle, de 1873 à 1972, le cirque fait battre le cœur de Montmartre. À quelques pas des ateliers du Bateau-Lavoir, le Cirque Fernando, devenu par la suite le Cirque Medrano, s’impose comme l’un des hauts lieux de la vie parisienne. Derrière les prouesses des acrobates, l’éclat des costumes et la magie de la piste, des générations de peintres découvrent un terrain d’expérimentatio",
+   "debut": "2026-10-16",
+   "fin": "2027-02-14",
+   "horaires": "Le dimanche 14 février 2027 de 10h00 à 18h00",
+   "lieu": "Musée de Montmartre",
+   "adresse": "12, rue Cortot, 75018 Paris",
+   "lat": 48.8877039909771,
+   "lon": 2.34062600989856,
+   "thematiques": [
+    "Beaux-arts",
+    "Histoire & patrimoine",
+    "Design, mode & arts déco"
+   ],
+   "tarif": {
+    "type": "payant",
+    "detail": "De 9 à 16 euros.",
+    "prix_min": 16.0,
+    "reservation": true,
+    "billetterie": "https://museedemontmartre.tickeasy.com/fr-FR/accueil"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/03/huge-a63ead29f7f98f2e1d22f5073ec489bd.jpg",
+   "lien": "https://www.paris.fr/evenements/le-cirque-fabrique-de-l-art-moderne-127379",
+   "accessible": true,
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-04",
+   "affluence": {
+    "visiteurs": 75407,
+    "annee": 0,
+    "lieu": "musée de Montmartre",
+    "niveau": 0,
+    "score": 4.877,
+    "source": "Fréquentation des Musées de France (ministère de la Culture, data.gouv.fr)"
+   }
+  },
+  {
    "id": "qfap-117953",
    "titre": "Toi et ta bande. Exposition collective",
    "resume": "L’exposition « Toi et ta bande » rassemble des pratiques d’artistes et de collectifs situé·es sur des territoires variés – campagne, haute montagne, insularité – et dont le point commun est de choisir d’être à l’écart des centres urbains.",
@@ -6660,7 +6794,7 @@
   },
   {
    "id": "qfap-128692",
-   "titre": "Exposition Clémence Pollet et ses petits mondes aux éditions Hong-Feï",
+   "titre": "Exposition : Petits mondes et compagnie",
    "resume": "A l'occasion du Mois du livre et de la petite enfance dans les bibliothèques du 19ème",
    "debut": "2027-01-15",
    "fin": "2027-02-28",
@@ -7301,6 +7435,40 @@
    "vu_le": "2026-11-29"
   },
   {
+   "id": "qfap-128731",
+   "titre": "Corée. Le royaume des lettrés (1600-1900)",
+   "resume": "L’exposition Corée, le royaume des lettrés (1600-1900) est organisée en partenariat avec l’Université de Corée. Elle propose une immersion dans l’univers des yangban, l’élite lettrée qui a profondément marqué la culture artistique et matérielle du royaume de Chosŏn (1392-1910).",
+   "debut": "2026-11-20",
+   "fin": "2027-04-04",
+   "horaires": "Du vendredi 20 novembre 2026 au dimanche 04 avril 2027 : mardi, mercredi, jeudi, vendredi, samedi, dimanche de 10h00 à 18h00",
+   "lieu": "Musée Cernuschi - Musée des arts de l'Asie de la Ville de Paris",
+   "adresse": "7 avenue Velasquez, 75008 Paris",
+   "lat": 48.879638,
+   "lon": 2.312456,
+   "thematiques": [
+    "Autres"
+   ],
+   "tarif": {
+    "type": "payant",
+    "detail": "De 0 à 12 euros.",
+    "prix_min": 12.0,
+    "reservation": true,
+    "billetterie": "https://www.parismusees.paris.fr/fr/exposition/coree"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/03/huge-7bd70fc6f5b6a76ea25c5e90da28892c.png",
+   "lien": "https://www.paris.fr/evenements/coree-le-royaume-des-lettres-1600-1900-128731",
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-04",
+   "affluence": {
+    "visiteurs": 93885,
+    "annee": 2019,
+    "lieu": "musée Cernuschi, musée des arts de l'Asie de la ville de Paris",
+    "niveau": 0,
+    "score": 4.973,
+    "source": "Fréquentation des Musées de France (ministère de la Culture, data.gouv.fr)"
+   }
+  },
+  {
    "id": "qfap-117960",
    "titre": "L'appel des profondeurs. Une aventure sous les mers de l'Antiquité à nos jours",
    "resume": "À Paris, l’exposition « L’appel des profondeurs. Une aventure sous les mers de l’Antiquité à nos jours » du 14 octobre 2026 au 4 avril 2027 constitue le point d’orgue du cycle « L'appel des profondeurs ». Elle explore, à travers près de 280 œuvres, la fascination humaine pour les abysses, entre sciences, imaginaires et conquête des profondeurs.",
@@ -7566,6 +7734,31 @@
     "score": 5.837,
     "source": "Fréquentation des Musées de France (ministère de la Culture, data.gouv.fr)"
    }
+  },
+  {
+   "id": "qfap-128750",
+   "titre": "Urbex & Graffiti : Immersion en raffinerie",
+   "resume": "Fluctuart présente une exposition inédite consacrée à l’exploration urbaine à travers le regard croisé de deux artistes majeurs de la scène Urbex : Antonin Katre et Jonk.",
+   "debut": "2027-01-14",
+   "fin": "2027-04-18",
+   "horaires": "Du jeudi 14 janvier 2027 au dimanche 18 avril 2027 : jeudi, vendredi, samedi de 12h00 à 02h00 mercredi, dimanche de 12h00 à 00h00",
+   "lieu": "FLUCTUART, Centre d’art urbain",
+   "adresse": "2 port du Gros Caillou, 75007 Paris",
+   "lat": 48.8630329905371,
+   "lon": 2.30992997172751,
+   "thematiques": [
+    "Street art & BD"
+   ],
+   "tarif": {
+    "type": "gratuit",
+    "prix_min": 0,
+    "billetterie": "https://fluctuart.fr/event/exposition-urbex-graffiti-immersion-en-raffinerie/"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/03/huge-9062eae22b49a3d7a529b7484201f669.jpg",
+   "lien": "https://www.paris.fr/evenements/urbex-graffiti-immersion-en-raffinerie-128750",
+   "accessible": true,
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-04"
   },
   {
    "id": "qfap-126793",
@@ -7908,6 +8101,32 @@
    }
   },
   {
+   "id": "qfap-128746",
+   "titre": "Johanna Calle. Photo Graphias, 2007-2027",
+   "resume": "De janvier à mai 2027, LE BAL présentera une exposition consacrée au travail de l’artiste colombienne Johanna Calle. Un ensemble d’oeuvres réalisées dés la fin des années 1990 retracera ainsi plus de vingt ans de travaux menés avec et à partir de la photographie.",
+   "debut": "2027-01-15",
+   "fin": "2027-05-23",
+   "horaires": "Du vendredi 15 janvier 2027 au dimanche 23 mai 2027 : mercredi de 12h00 à 20h00 jeudi, vendredi, samedi, dimanche de 12h00 à 19h00",
+   "lieu": "Le BAL",
+   "adresse": "6, impasse de la Défense, 75018 Paris",
+   "lat": 48.8853040006409,
+   "lon": 2.32721898813136,
+   "thematiques": [
+    "Photographie"
+   ],
+   "tarif": {
+    "type": "payant",
+    "detail": "Billetterie à&nbsp;venir.",
+    "reservation": true,
+    "billetterie": "https://www.le-bal.fr/2026/11/johanna-calle-photo-graphias-2007-2027"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/03/huge-3f94de2f0e0a0491b46696cad1f2579d.png",
+   "lien": "https://www.paris.fr/evenements/johanna-calle-photo-graphias-2007-2027-128746",
+   "accessible": true,
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-04"
+  },
+  {
    "id": "qfap-127316",
    "titre": "Jonathas de Andrade. Gueule de bois tropicale et autres histoires",
    "resume": "Profondément intéressé par l’histoire politique, culturelle et identitaire de son pays, Jonathas de Andrade revisite des traditions populaires, des images vernaculaires, des textes de référence dans les domaines des sciences sociales. Il recompose ainsi un récit personnel sur le passé, invitant à la réflexion sur des thèmes universels tels que le racisme, la classe sociale, le travail et la nature",
@@ -7990,6 +8209,34 @@
    "vu_le": "2026-11-03"
   },
   {
+   "id": "qfap-128734",
+   "titre": "Chefs-d'œuvre en résonance avec le Centre Pompidou",
+   "resume": "À l’occasion des vingt ans de la Cité de l’architecture et du patrimoine, et des cinquante ans du Centre Pompidou, des chefs d’œuvre du Musée national d’art moderne investissent les collections permanentes de la Cité. Une opportunité exceptionnelle d’explorer les liens qui unissent l’art, l’architecture et le patrimoine.",
+   "debut": "2027-02-03",
+   "fin": "2027-06-14",
+   "horaires": "Du mercredi 03 février 2027 au lundi 14 juin 2027 : jeudi de 11h00 à 21h00 lundi, mercredi, vendredi, samedi, dimanche de 11h00 à 19h00",
+   "lieu": "Cité de l'architecture et du patrimoine",
+   "adresse": "1 , place du Trocadéro et du 11 Novembre, 75016 Paris",
+   "lat": 48.8629049988756,
+   "lon": 2.28834196100399,
+   "thematiques": [
+    "Art contemporain",
+    "Histoire & patrimoine",
+    "Design, mode & arts déco"
+   ],
+   "tarif": {
+    "type": "payant",
+    "detail": "De 0 à 13 euros.",
+    "prix_min": 13.0,
+    "reservation": true,
+    "billetterie": "https://www.citedelarchitecture.fr/fr/agenda/exposition/chefs-doeuvre-en-resonance"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/03/huge-f378e4de548c57d83dedb7ca0a4a1b50.png",
+   "lien": "https://www.paris.fr/evenements/chefs-d-oeuvre-en-resonance-avec-le-centre-pompidou-128734",
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-04"
+  },
+  {
    "id": "qfap-123949",
    "titre": "L’expo 4 pattes – Semons nos résistances",
    "resume": "Le MAIF Social Club invite l’équipe de La Cité des bébés (Cité des Sciences) sur un temps dédié aux 0-23 mois et leurs accompagnateurs.",
@@ -8070,6 +8317,33 @@
    "vu_le": "2026-11-11"
   },
   {
+   "id": "qfap-128742",
+   "titre": "Plier, déplier. Cacher, célébrer. L'art du paravent japonais",
+   "resume": "Scènes de batailles ou de divertissements, jardins fleuris ou moments intimes de la vie quotidienne, la splendeur incomparable des paravents japonais se dévoile à Guimet !",
+   "debut": "2027-03-10",
+   "fin": "2027-07-05",
+   "horaires": "Du mercredi 10 mars 2027 au lundi 05 juillet 2027 : lundi, mercredi, jeudi, vendredi, samedi, dimanche de 10h00 à 18h00",
+   "lieu": "Musée Guimet",
+   "adresse": "6, place d'Iéna, 75016 Paris",
+   "lat": 48.8650189986755,
+   "lon": 2.29370202044663,
+   "thematiques": [
+    "Sciences & nature"
+   ],
+   "tarif": {
+    "type": "payant",
+    "detail": "De 0 à 15 euros.",
+    "prix_min": 15.0,
+    "reservation": true,
+    "billetterie": "https://www.guimet.fr/fr/expositions/plier-deplier-cacher-celebrer-lart-du-paravent-japonais"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/03/huge-a5b56295f3af06fd953bd17f34b8211c.jpg",
+   "lien": "https://www.paris.fr/evenements/plier-deplier-cacher-celebrer-l-art-du-paravent-japonais-128742",
+   "accessible": true,
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-04"
+  },
+  {
    "id": "qfap-127411",
    "titre": "ÉCRANS SOUS CONTRAINTES. Le Cinéma pendant l’Occupation",
    "resume": "Entre 1940 et 1944, dans un pays occupé, sous couvre-feu, rationné, les salles de cinéma ne désemplissent pas. Romances légères, comédies, films historiques et adaptations littéraires, films policiers ou fantastiques animent les écrans de Paris et de province. Actualités et documentaires de propagande les précèdent en début de séance. Entre ces images, des sous-textes idéologiques infusent les pro",
@@ -8094,6 +8368,34 @@
    "lien": "https://www.paris.fr/evenements/ecrans-sous-contraintes-le-cinema-pendant-l-occupation-127411",
    "source": "Que faire à Paris (Open Data Ville de Paris)",
    "vu_le": "2026-11-11"
+  },
+  {
+   "id": "qfap-128779",
+   "titre": "Écrans sous contraintes : le cinéma pendant l'Occupation",
+   "resume": "En partenariat avec l'ECPAD et l'INA, la Fondation reconstitue le paysage cinématographique de la France pendant l'Occupation.",
+   "debut": "2026-11-27",
+   "fin": "2027-07-10",
+   "horaires": "Du vendredi 27 novembre 2026 au samedi 10 juillet 2027 :",
+   "lieu": "Fondation Jérôme Seydoux-Pathé",
+   "adresse": "73 avenue des Gobelins, 75013 Paris",
+   "lat": 48.856578,
+   "lon": 2.351828,
+   "thematiques": [
+    "Histoire & patrimoine",
+    "Architecture & ville"
+   ],
+   "tarif": {
+    "type": "payant",
+    "detail": "Accès aux espaces d'exposition uniquement De 3 à 5 euros. Billet couplé 1 séance de cinéma + accès aux espaces d'exposition&nbsp;: De 4 à 7 euros.",
+    "prix_min": 5.0,
+    "reservation": true,
+    "billetterie": "https://www.fondation-jeromeseydoux-pathe.com/event/3348"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/03/huge-5aca9ad0804f039993e02e09512cd1e5.jpg",
+   "lien": "https://www.paris.fr/evenements/ecrans-sous-contraintes-le-cinema-pendant-l-occupation-128779",
+   "accessible": true,
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-04"
   },
   {
    "id": "qfap-117989",
@@ -8128,15 +8430,15 @@
    "fin": "2027-07-11",
    "horaires": "Du vendredi 20 novembre 2026 au dimanche 11 juillet 2027 :",
    "lieu": "Cité de l'Économie",
-   "adresse": "1 Place du Général Catroux, 75017 Paris",
-   "lat": 48.856578,
-   "lon": 2.351828,
+   "adresse": "1, place du Général Catroux, 75017 Paris",
+   "lat": 48.8819550112271,
+   "lon": 2.31069498803032,
    "thematiques": [
     "Histoire & patrimoine"
    ],
    "tarif": {
     "type": "gratuit_sous_condition",
-    "detail": "Billet couplé : Exposition permanente et exposition temporaire gratuite incluse&nbsp;",
+    "detail": "Billet couplé : Exposition permanente et exposition temporaire gratuite incluse&nbsp; Le billet vous donne accès à l'exposition permanente et gratuite Une Histoire d'Argent - De l'or aux cryptos .",
     "prix_min": 0,
     "reservation": true,
     "billetterie": "https://tickets.citeco.fr/fr-FR/mes-billets-2?famille=2618937818560400017"
@@ -8369,6 +8671,41 @@
    "vu_le": "2026-11-03"
   },
   {
+   "id": "qfap-128726",
+   "titre": "André Derain. L'art est un jeu",
+   "resume": "Le musée Bourdelle et le musée d’art moderne de Troyes, collections nationales Pierre et Denise Lévy, s’associent pour présenter « André Derain. L’art est un jeu ». Cette exposition inédite explore la formidable capacité de cet artiste majeur du 20e siècle à expérimenter, explorer de nouvelles disciplines et éprouver la matière.",
+   "debut": "2027-04-01",
+   "fin": "2027-08-01",
+   "horaires": "Du jeudi 01 avril 2027 au dimanche 01 août 2027 : mardi, mercredi, jeudi, vendredi, samedi, dimanche de 10h00 à 18h00",
+   "lieu": "Musée Bourdelle",
+   "adresse": "18, rue Antoine Bourdelle, 75015 Paris",
+   "lat": 48.842975,
+   "lon": 2.318588,
+   "thematiques": [
+    "Beaux-arts",
+    "Histoire & patrimoine",
+    "Design, mode & arts déco"
+   ],
+   "tarif": {
+    "type": "payant",
+    "reservation": true,
+    "billetterie": "https://www.bourdelle.paris.fr/visiter/expositions/andre-derain-lart-est-un-jeu"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/03/huge-598565677a111ddc8d1a424d668ce8e8.png",
+   "lien": "https://www.paris.fr/evenements/andre-derain-l-art-est-un-jeu-128726",
+   "accessible": true,
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-04",
+   "affluence": {
+    "visiteurs": 167414,
+    "annee": 2021,
+    "lieu": "musée Bourdelle",
+    "niveau": 0,
+    "score": 5.224,
+    "source": "Fréquentation des Musées de France (ministère de la Culture, data.gouv.fr)"
+   }
+  },
+  {
    "id": "qfap-116796",
    "titre": "Lady Liberté. De la sueur, de l’audace, du génie",
    "resume": "Une expérience immersive au cœur de la construction de la Statue de la Liberté.",
@@ -8570,6 +8907,33 @@
    "vu_le": "2026-11-03"
   },
   {
+   "id": "qfap-128743",
+   "titre": "Épices et merveilles. Naviguer sur l'océan Indien",
+   "resume": "Ce printemps, Guimet vous invite à un extraordinaire périple à travers l’océan Indien.",
+   "debut": "2027-05-12",
+   "fin": "2027-09-06",
+   "horaires": "Du mercredi 12 mai 2027 au lundi 06 septembre 2027 : lundi, mercredi, jeudi, vendredi, samedi, dimanche de 10h00 à 18h00",
+   "lieu": "Musée Guimet",
+   "adresse": "6, place d'Iéna, 75016 Paris",
+   "lat": 48.8650189986755,
+   "lon": 2.29370202044663,
+   "thematiques": [
+    "Sciences & nature"
+   ],
+   "tarif": {
+    "type": "payant",
+    "detail": "De 0 à 15 euros.",
+    "prix_min": 15.0,
+    "reservation": true,
+    "billetterie": "https://www.guimet.fr/fr/expositions/epices-et-merveilles"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/03/huge-7a9b028290d58d389fc2df80b40a61dd.jpg",
+   "lien": "https://www.paris.fr/evenements/epices-et-merveilles-naviguer-sur-l-ocean-indien-128743",
+   "accessible": true,
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-04"
+  },
+  {
    "id": "qfap-127408",
    "titre": "Collection Bemberg. Chefs-d’œuvre de Véronèse à Bonnard",
    "resume": "5 siècles de création, près de 180 œuvres et le goût singulier d'un collectionneur : pour la première fois à Paris, le Grand Palais présente des chefs-d'œuvre emblématiques de la Collection Bemberg. Véronèse, Bonnard, Cranach, Sickert, Morisot, Picasso… explorez la richesse d’une collection privée parmi les plus remarquables en France !",
@@ -8721,6 +9085,97 @@
    "lien": "https://www.paris.fr/evenements/petite-histoire-sommaire-de-la-photographie-a-travers-les-fonds-des-archives-de-paris-123186",
    "source": "Que faire à Paris (Open Data Ville de Paris)",
    "vu_le": "2026-11-28"
+  },
+  {
+   "id": "qfap-128736",
+   "titre": "SURF ! Une (brève) histoire de la glisse",
+   "resume": "Avec sa prochaine exposition d’été, le musée devient LE spot des amateurs de surf à Paris ! De ses origines dans les vagues du Pacifique jusqu’à Brice de Nice, l’exposition retrace l’histoire de cet art de vivre devenu phénomène planétaire en franchissant les frontières du sport pour imprégner la pop culture.",
+   "debut": "2027-06-02",
+   "fin": "2027-10-03",
+   "horaires": "Du mercredi 02 juin 2027 au dimanche 03 octobre 2027 : lundi, mercredi, jeudi, vendredi, samedi, dimanche de 11h00 à 19h00",
+   "lieu": "Musée National de la Marine / Palais de Chaillot",
+   "adresse": "17, Place du Trocadéro, 75016 Paris",
+   "lat": 48.8627138288854,
+   "lon": 2.28248596074702,
+   "thematiques": [
+    "Histoire & patrimoine"
+   ],
+   "tarif": {
+    "type": "payant",
+    "detail": "De 0 à 15 euros.",
+    "prix_min": 15.0,
+    "reservation": true,
+    "billetterie": "https://www.musee-marine.fr/nos-musees/paris/expositions-et-evenements/les-expositions/surf-une-breve-histoire-de-la-glisse.html"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/03/huge-79597ffcdd8d34185d1a85e0be268d93.jpeg",
+   "lien": "https://www.paris.fr/evenements/surf-une-breve-histoire-de-la-glisse-128736",
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-04",
+   "affluence": {
+    "visiteurs": 292355,
+    "annee": 2018,
+    "lieu": "musée national de la marine",
+    "niveau": 1,
+    "score": 5.466,
+    "source": "Fréquentation des Musées de France (ministère de la Culture, data.gouv.fr)"
+   }
+  },
+  {
+   "id": "qfap-128741",
+   "titre": "En volume ! Donner corps à la mode",
+   "resume": "Avec l’exposition « En volume ! Donner corps à la mode », le Palais Galliera explore les multiples façons de construire, de transformer ou de réinventer la silhouette, du 17e siècle à nos jours, en plaçant le corps au cœur de son approche.",
+   "debut": "2026-12-12",
+   "fin": "2027-10-17",
+   "horaires": "Du samedi 12 décembre 2026 au dimanche 17 octobre 2027 : vendredi de 10h00 à 21h00 mardi, mercredi, jeudi, samedi, dimanche de 10h00 à 18h00",
+   "lieu": "Palais Galliera - musée de la Mode de Paris",
+   "adresse": "10 avenue Pierre 1er de Serbie, 75016 Paris",
+   "lat": 48.865964,
+   "lon": 2.296443,
+   "thematiques": [
+    "Histoire & patrimoine",
+    "Design, mode & arts déco"
+   ],
+   "tarif": {
+    "type": "payant",
+    "detail": "De 12 à 14 euros.",
+    "prix_min": 14.0,
+    "reservation": true,
+    "billetterie": "https://www.palaisgalliera.paris.fr/expositions/en-volume-donner-corps-la-mode"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/03/huge-b0114dbaa48527bddb3df8acb016668c.png",
+   "lien": "https://www.paris.fr/evenements/en-volume-donner-corps-a-la-mode-128741",
+   "accessible": true,
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-04"
+  },
+  {
+   "id": "qfap-128747",
+   "titre": "Machine arrière #3 : l'autochrome",
+   "resume": "Lumière sur le troisième volet de la série d'expositions Machine arrière à la Cité des sciences et de l’industrie ! Objectif : vous offrir un voyage à rebours dans l’histoire de la photographie couleur. De la profusion des images contemporaines aux premières expérimentations autour de l'autochrome, plongez dans un récit qui retrace les défis techniques et les contextes culturels ayant façonné la p",
+   "debut": "2026-12-01",
+   "fin": "2027-11-28",
+   "horaires": "Du mardi 01 décembre 2026 au dimanche 28 novembre 2027 : dimanche de 10h00 à 19h00 mardi, mercredi, jeudi, vendredi, samedi de 10h00 à 18h00",
+   "lieu": "Cité des sciences et de l'Industrie",
+   "adresse": "30 Avenue Corentin Cariou, 75019 Paris",
+   "lat": 48.89568,
+   "lon": 2.387654,
+   "thematiques": [
+    "Photographie",
+    "Art contemporain",
+    "Sciences & nature",
+    "Société & monde"
+   ],
+   "tarif": {
+    "type": "payant",
+    "detail": "De 12 à 15 euros.",
+    "prix_min": 15.0,
+    "reservation": true,
+    "billetterie": "https://www.cite-sciences.fr/fr/au-programme/expos-temporaires/machine-arriere-3-lautochrome"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/03/huge-5f490213fc9306d3908ae68ac3ec2973.jpg",
+   "lien": "https://www.paris.fr/evenements/machine-arriere-3-l-autochrome-128747",
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-04"
   },
   {
    "id": "qfap-48697",
