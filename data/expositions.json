@@ -1,62 +1,25 @@
 {
- "genere": "2026-12-04T06:18:34+00:00",
- "jour": "2026-12-04",
+ "genere": "2026-12-05T14:41:08+00:00",
+ "jour": "2026-12-05",
  "api_ok": true,
- "total": 347,
+ "total": 352,
  "par_tarif": {
-  "gratuit": 182,
+  "gratuit": 187,
   "gratuit_sous_condition": 9,
   "payant": 156,
   "inconnu": 0
  },
  "nouvelles": [
-  "qfap-128779",
-  "qfap-128732",
-  "qfap-128736",
-  "qfap-128750",
-  "qfap-128747",
-  "qfap-124908",
-  "qfap-126429",
-  "qfap-127379",
-  "qfap-128734",
-  "qfap-128790",
-  "qfap-128746",
-  "qfap-128726",
-  "qfap-124909",
-  "qfap-128730",
-  "qfap-128741",
-  "qfap-128742",
-  "qfap-128731",
-  "qfap-128743"
+  "qfap-128852",
+  "qfap-128808",
+  "qfap-128803",
+  "qfap-128817",
+  "qfap-128804",
+  "qfap-128835",
+  "qfap-128661"
  ],
  "avec_affluence": 68,
  "expositions": [
-  {
-   "id": "qfap-127356",
-   "titre": "Street art : 70 artistes exposent leurs œuvres à la mairie du 5e arrondissement de Paris",
-   "resume": "Du 19 novembre au 4 décembre 2026, le Prix du Graffiti et du Street Art investit la mairie du 5e arrondissement de Paris pour une exposition réunissant 70 artistes. Une occasion de découvrir toute la diversité de l'art urbain contemporain, de voter pour son œuvre préférée et même de s'offrir une création originale !",
-   "debut": "2026-11-19",
-   "fin": "2026-12-04",
-   "horaires": "Du jeudi 19 novembre 2026 au vendredi 04 décembre 2026 :",
-   "lieu": "salle René Capitant, mairie du 5e arrondissement de Paris",
-   "adresse": "21, place du Panthéon, 75005 Paris",
-   "lat": 48.846191986858,
-   "lon": 2.3445810109119,
-   "thematiques": [
-    "Art contemporain",
-    "Street art & BD"
-   ],
-   "tarif": {
-    "type": "gratuit",
-    "prix_min": 0,
-    "billetterie": "https://www.graffart.fr/"
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/10/huge-42389737c1a0f42b0946d0edfc501be7.png",
-   "lien": "https://www.paris.fr/evenements/street-art-70-artistes-exposent-leurs-oeuvres-a-la-mairie-du-5e-arrondissement-de-paris-127356",
-   "accessible": true,
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-11-11"
-  },
   {
    "id": "qfap-127287",
    "titre": "Expo-Atelier | Sortie au musée et atelier collage",
@@ -584,7 +547,7 @@
    "resume": "La 16e édition du SoBD, salon de la bande dessinée au cœur de Paris, se tient du vendredi 4 au dimanche 6 décembre 2026 à la Halle des Blancs Manteaux. L’entrée est libre et gratuite. Près de 70 exposants et près de 150 auteurs sont attendus.",
    "debut": "2026-12-04",
    "fin": "2026-12-06",
-   "horaires": "Le vendredi 04 décembre 2026 de 16h00 à 20h00 Du samedi 05 décembre 2026 au dimanche 06 décembre 2026 : samedi, dimanche de 11h00 à 19h00",
+   "horaires": "Du samedi 05 décembre 2026 au dimanche 06 décembre 2026 : samedi, dimanche de 11h00 à 19h00",
    "lieu": "Halle des Blancs Manteaux",
    "adresse": "48, rue Vielle du Temple, 75004 Paris",
    "lat": 48.8582610054213,
@@ -1426,6 +1389,30 @@
    "vu_le": "2026-11-11"
   },
   {
+   "id": "qfap-128835",
+   "titre": "Noir Vivant",
+   "resume": "une exploration dense et plurielle de la couleur noire.",
+   "debut": "2026-12-14",
+   "fin": "2026-12-18",
+   "horaires": "Du dimanche 13 décembre 2026 au vendredi 18 décembre 2026 : lundi, mercredi, jeudi, vendredi, samedi de 13h00 à 18h00",
+   "lieu": "Art vivienne galerie",
+   "adresse": "30 galerie Vivienne, 75002 Paris 2e",
+   "lat": 48.856578,
+   "lon": 2.351828,
+   "thematiques": [
+    "Art contemporain"
+   ],
+   "tarif": {
+    "type": "gratuit",
+    "prix_min": 0,
+    "billetterie": "https://www.instagram.com/art_field21/"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/04/huge-56dfa1cb318bbb2704b127f2803b52f4.jpg",
+   "lien": "https://www.paris.fr/evenements/noir-vivant-128835",
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-05"
+  },
+  {
    "id": "qfap-124445",
    "titre": "U2 : Une histoire irlandaise",
    "resume": "À l’occasion du 50e anniversaire du légendaire groupe, le CCI est heureux d’accueillir dans sa cour l'exposition de photographies U2 : Une histoire irlandaise, organisée conjointement par Tourisme Irlandais et Paris Match.",
@@ -1552,6 +1539,30 @@
    "vu_le": "2026-11-11"
   },
   {
+   "id": "qfap-128804",
+   "titre": "Explorations",
+   "resume": "Pour cette exposition intitulée « Explorations », l’accent est mis sur les volumes. Chaque participant.e est invité à présenter une oeuvre en trois dimensions.",
+   "debut": "2026-11-26",
+   "fin": "2026-12-19",
+   "horaires": "Du jeudi 26 novembre 2026 au samedi 19 décembre 2026 : mardi, mercredi, jeudi, vendredi, samedi de 13h00 à 19h00",
+   "lieu": "Fondation Taylor",
+   "adresse": "1, ruye la Bruyère, 75009 Paris",
+   "lat": 48.8788149826596,
+   "lon": 2.33686798360984,
+   "thematiques": [
+    "Art contemporain"
+   ],
+   "tarif": {
+    "type": "gratuit",
+    "prix_min": 0
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/03/huge-313f5e5996d810b6eecaf63c45882ba0.jpg",
+   "lien": "https://www.paris.fr/evenements/explorations-128804",
+   "accessible": true,
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-05"
+  },
+  {
    "id": "qfap-128582",
    "titre": "Exposition : Carte Blanche à Thibault Le Forestier",
    "resume": "Questions de Lumière. Exposition Collective de : Thomas Cartron, Zélie Doffémont, Morgane Fourey, Marc-Antoine Garnier, Kacha Legrand, Laurent Martin, Rosa Quillien, Christian Tangre, François Trocquet. Sous le patronage de Thibault Le Forestier. « Questions de lumière », une exposition collective à la Galerie du Haut-Pavé qui explore la lumière comme matière artistique, moyen de perception et enj",
@@ -1599,6 +1610,30 @@
    "accessible": true,
    "source": "Que faire à Paris (Open Data Ville de Paris)",
    "vu_le": "2026-11-03"
+  },
+  {
+   "id": "qfap-128661",
+   "titre": "Fenua, rêveries polynésiennes",
+   "resume": "Dans l'Éphémère Galerie de Comptoir des Voyages, rue Saint-Victor à Paris, l’artiste Anne Steinlein expose Fenua, rêveries polynésiennes. En tahitien, le fenua désigne la terre, le pays auquel on appartient et que les Polynésiens portent profondément en eux. Un lien intime que la peintre voyageuse a, elle aussi, tissé avec la Polynésie, en s’imprégnant de ses paysages et de ses couleurs au fil de ",
+   "debut": "2026-12-09",
+   "fin": "2026-12-19",
+   "horaires": "Du jeudi 10 décembre 2026 au samedi 19 décembre 2026 : samedi de 11h30 à 18h30 lundi, mardi, mercredi, jeudi, vendredi de 12h00 à 18h30 Le mercredi 09 décembre 2026 de 18h00 à 20h30",
+   "thematiques": [
+    "Art contemporain",
+    "Beaux-arts",
+    "Design, mode & arts déco",
+    "Architecture & ville",
+    "Société & monde"
+   ],
+   "tarif": {
+    "type": "gratuit",
+    "prix_min": 0,
+    "billetterie": "https://www.comptoirdesvoyages.fr/blog-voyage/polynesie/exposition-fenua-reveries-polynesiennes/pyf"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/02/huge-4e6044968f40cd9d5e8d7f1a2d7e7fe1.jpg",
+   "lien": "https://www.paris.fr/evenements/fenua-reveries-polynesiennes-128661",
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-05"
   },
   {
    "id": "qfap-128544",
@@ -1654,6 +1689,32 @@
    "accessible": true,
    "source": "Que faire à Paris (Open Data Ville de Paris)",
    "vu_le": "2026-11-17"
+  },
+  {
+   "id": "qfap-128803",
+   "titre": "Supplément d’âme",
+   "resume": "Un dialogue sensible s’instaure entre les figures modelées d’Éric Vanel, explorant avec la force et l’intensité du vivant, les dessins de Mathilde du Mesnildot, où circule l’énergie entre les êtres, et la peinture de Jan K., instinctive et pleine de liberté.",
+   "debut": "2026-11-26",
+   "fin": "2026-12-19",
+   "horaires": "Du jeudi 26 novembre 2026 au samedi 19 décembre 2026 : mardi, mercredi, jeudi, vendredi, samedi de 13h00 à 19h00",
+   "lieu": "Fondation Taylor",
+   "adresse": "1, rue la Bruyère, 75009 Paris",
+   "lat": 48.8788149826596,
+   "lon": 2.33686798360984,
+   "thematiques": [
+    "Art contemporain",
+    "Beaux-arts",
+    "Design, mode & arts déco"
+   ],
+   "tarif": {
+    "type": "gratuit",
+    "prix_min": 0
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/03/huge-a0445fc458fb524f93033ec7b205f5b1.jpg",
+   "lien": "https://www.paris.fr/evenements/supplement-d-ame-128803",
+   "accessible": true,
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-05"
   },
   {
    "id": "qfap-126876",
@@ -1963,6 +2024,31 @@
    "vu_le": "2026-11-07"
   },
   {
+   "id": "qfap-128356",
+   "titre": "Hokkaido à Paris : œuvres et collection d'hiver d'ARC+",
+   "resume": "Le collectif associatif ARC+ présente des œuvres et une collection d'hiver nées d'un voyage à Hokkaido, au nord du Japon.",
+   "debut": "2026-12-21",
+   "fin": "2026-12-23",
+   "horaires": "Du lundi 21 décembre 2026 au mercredi 23 décembre 2026 : lundi, mardi, mercredi, jeudi de 10h00 à 20h00",
+   "lieu": "118 Rue de Turenne",
+   "adresse": "118 Rue de Turenne, 75003 Paris",
+   "lat": 48.8634639879984,
+   "lon": 2.3647890250966,
+   "thematiques": [
+    "Art contemporain",
+    "Société & monde"
+   ],
+   "tarif": {
+    "type": "gratuit",
+    "prix_min": 0
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/11/26/huge-e39b1de1e830456e1e9c28178a1d8a87.jpg",
+   "lien": "https://www.paris.fr/evenements/hokkaido-a-paris-oeuvres-et-collection-d-hiver-d-arc-128356",
+   "accessible": true,
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-02"
+  },
+  {
    "id": "qfap-127520",
    "titre": "Là où le sol pousse",
    "resume": "Une exploration artistique et sensorielle du monde des sols par Anaïs Tondeur et ses invités.",
@@ -2068,56 +2154,6 @@
    "lien": "https://www.paris.fr/evenements/chris-lovasoa-kauffmann-mammoth-steps-125776",
    "source": "Que faire à Paris (Open Data Ville de Paris)",
    "vu_le": "2026-11-03"
-  },
-  {
-   "id": "qfap-127878",
-   "titre": "Exposition solo « La gravité ascendante » : Xia JiQing",
-   "resume": "LooLooLook Gallery présente « La gravité ascendante » , la première exposition personnelle à Paris de l’artiste chinois Xia JiQing. Inscrite dans le projet curatorial indépendant 2026–2027 de la galerie, l’exposition réunit des œuvres où le charbon de bois, matière transformée par le feu, devient un élément de construction. Par ses reliefs, ses textures et ses formes géométriques, l’artiste explor",
-   "debut": "2026-12-03",
-   "fin": "2026-12-24",
-   "horaires": "Du jeudi 03 décembre 2026 au jeudi 24 décembre 2026 : lundi, mardi, jeudi, vendredi, samedi de 11h00 à 19h00",
-   "lieu": "LooLooLook Gallery",
-   "adresse": "12 rue de la Sourdière, 75001 Paris",
-   "lat": 48.8656550174885,
-   "lon": 2.33207202625093,
-   "thematiques": [
-    "Art contemporain",
-    "Beaux-arts",
-    "Sciences & nature"
-   ],
-   "tarif": {
-    "type": "gratuit",
-    "prix_min": 0
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/19/huge-d343a11d8d09c183866400149d161e23.jpg",
-   "lien": "https://www.paris.fr/evenements/exposition-solo-la-gravite-ascendante-xia-jiqing-127878",
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-11-21"
-  },
-  {
-   "id": "qfap-128356",
-   "titre": "Hokkaido à Paris : œuvres et collection d'hiver d'ARC+",
-   "resume": "Le collectif associatif ARC+ présente des œuvres et une collection d'hiver nées d'un voyage à Hokkaido, au nord du Japon.",
-   "debut": "2026-12-21",
-   "fin": "2026-12-24",
-   "horaires": "Du lundi 21 décembre 2026 au jeudi 24 décembre 2026 : lundi, mardi, mercredi, jeudi de 10h00 à 20h00",
-   "lieu": "17 Rue des Filles du Calvaire",
-   "adresse": "17 Rue des Filles du Calvaire, 75003 Paris",
-   "lat": 48.8627809886182,
-   "lon": 2.36592603026233,
-   "thematiques": [
-    "Art contemporain",
-    "Société & monde"
-   ],
-   "tarif": {
-    "type": "gratuit",
-    "prix_min": 0
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/26/huge-e39b1de1e830456e1e9c28178a1d8a87.jpg",
-   "lien": "https://www.paris.fr/evenements/hokkaido-a-paris-oeuvres-et-collection-d-hiver-d-arc-128356",
-   "accessible": true,
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-12-02"
   },
   {
    "id": "qfap-116280",
@@ -2952,6 +2988,31 @@
    "vu_le": "2026-11-25"
   },
   {
+   "id": "qfap-128817",
+   "titre": "Exposition Juanjo Guarnido - « Le Dernier Croque-Mitaine »",
+   "resume": "La Galerie 9e Art expose en cette fin d’année des œuvres (dont certaines font plus d'un mètre) de l’album « Le Dernier Croque-Mitaine », un projet original mêlant narration, illustration et composition musicale.",
+   "debut": "2026-12-10",
+   "fin": "2027-01-02",
+   "horaires": "Le jeudi 10 décembre 2026 de 18h00 à 20h00 Du vendredi 11 décembre 2026 au samedi 02 janvier 2027 : mercredi, jeudi, vendredi, samedi de 14h00 à 19h00 mercredi, jeudi, vendredi, samedi de 11h00 à 13h00",
+   "lieu": "Galerie 9e art",
+   "adresse": "4, rue Crétet, 75009 Paris",
+   "lat": 48.8819470065096,
+   "lon": 2.34162597094738,
+   "thematiques": [
+    "Art contemporain",
+    "Street art & BD"
+   ],
+   "tarif": {
+    "type": "gratuit",
+    "prix_min": 0,
+    "billetterie": "https://www.galerie9art.fr/?content=home"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/04/huge-0e5c7d07778c4845dd9db0b8a9da391b.png",
+   "lien": "https://www.paris.fr/evenements/exposition-juanjo-guarnido-le-dernier-croque-mitaine-128817",
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-05"
+  },
+  {
    "id": "qfap-127961",
    "titre": "Manger, être mangé – Exposition jeunesse à la bibliothèque Hergé",
    "resume": "À travers une sélection d'affiches, de dessins, d'illustrations et de livres issus des collections patrimoniales de l'Heure Joyeuse, l'exposition propose un parcours surprenant au cœur des histoires qui nourrissent l'imaginaire des petits et des grands.",
@@ -3063,7 +3124,7 @@
   },
   {
    "id": "qfap-128298",
-   "titre": "Exposition «Lumières d'Hiver»",
+   "titre": "Exposition « Lumières d'Hiver »",
    "resume": "Découvrez la variété des lumières d'hiver, immortalisées par les photographes National Geographic.",
    "debut": "2026-12-08",
    "fin": "2027-01-03",
@@ -3777,6 +3838,31 @@
    "accessible": true,
    "source": "Que faire à Paris (Open Data Ville de Paris)",
    "vu_le": "2026-11-03"
+  },
+  {
+   "id": "qfap-128808",
+   "titre": "Et si entrer dans une galerie devenait aussi naturel que dans une boutique ?",
+   "resume": "Découvrez notre prochaine exposition, où l’art contemporain devient accessible par son emplacement au cœur de Paris et par des prix plus justes, en direct des artistes. Du 24 décembre au 9 janvier 2027.",
+   "debut": "2026-12-24",
+   "fin": "2027-01-09",
+   "horaires": "Du jeudi 24 décembre 2026 au samedi 09 janvier 2027 : lundi, mardi, mercredi, jeudi, vendredi, samedi, dimanche de 14h00 à 19h30",
+   "lieu": "Galerie Etienne de Causans",
+   "adresse": "25 rue de Seine, 75006 Paris",
+   "lat": 48.8562860194856,
+   "lon": 2.33671099056338,
+   "thematiques": [
+    "Art contemporain",
+    "Sciences & nature"
+   ],
+   "tarif": {
+    "type": "gratuit",
+    "prix_min": 0,
+    "billetterie": "https://www.laboutiquedart.com/"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/04/huge-4cb0d0a3540443b35b9604fee06c09ca.jpg",
+   "lien": "https://www.paris.fr/evenements/et-si-pousser-la-porte-d-une-galerie-devenait-aussi-naturel-que-pousser-celle-d-une-boutique-128808",
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-05"
   },
   {
    "id": "qfap-127792",
@@ -6730,6 +6816,30 @@
    "lien": "https://www.paris.fr/evenements/marek-piasecki-a-friday-person-127131",
    "source": "Que faire à Paris (Open Data Ville de Paris)",
    "vu_le": "2026-11-06"
+  },
+  {
+   "id": "qfap-128852",
+   "titre": "Photo-graphismes : exposition du Club Les Maréchaux",
+   "resume": "Avoir l'œil pour repérer les lignes droites, courbes ou sinueuses, remarquer les formes et leur répétition, souligner les contrastes et enfin donner à voir le graphisme dans notre quotidien. Voici le défi que se sont donné les amateurs des photographes du Club Les Maréchaux.",
+   "debut": "2027-01-12",
+   "fin": "2027-02-27",
+   "horaires": "Du mardi 12 janvier 2027 au samedi 27 février 2027 : mardi, mercredi, jeudi, vendredi, samedi de 13h00 à 18h00",
+   "lieu": "Bibliothèque Louise Walser-Gaillard",
+   "adresse": "26, rue Chaptal, 75009 Paris",
+   "lat": 48.881097,
+   "lon": 2.332299,
+   "thematiques": [
+    "Photographie"
+   ],
+   "tarif": {
+    "type": "gratuit",
+    "prix_min": 0
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/04/huge-210620b545cf3cda3b23718ed7e66b51.jpg",
+   "lien": "https://www.paris.fr/evenements/photo-graphismes-exposition-du-club-les-marechaux-128852",
+   "accessible": true,
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-05"
   },
   {
    "id": "qfap-126898",
