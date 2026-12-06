@@ -1,360 +1,17 @@
 {
- "genere": "2026-12-05T14:41:08+00:00",
- "jour": "2026-12-05",
+ "genere": "2026-12-06T14:39:55+00:00",
+ "jour": "2026-12-06",
  "api_ok": true,
- "total": 352,
+ "total": 339,
  "par_tarif": {
-  "gratuit": 187,
+  "gratuit": 174,
   "gratuit_sous_condition": 9,
   "payant": 156,
   "inconnu": 0
  },
- "nouvelles": [
-  "qfap-128852",
-  "qfap-128808",
-  "qfap-128803",
-  "qfap-128817",
-  "qfap-128804",
-  "qfap-128835",
-  "qfap-128661"
- ],
- "avec_affluence": 68,
+ "nouvelles": [],
+ "avec_affluence": 67,
  "expositions": [
-  {
-   "id": "qfap-127287",
-   "titre": "Expo-Atelier | Sortie au musée et atelier collage",
-   "resume": "Une sortie au musée et un atelier collage organisé par le CPA Mado Robin",
-   "debut": "2026-11-28",
-   "fin": "2026-12-05",
-   "horaires": "Le samedi 05 décembre 2026 de 14h00 à 15h30",
-   "lieu": "Centre Paris Anim’ Mado Robin",
-   "adresse": "84 rue Mstislav Rostropovitch, 75017 Paris",
-   "lat": 48.891928,
-   "lon": 2.310292,
-   "thematiques": [
-    "Autres"
-   ],
-   "tarif": {
-    "type": "gratuit",
-    "detail": "Inscription à l'accueil du Centre&nbsp; ou par téléphone",
-    "prix_min": 0,
-    "reservation": true
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/09/huge-e73c7f5d5fe032935d5adf479ba4812a.png",
-   "lien": "https://www.paris.fr/evenements/expo-atelier-sortie-au-musee-et-ateleir-collage-127287",
-   "accessible": true,
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-11-10"
-  },
-  {
-   "id": "qfap-127794",
-   "titre": "Exposition - MARINI - Héros & Héroïnes",
-   "resume": "Enrico Marini se penche sur la figure du héros dans cette nouvelle exposition. Une sélection d’illustrations mettent à l’honneur les héroïnes et héros les plus emblématiques de son imaginaire est exposée dans la Galerie 9e art.",
-   "debut": "2026-11-13",
-   "fin": "2026-12-05",
-   "horaires": "Du vendredi 13 novembre 2026 au samedi 05 décembre 2026 : mercredi, jeudi, vendredi, samedi de 11h00 à 13h00 mercredi, jeudi, vendredi, samedi de 14h00 à 19h00",
-   "lieu": "Galerie 9e art",
-   "adresse": "4, rue Crétet, 75009 Paris",
-   "lat": 48.8819470065096,
-   "lon": 2.34162597094738,
-   "thematiques": [
-    "Art contemporain",
-    "Street art & BD"
-   ],
-   "tarif": {
-    "type": "gratuit",
-    "prix_min": 0,
-    "billetterie": "https://www.galerie9art.fr/?content=home"
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/18/huge-7dda128211b471c04a70267913086ab5.png",
-   "lien": "https://www.paris.fr/evenements/exposition-marini-heros-heroines-127794",
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-11-20"
-  },
-  {
-   "id": "qfap-127259",
-   "titre": "Exposition : élans de solidarité envers les animaux",
-   "resume": "À travers des photographies, des dessins et des aquarelles, découvrez deux initiatives solidaires qui témoignent de l’engagement de femmes et d’hommes en faveur des animaux.",
-   "debut": "2026-12-01",
-   "fin": "2026-12-05",
-   "horaires": "Du mardi 01 décembre 2026 au samedi 05 décembre 2026 : samedi de 14h00 à 17h30 mardi, mercredi, jeudi, vendredi de 10h00 à 17h30",
-   "lieu": "Maison de l'animal en ville - Jane Goodall",
-   "adresse": "Chai de Bercy, 41 rue Paul Belmondo, 75012 Paris",
-   "lat": 48.836209,
-   "lon": 2.382589,
-   "thematiques": [
-    "Photographie",
-    "Beaux-arts",
-    "Sciences & nature"
-   ],
-   "tarif": {
-    "type": "gratuit",
-    "prix_min": 0
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/23/huge-acbecef46018149fe6ae9499d33eb666.jpg",
-   "lien": "https://www.paris.fr/evenements/exposition-elans-de-solidarite-envers-les-animaux-127259",
-   "accessible": true,
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-11-25"
-  },
-  {
-   "id": "qfap-117595",
-   "titre": "Exposition de cartes pop-up et capsules sonores",
-   "resume": "Découvrez la recette du bonheur : bien mélanger des bibliothécaires, des personnes vivant en structures d’hébergement, des associations solidaires, des artistes, vous, et les plats sont prêts !",
-   "debut": "2026-11-28",
-   "fin": "2026-12-05",
-   "horaires": "Du samedi 28 novembre 2026 au samedi 05 décembre 2026 :",
-   "lieu": "Bibliothèque Maurice Genevoix",
-   "adresse": "19 rue Tristan Tzara, 75018 Paris",
-   "lat": 48.894965,
-   "lon": 2.363901,
-   "thematiques": [
-    "Autres"
-   ],
-   "tarif": {
-    "type": "gratuit",
-    "detail": "Plus d'information auprès des bibliothécaires, par téléphone au 01 46 07 35 05 ou par mail à bibliotheque.maurice-genevoix@paris.fr&nbsp;",
-    "prix_min": 0
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/06/17/huge-ede9630f0f9627c4620fdb7777cb6a1e.jpg",
-   "lien": "https://www.paris.fr/evenements/cri-ses-117595",
-   "accessible": true,
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-11-03"
-  },
-  {
-   "id": "qfap-126872",
-   "titre": "Galerie du Haut Pavé : Exposition de Clément ETIENNE",
-   "resume": "L'esthétique de Clément Étienne est une alchimie entre matière, temps, théâtre et cinéma, où la transformation, l'incertitude et la mémoire des processus sont au cœur de l'expérience artistique.",
-   "debut": "2026-11-10",
-   "fin": "2026-12-05",
-   "horaires": "Du mardi 10 novembre 2026 au samedi 05 décembre 2026 : mardi, mercredi, jeudi, vendredi, samedi de 14h30 à 18h30",
-   "lieu": "Galerie du Haut Pavé",
-   "adresse": "3 quai Montebello, 75005 Paris",
-   "lat": 48.8514820154996,
-   "lon": 2.34995397848542,
-   "thematiques": [
-    "Art contemporain",
-    "Histoire & patrimoine"
-   ],
-   "tarif": {
-    "type": "gratuit",
-    "prix_min": 0,
-    "billetterie": "https://www.haut-pave.org"
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/10/30/huge-3c55c80b758d8afd61b4d97cff129688.png",
-   "lien": "https://www.paris.fr/evenements/galerie-du-haut-pave-exposition-de-clement-etienne-126872",
-   "accessible": true,
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-11-03"
-  },
-  {
-   "id": "qfap-103282",
-   "titre": "La Maison de l'animal : toute la programmation",
-   "resume": "La Maison de l’animal vous accueille du 30 novembre au 5 décembre 2026, sur le thème du Noël solidaire des animaux.",
-   "debut": "2026-11-30",
-   "fin": "2026-12-05",
-   "horaires": "Du lundi 30 novembre 2026 au samedi 05 décembre 2026 : samedi de 13h30 à 17h30 mardi, mercredi, jeudi, vendredi de 10h00 à 17h30 lundi de 14h00 à 17h30",
-   "lieu": "Maison de l'animal en ville - Jane Goodall",
-   "adresse": "Chai de Bercy, 41 rue Paul Belmondo, 75012 Paris",
-   "lat": 48.836209,
-   "lon": 2.382589,
-   "thematiques": [
-    "Sciences & nature"
-   ],
-   "tarif": {
-    "type": "gratuit",
-    "detail": "Réservation obligatoire pour certains ateliers ou conférences (voir les conditions sur les pages Que faire à Paris des événements).",
-    "prix_min": 0
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2025/11/13/huge-871f4d3fbafbf6e7f32de7fc362699e0.jpg",
-   "lien": "https://www.paris.fr/evenements/la-maison-de-l-animal-toute-la-programmation-103282",
-   "accessible": true,
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-11-13"
-  },
-  {
-   "id": "qfap-123227",
-   "titre": "Les Reines du Bois : expo photo de Françoise Evenou",
-   "resume": "\"C'est en me confiant vos histoires que le mot reine a surgi. Reine de la nuit, reine du bois, reine de beauté. Alors j'ai longtemps cherché une couronne, symbole de dignité, et quand je te l'ai montrée, Melissa, j'ai vu tes yeux briller. Tu m'as dit : « Reviens plus tard, je veux me préparer comme une reine. »",
-   "debut": "2026-11-04",
-   "fin": "2026-12-05",
-   "horaires": "Du mercredi 04 novembre 2026 au samedi 05 décembre 2026 : mardi, mercredi, jeudi, vendredi, samedi de 13h00 à 18h00",
-   "lieu": "Bibliothèque Marguerite Durand (BMD)",
-   "adresse": "79 rue Nationale, 75013 Paris",
-   "lat": 48.826787,
-   "lon": 2.36644,
-   "thematiques": [
-    "Photographie",
-    "Histoire & patrimoine"
-   ],
-   "tarif": {
-    "type": "gratuit",
-    "prix_min": 0
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/09/05/huge-b7bfb1c6a3861946a4403a2d14b62509.jpg",
-   "lien": "https://www.paris.fr/evenements/les-reines-du-bois-expo-photo-de-francoise-evenou-123227",
-   "accessible": true,
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-11-03"
-  },
-  {
-   "id": "qfap-115512",
-   "titre": "Les métiers d'art dans les photographies de François Kollar",
-   "resume": "Dans le cadre du bicentenaire de la photographie (2026-2027), la bibliothèque Forney propose une exposition de photographies de François Kollar qui, entre 1931 et 1934, a immortalisé la France au travail.",
-   "debut": "2026-09-03",
-   "fin": "2026-12-05",
-   "horaires": "Du jeudi 03 septembre 2026 au samedi 05 décembre 2026 :",
-   "lieu": "Jardin Monica Vitti (de l'Hôtel de Sens)",
-   "adresse": "7 rue des Nonnains d'Hyères, 75004 Paris",
-   "lat": 48.854082,
-   "lon": 2.358263,
-   "thematiques": [
-    "Photographie",
-    "Histoire & patrimoine",
-    "Design, mode & arts déco"
-   ],
-   "tarif": {
-    "type": "gratuit",
-    "prix_min": 0
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/07/04/huge-affe821bd52c4540a0b1be98df227847.jpg",
-   "lien": "https://www.paris.fr/evenements/les-metiers-d-art-dans-les-photographies-de-francois-kollar-115512",
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-11-03"
-  },
-  {
-   "id": "qfap-128667",
-   "titre": "Marché de Noël à Césure",
-   "resume": "Pour célébrer la fin d’année 2026, Césure (5e) vous invite à son marché annuel entre stands de créations et ateliers ludiques sous un prisme toujours plus solidaire et inclusif.",
-   "debut": "2026-12-05",
-   "fin": "2026-12-05",
-   "horaires": "Le samedi 05 décembre 2026 de 13h00 à 20h00",
-   "lieu": "Césure",
-   "adresse": "13 rue Santeuil, 75005 Paris",
-   "lat": 48.8401410071366,
-   "lon": 2.35418097225678,
-   "thematiques": [
-    "Autres"
-   ],
-   "tarif": {
-    "type": "gratuit",
-    "prix_min": 0,
-    "billetterie": "https://cesure.paris/evenements/marche-dhiver-2026/"
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/12/02/huge-c199f88c535a86c2307b6f0241921e57.png",
-   "lien": "https://www.paris.fr/evenements/marche-de-noel-a-cesure-128667",
-   "accessible": true,
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-12-03"
-  },
-  {
-   "id": "qfap-128031",
-   "titre": "Paris 1871 - La Commune, soulèvement et insurrection",
-   "resume": "Découvrez une collection particulière d'archives photographiques et de photomontages illustrant les premiers photoreportages de guerre civile : barricades, ruines de Paris (rue de Rivoli, chute de la colonne Vendôme) et portraits des acteurs de l'insurrection.",
-   "debut": "2026-10-23",
-   "fin": "2026-12-05",
-   "horaires": "Du vendredi 23 octobre 2026 au samedi 05 décembre 2026 : mercredi, jeudi, vendredi, samedi de 14h00 à 18h00",
-   "lieu": "Librairie et Galerie Saint-Michel",
-   "adresse": "17 quai Saint-Michel, 75005 Paris",
-   "lat": 48.8532930094997,
-   "lon": 2.34565598999413,
-   "thematiques": [
-    "Photographie",
-    "Histoire & patrimoine"
-   ],
-   "tarif": {
-    "type": "gratuit",
-    "prix_min": 0
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/23/huge-c1789f45e4dffd9ff300512037af7fd0.jpg",
-   "lien": "https://www.paris.fr/evenements/paris-1871-la-commune-soulevement-et-insurrection-128031",
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-11-24"
-  },
-  {
-   "id": "qfap-127698",
-   "titre": "Théâtre d'atelier, une exposition de Quentin Garel",
-   "resume": "Théâtre d'atelier, la nouvelle exposition de Quentin Garel !",
-   "debut": "2026-11-18",
-   "fin": "2026-12-05",
-   "horaires": "Du mercredi 18 novembre 2026 au samedi 05 décembre 2026 :",
-   "lieu": "Galerie Area Paris",
-   "adresse": "46B RUE DE PARADIS, 75010 Paris",
-   "lat": 48.856578,
-   "lon": 2.351828,
-   "thematiques": [
-    "Art contemporain",
-    "Histoire & patrimoine"
-   ],
-   "tarif": {
-    "type": "gratuit",
-    "prix_min": 0
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/17/huge-84bd0c9352437e97cae87c9e5e5284b0.jpg",
-   "lien": "https://www.paris.fr/evenements/theatre-d-atelier-quentin-garel-127698",
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-11-19"
-  },
-  {
-   "id": "qfap-127030",
-   "titre": "« Synergies entre tradition et modernité - l’artisanat japonais à la pointe de l’innovation » - 14e édition",
-   "resume": "L'artisanat japonais d'excellence en provenance de 24 villes et départements. Dans le cadre de l'exposition-vente de CLAIR Paris à la Maison de la culture du Japon à Paris.",
-   "debut": "2026-11-24",
-   "fin": "2026-12-05",
-   "horaires": "Du mardi 24 novembre 2026 au samedi 05 décembre 2026 : mardi, mercredi, jeudi, vendredi, samedi de 11h00 à 19h00",
-   "lieu": "Maison de la culture du Japon à Paris",
-   "adresse": "101 bis quai Jacques Chirac, 75015 Paris",
-   "lat": 48.8547789952042,
-   "lon": 2.28934200587187,
-   "thematiques": [
-    "Design, mode & arts déco",
-    "Architecture & ville"
-   ],
-   "tarif": {
-    "type": "gratuit",
-    "prix_min": 0
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/03/huge-f443287652ef5a357bf604d6cae44bd8.jpg",
-   "lien": "https://www.paris.fr/evenements/synergies-entre-tradition-et-modernite-l-artisanat-japonais-a-la-pointe-de-l-innovation-14e-edition-127030",
-   "accessible": true,
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-11-04"
-  },
-  {
-   "id": "qfap-128452",
-   "titre": "«Ruy Blas» : concert et master classe pianoforte",
-   "resume": "En lien avec l'exposition « Ruy Blas », ce concert vous propose une exploration de l’imaginaire musical espagnol au XIXe siècle.",
-   "debut": "2026-12-02",
-   "fin": "2026-12-05",
-   "horaires": "Du mercredi 02 décembre 2026 au samedi 05 décembre 2026 : jeudi, samedi de 19h00 à 20h00 mercredi, jeudi de 10h00 à 12h00",
-   "lieu": "Maison de Victor Hugo",
-   "adresse": "6 place des Vosges, 75004 Paris",
-   "lat": 48.854821,
-   "lon": 2.366132,
-   "thematiques": [
-    "Histoire & patrimoine"
-   ],
-   "tarif": {
-    "type": "gratuit",
-    "prix_min": 0,
-    "reservation": true,
-    "billetterie": "https://framaforms.org/concert-a-la-maison-de-victor-hugo-ruy-blas-1794997910"
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/27/huge-17a79c0af5e485ee2c5646e647e4f665.jpg",
-   "lien": "https://www.paris.fr/evenements/ruy-blas-concert-et-master-classe-pianoforte-128452",
-   "accessible": true,
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-11-30",
-   "affluence": {
-    "visiteurs": 100,
-    "annee": 2019,
-    "lieu": "maison de Victor Hugo",
-    "niveau": 0,
-    "score": 2.0,
-    "source": "Fréquentation des Musées de France (ministère de la Culture, data.gouv.fr)"
-   }
-  },
   {
    "id": "qfap-128417",
    "titre": "Expo-vente d'artisanat africain organisée par l'association Ecole Fatou Kaba",
@@ -1317,7 +974,7 @@
    "resume": "Rejoignez-nous pour « Dans les échelles de la lumière », une résidence-exposition personnelle de l’artiste parisienne Lisa Ouakil. Se déroulant à l’historique Atelier 11 de la Cité Falguière et organisée par L’AiR Arts, l’exposition présente un corpus d’œuvres récentes, en dialogue avec l’histoire du lieu et des artistes qui y ont travaillé.",
    "debut": "2026-12-05",
    "fin": "2026-12-17",
-   "horaires": "Le jeudi 17 décembre 2026 de 16h00 à 20h00 Le samedi 05 décembre 2026 de 16h00 à 20h00",
+   "horaires": "Le jeudi 17 décembre 2026 de 16h00 à 20h00",
    "lieu": "Atelier 11",
    "adresse": "11 cité Falguière, 75015 Paris",
    "lat": 48.8406680192988,
@@ -1978,7 +1635,7 @@
    "resume": "Exposition gratuite présentée aux Archives de Paris dans le cadre du bicentenaire de la photographie",
    "debut": "2026-09-17",
    "fin": "2026-12-23",
-   "horaires": "Le samedi 12 décembre 2026 de 09h30 à 17h00 Le samedi 05 décembre 2026 de 09h30 à 17h00 Du jeudi 17 septembre 2026 au mercredi 23 décembre 2026 : mardi, mercredi, jeudi, vendredi de 13h30 à 17h30 lundi de 13h30 à 17h30",
+   "horaires": "Le samedi 12 décembre 2026 de 09h30 à 17h00 Du jeudi 17 septembre 2026 au mercredi 23 décembre 2026 : mardi, mercredi, jeudi, vendredi de 13h30 à 17h30 lundi de 13h30 à 17h30",
    "lieu": "Hall des Archives de Paris",
    "adresse": "18 boulevard Sérurier, 75019 Paris",
    "lat": 48.856578,
@@ -3288,33 +2945,6 @@
    }
   },
   {
-   "id": "qfap-124908",
-   "titre": "Kennedy Yanko. Ce qui nous rassemble",
-   "resume": "Artiste américaine de renom, Kennedy Yanko présente un ensemble inédit d’œuvres en regard des moulages de la Cité.",
-   "debut": "2026-10-16",
-   "fin": "2027-01-03",
-   "horaires": "Du vendredi 16 octobre 2026 au dimanche 03 janvier 2027 : jeudi de 11h00 à 21h00 lundi, mercredi, vendredi, samedi, dimanche de 11h00 à 19h00",
-   "lieu": "Cité de l'architecture et du patrimoine",
-   "adresse": "1, place du Trocadéro et du 11 Novembre, 75016 Paris",
-   "lat": 48.8629049988756,
-   "lon": 2.28834196100399,
-   "thematiques": [
-    "Art contemporain"
-   ],
-   "tarif": {
-    "type": "payant",
-    "detail": "De 0 à 13 euros.",
-    "prix_min": 13.0,
-    "reservation": true,
-    "billetterie": "https://billetterie.citedelarchitecture.fr/Exhibitions/Register?ID=88e54dde-aa8d-ed11-a2dd-b6a507c45f96"
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/12/huge-db36fafb47c3d649e83d3f85d1e8c23c.jpg",
-   "lien": "https://www.paris.fr/evenements/kennedy-yanco-124908",
-   "accessible": true,
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-12-04"
-  },
-  {
    "id": "qfap-127436",
    "titre": "Kennedy Yanko. Ce qui nous rassemble",
    "resume": "Dans le cadre du programme dédié au dialogue entre l’architecture et l'art contemporain, la Cité de l’architecture et du patrimoine invite Kennedy Yanko, artiste américaine de premier plan, à investir ses espaces. Elle y présente un ensemble inédit de sculptures conçu en résonance avec les moulages de la galerie Carlu, offrant un regard contemporain sur cet espace.",
@@ -3342,6 +2972,33 @@
    "lien": "https://www.paris.fr/evenements/kennedy-yanko-ce-qui-nous-rassemble-127436",
    "source": "Que faire à Paris (Open Data Ville de Paris)",
    "vu_le": "2026-11-13"
+  },
+  {
+   "id": "qfap-124908",
+   "titre": "Kennedy Yanko. Ce qui nous rassemble",
+   "resume": "Artiste américaine de renom, Kennedy Yanko présente un ensemble inédit d’œuvres en regard des moulages de la Cité.",
+   "debut": "2026-10-16",
+   "fin": "2027-01-03",
+   "horaires": "Du vendredi 16 octobre 2026 au dimanche 03 janvier 2027 : jeudi de 11h00 à 21h00 lundi, mercredi, vendredi, samedi, dimanche de 11h00 à 19h00",
+   "lieu": "Cité de l'architecture et du patrimoine",
+   "adresse": "1, place du Trocadéro et du 11 Novembre, 75016 Paris",
+   "lat": 48.8629049988756,
+   "lon": 2.28834196100399,
+   "thematiques": [
+    "Art contemporain"
+   ],
+   "tarif": {
+    "type": "payant",
+    "detail": "De 0 à 13 euros.",
+    "prix_min": 13.0,
+    "reservation": true,
+    "billetterie": "https://billetterie.citedelarchitecture.fr/Exhibitions/Register?ID=88e54dde-aa8d-ed11-a2dd-b6a507c45f96"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/11/12/huge-db36fafb47c3d649e83d3f85d1e8c23c.jpg",
+   "lien": "https://www.paris.fr/evenements/kennedy-yanco-124908",
+   "accessible": true,
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-04"
   },
   {
    "id": "qfap-113112",
@@ -4293,7 +3950,7 @@
    "resume": "En partenariat avec l'association Aurore, nous avons le plaisir de vous convier à l'exposition «Habiter - Hier, aujourd'hui, demain» au donjon du château de Vincennes à partir du samedi 5 décembre à partir de 17h.",
    "debut": "2026-12-05",
    "fin": "2027-01-13",
-   "horaires": "Du samedi 05 décembre 2026 au mercredi 13 janvier 2027 : lundi, mardi, mercredi, jeudi, vendredi, samedi, dimanche de 10h00 à 17h00 Le samedi 05 décembre 2026 de 17h00 à 19h00",
+   "horaires": "Du samedi 05 décembre 2026 au mercredi 13 janvier 2027 : lundi, mardi, mercredi, jeudi, vendredi, samedi, dimanche de 10h00 à 17h00",
    "lieu": "Château de Vincennes - Chambre du Roi (Dans le Donjon)",
    "adresse": "Av. de Paris, 94300 Vincennes",
    "lat": 48.8455103296908,
