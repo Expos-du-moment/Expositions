@@ -1,254 +1,27 @@
 {
- "genere": "2026-12-06T14:39:55+00:00",
- "jour": "2026-12-06",
+ "genere": "2026-12-07T17:29:49+00:00",
+ "jour": "2026-12-07",
  "api_ok": true,
  "total": 339,
  "par_tarif": {
-  "gratuit": 174,
-  "gratuit_sous_condition": 9,
-  "payant": 156,
+  "gratuit": 171,
+  "gratuit_sous_condition": 10,
+  "payant": 158,
   "inconnu": 0
  },
- "nouvelles": [],
- "avec_affluence": 67,
+ "nouvelles": [
+  "qfap-128889",
+  "qfap-128914",
+  "qfap-127878",
+  "qfap-128862",
+  "qfap-128899",
+  "qfap-128917",
+  "qfap-128892",
+  "qfap-128872",
+  "qfap-128930"
+ ],
+ "avec_affluence": 66,
  "expositions": [
-  {
-   "id": "qfap-128417",
-   "titre": "Expo-vente d'artisanat africain organisée par l'association Ecole Fatou Kaba",
-   "resume": "Expo-vente de Noël au profit de l'école Keur Fatou Kaba au Sénégal.",
-   "debut": "2026-12-05",
-   "fin": "2026-12-06",
-   "horaires": "Du samedi 05 décembre 2026 au dimanche 06 décembre 2026 : dimanche de 10h30 à 17h00 samedi de 14h00 à 19h00",
-   "lieu": "Maison de la Place des Fêtes",
-   "adresse": "10 rue Augustin Thierry, 75019 Paris",
-   "lat": 48.8762619806809,
-   "lon": 2.39368395991329,
-   "thematiques": [
-    "Design, mode & arts déco"
-   ],
-   "tarif": {
-    "type": "gratuit",
-    "prix_min": 0,
-    "billetterie": "https://www.fatoukaba.org"
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/30/huge-c6337e3881b0b96557898b0181dcfba4.jpg",
-   "lien": "https://www.paris.fr/evenements/expo-vente-d-artisanat-africain-les-5-et-6-decembre-2026-organisee-par-l-association-ecole-fatou-kaba-128417",
-   "accessible": true,
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-12-02"
-  },
-  {
-   "id": "qfap-127240",
-   "titre": "Exposition « Mimi Cracra, c'est moi ! »",
-   "resume": "Pour la première fois en galerie, une exposition-vente consacrée à l’oeuvre d’Agnès Rosenstiehl, la créatrice de l’iconique Mimi Cracra.",
-   "debut": "2026-11-28",
-   "fin": "2026-12-06",
-   "horaires": "Du samedi 28 novembre 2026 au dimanche 06 décembre 2026 : lundi, mardi, mercredi, jeudi, vendredi, samedi, dimanche de 11h00 à 19h00",
-   "lieu": "Galerie Robillard",
-   "adresse": "38, rue de malte, 75011 Paris",
-   "lat": 48.8659439836005,
-   "lon": 2.36769301927075,
-   "thematiques": [
-    "Jeunesse"
-   ],
-   "tarif": {
-    "type": "gratuit",
-    "prix_min": 0,
-    "billetterie": "https://www.galerierobillard.com/exhibition-on-site/mimi-cracra-cest-moi/?srsltid=AYCX9vLzGqlzbjK2uUZRswqVTTH0jn5SlstoOmUyq7nh0Ivz8-n81ec5"
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/06/huge-dbef58beb4fa5754791e6ee52796c7c3.jpg",
-   "lien": "https://www.paris.fr/evenements/exposition-mimi-cracra-c-est-moi-127240",
-   "accessible": true,
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-11-07"
-  },
-  {
-   "id": "qfap-127266",
-   "titre": "GRIFFE II",
-   "resume": "Dans Griffe II, l’animal dépasse le motif pour devenir une présence qui interroge notre rapport au vivant et à l’altérité. Entre figuration, symbole et abstraction, les œuvres réunies invitent à porter un regard renouvelé sur notre place dans le monde vivant.",
-   "debut": "2026-11-24",
-   "fin": "2026-12-06",
-   "horaires": "Du mardi 24 novembre 2026 au dimanche 06 décembre 2026 : lundi, mardi, mercredi, jeudi, vendredi, samedi, dimanche de 14h00 à 19h00",
-   "lieu": "Vivienne Art Galerie, boutique no.30",
-   "adresse": "5 rue de la Banque, 75002 Paris",
-   "lat": 48.8665139949259,
-   "lon": 2.34007096027028,
-   "thematiques": [
-    "Art contemporain",
-    "Beaux-arts",
-    "Société & monde"
-   ],
-   "tarif": {
-    "type": "gratuit",
-    "prix_min": 0,
-    "billetterie": "https://heyzine.com/flip-book/c729174659.html"
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/07/huge-5c8985c605c09db915f382d48e0d150d.jpg",
-   "lien": "https://www.paris.fr/evenements/griffe-ii-127266",
-   "accessible": true,
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-11-10"
-  },
-  {
-   "id": "qfap-126908",
-   "titre": "Griffe II - Dandy Diwangkara et YSH : une même fascination pour le monde animal",
-   "resume": "Dandy Diwangkara et YSH ont choisi de partager, à travers leurs œuvres, leur sensibilité et leur regard singulier sur le monde animal. À travers leurs créations, les deux artistes explorent la beauté, la diversité et la richesse du vivant. Leurs œuvres témoignent d'un attachement profond à la nature et invitent chacun à porter un regard différent sur les animaux qui peuplent notre monde.",
-   "debut": "2026-11-24",
-   "fin": "2026-12-06",
-   "horaires": "Du mardi 24 novembre 2026 au dimanche 06 décembre 2026 : lundi, mardi, mercredi, jeudi, vendredi, samedi, dimanche de 14h00 à 19h00",
-   "lieu": "Vivienne Art Galerie",
-   "adresse": "5 rue de la Banque, 75002 Paris",
-   "lat": 48.8665139949259,
-   "lon": 2.34007096027028,
-   "thematiques": [
-    "Art contemporain",
-    "Sciences & nature",
-    "Société & monde"
-   ],
-   "tarif": {
-    "type": "gratuit",
-    "prix_min": 0
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/01/huge-722c4800354591ed1b3b3af21895a1a4.jpg",
-   "lien": "https://www.paris.fr/evenements/griffe-ii-dandy-diwangkara-et-ysh-une-meme-fascination-pour-le-monde-animal-126908",
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-11-03"
-  },
-  {
-   "id": "qfap-128517",
-   "titre": "Grigri · Flash Store les 2 - 6 Décembre · Artisanat et Voyages à Paris 11e",
-   "resume": "Grigri pose ses valises à Oberkampf : 5 jours, 30 artisans, 5 pays, pour un flash store d'objets faits main introuvables ailleurs.",
-   "debut": "2026-12-02",
-   "fin": "2026-12-06",
-   "horaires": "Du mercredi 02 décembre 2026 au dimanche 06 décembre 2026 : mercredi de 15h00 à 20h00 jeudi, vendredi, samedi, dimanche de 11h00 à 20h00",
-   "lieu": "Le Petit Prieuré",
-   "adresse": "5 rue du Grand Prieuré, 75011 Paris",
-   "lat": 48.8648819964681,
-   "lon": 2.36906102968803,
-   "thematiques": [
-    "Design, mode & arts déco",
-    "Société & monde"
-   ],
-   "tarif": {
-    "type": "gratuit",
-    "prix_min": 0
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/28/huge-6be54a57ea0578cfb2fe9c7f333c26af.jpeg",
-   "lien": "https://www.paris.fr/evenements/grigri-flash-store-2-6-decembre-artisanat-et-voyages-paris-11e-128517",
-   "accessible": true,
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-11-30"
-  },
-  {
-   "id": "qfap-128599",
-   "titre": "Marché des Créatrices - édition de Noël 2026",
-   "resume": "Notre atelier situé au 35 rue de la Tombe Issoire dans le 14ème arrondissement de Paris, ouvre ses portes pour un week-end festif placé sous le signe de la découverte et du savoir-faire. Une dizaine de créateur.ices seront présents. Bijoux, estampes, céramiques, cyanotypes, savons naturels. Une sélection d'objets uniques, fait main, idéal pour trouver des cadeaux authentiques ou se faire plaisir t",
-   "debut": "2026-12-04",
-   "fin": "2026-12-06",
-   "horaires": "Du vendredi 04 décembre 2026 au dimanche 06 décembre 2026 : dimanche de 11h00 à 18h00 samedi de 15h00 à 19h00 vendredi de 15h00 à 21h00",
-   "lieu": "ATELIER",
-   "adresse": "35 rue de la Tombe Issoire, 75014 Paris",
-   "lat": 48.8314029988048,
-   "lon": 2.33503704068019,
-   "thematiques": [
-    "Sciences & nature",
-    "Design, mode & arts déco"
-   ],
-   "tarif": {
-    "type": "gratuit",
-    "prix_min": 0
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/30/huge-4cf0bde033607bfa796e92a55aff7156.jpg",
-   "lien": "https://www.paris.fr/evenements/marche-des-creatrices-edition-de-noel-2026-128599",
-   "accessible": true,
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-12-02"
-  },
-  {
-   "id": "qfap-125426",
-   "titre": "Pull d'artiste : atelier textile autour de l'exposition « L’étoffe de l’artiste »",
-   "resume": "Après une découverte de l'exposition « L’étoffe de l’artiste », donnez une nouvelle vie à vos pulls !",
-   "debut": "2026-10-11",
-   "fin": "2026-12-06",
-   "horaires": "Le dimanche 06 décembre 2026 de 10h00 à 13h00",
-   "lieu": "Musée Bourdelle",
-   "adresse": "18, rue Antoine Bourdelle, 75015 Paris",
-   "lat": 48.842975,
-   "lon": 2.318588,
-   "thematiques": [
-    "Art contemporain"
-   ],
-   "tarif": {
-    "type": "payant",
-    "detail": "Achetez vos billets sur la billetterie en ligne de Paris Musées",
-    "reservation": true,
-    "billetterie": "https://www.billetterie-parismusees.paris.fr/selection/timeslotpass?productId=10230047569005"
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/10/05/huge-51b38e1ac73eb57494619d93727a507d.jpg",
-   "lien": "https://www.paris.fr/evenements/pull-d-artiste-atelier-textile-autour-de-l-exposition-l-etoffe-de-l-artiste-125426",
-   "accessible": true,
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-11-03",
-   "affluence": {
-    "visiteurs": 167414,
-    "annee": 2021,
-    "lieu": "musée Bourdelle",
-    "niveau": 0,
-    "score": 5.224,
-    "source": "Fréquentation des Musées de France (ministère de la Culture, data.gouv.fr)"
-   }
-  },
-  {
-   "id": "qfap-127273",
-   "titre": "SoBD 2026, salon de la bande dessinée",
-   "resume": "La 16e édition du SoBD, salon de la bande dessinée au cœur de Paris, se tient du vendredi 4 au dimanche 6 décembre 2026 à la Halle des Blancs Manteaux. L’entrée est libre et gratuite. Près de 70 exposants et près de 150 auteurs sont attendus.",
-   "debut": "2026-12-04",
-   "fin": "2026-12-06",
-   "horaires": "Du samedi 05 décembre 2026 au dimanche 06 décembre 2026 : samedi, dimanche de 11h00 à 19h00",
-   "lieu": "Halle des Blancs Manteaux",
-   "adresse": "48, rue Vielle du Temple, 75004 Paris",
-   "lat": 48.8582610054213,
-   "lon": 2.35839204041213,
-   "thematiques": [
-    "Beaux-arts",
-    "Street art & BD"
-   ],
-   "tarif": {
-    "type": "gratuit",
-    "prix_min": 0,
-    "billetterie": "https://sobd2026.com"
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/09/huge-f488fe72623ea4dfec0a6c5f003214b5.jpg",
-   "lien": "https://www.paris.fr/evenements/sobd-2026-127273",
-   "accessible": true,
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-11-10"
-  },
-  {
-   "id": "qfap-127590",
-   "titre": "«Urbi, orbi et flori» par P. Baumann",
-   "resume": "46 œuvres sur scotch : des villes, des fleurs, des montagnes. Vernissage le 26 novembre.",
-   "debut": "2026-11-26",
-   "fin": "2026-12-06",
-   "horaires": "Du jeudi 26 novembre 2026 au dimanche 06 décembre 2026 : mercredi, samedi, dimanche de 12h00 à 20h00 mardi, jeudi, vendredi de 17h00 à 20h00",
-   "lieu": "galerie paul*13",
-   "adresse": "13 rue La Condamine, 75017 Paris",
-   "lat": 48.8874770090391,
-   "lon": 2.32387402203113,
-   "thematiques": [
-    "Art contemporain",
-    "Beaux-arts",
-    "Architecture & ville"
-   ],
-   "tarif": {
-    "type": "gratuit",
-    "prix_min": 0
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/15/huge-3ccb3a2c958a6f37678ceb970055301e.jpg",
-   "lien": "https://www.paris.fr/evenements/urbi-orbi-et-flori-par-p-baumann-127590",
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-11-17"
-  },
   {
    "id": "qfap-127410",
    "titre": "Talisman. Carte blanche à Ali Banisadr",
@@ -308,6 +81,33 @@
    "accessible": true,
    "source": "Que faire à Paris (Open Data Ville de Paris)",
    "vu_le": "2026-11-26"
+  },
+  {
+   "id": "qfap-128914",
+   "titre": "Bookclub - rencontre avec Anthony Vessot, directeur des Éditions Louis Vuitton",
+   "resume": "Anthony Vessot est directeur des Éditions Louis Vuitton. Il nous parlera de ses influences et de son parcours, ainsi que des livres dont il supervise l’édition.",
+   "debut": "2026-12-10",
+   "fin": "2026-12-10",
+   "horaires": "Le jeudi 10 décembre 2026 de 19h00 à 20h00",
+   "lieu": "Maison Européenne de la Photographie",
+   "adresse": "5/7 rue de fourcy, 75004 Paris",
+   "lat": 48.85508,
+   "lon": 2.359244,
+   "thematiques": [
+    "Photographie"
+   ],
+   "tarif": {
+    "type": "payant",
+    "detail": "De 0 à 14 €. Entrée dans la limite des places disponibles.&nbsp; La rencontre se déroule en français, avec la possibilité de traduire en anglais si&nbsp;nécessaire.&nbsp;",
+    "prix_min": 14.0,
+    "reservation": true,
+    "billetterie": "https://billetterie.mep-fr.org/bookclub-rencontre-avec-anthony-vessot-directeur-des-editions-louis-vuitton.html"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/07/huge-1e9431e42d60b2a8f78677c641deb331.jpg",
+   "lien": "https://www.paris.fr/evenements/bookclub-rencontre-avec-anthony-vessot-directeur-des-editions-louis-vuitton-128914",
+   "accessible": true,
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-07"
   },
   {
    "id": "qfap-127415",
@@ -739,6 +539,33 @@
    "lien": "https://www.paris.fr/evenements/theatre-des-fleurs-exposition-de-portraits-de-fleurs-monumentaux-dans-le-marais-125202",
    "source": "Que faire à Paris (Open Data Ville de Paris)",
    "vu_le": "2026-11-03"
+  },
+  {
+   "id": "qfap-128872",
+   "titre": "Éclats de Noël : marché de créateurs d’Afrique et de Colombie",
+   "resume": "Du 10 au 13 décembre 2026, découvrez à la Maison Gacha – Mélapté, à Paris, un marché de Noël réunissant des créateurs d’Afrique et de Colombie autour de la mode, du textile, des bijoux, de la céramique, du design et du café de spécialité.",
+   "debut": "2026-12-10",
+   "fin": "2026-12-13",
+   "horaires": "Du jeudi 10 décembre 2026 au dimanche 13 décembre 2026 : jeudi, vendredi, samedi, dimanche de 10h00 à 19h00",
+   "lieu": "Melapte",
+   "adresse": "5 rue des épinettes, 75017 Paris",
+   "lat": 48.8942740200526,
+   "lon": 2.32159095924422,
+   "thematiques": [
+    "Art contemporain",
+    "Design, mode & arts déco"
+   ],
+   "tarif": {
+    "type": "gratuit_sous_condition",
+    "prix_min": 0,
+    "reservation": true,
+    "billetterie": "https://www.google.com/maps/dir//MELAPTE,+3+Rue+des+Epinettes,+75017+Paris/@48.9268382,2.3166976,13z/data=!4m8!4m7!1m0!1m5!1m1!1s0x47e66f00376bf2df:0xe96b87bb01dca7b6!2m2!1d2.3215547!2d48.8942232?entry=ttu&g_ep=EgoyMDI2MTIwMi4wIKXMDSoASAFQAw%3D%3D"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/05/huge-a2d9106b389b91f8c677ad1d6694ee92.png",
+   "lien": "https://www.paris.fr/evenements/eclats-de-noel-marche-de-createurs-d-afrique-et-de-colombie-128872",
+   "accessible": true,
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-07"
   },
   {
    "id": "qfap-126499",
@@ -1435,6 +1262,33 @@
    }
   },
   {
+   "id": "qfap-128862",
+   "titre": "Expo de Noël, galerie paul*13 : 13 artistes et créateurs",
+   "resume": "Peinture, céramique, bijoux, cartes pop-up, photo, papeterie, sérigraphie…",
+   "debut": "2026-12-10",
+   "fin": "2026-12-20",
+   "horaires": "Du jeudi 10 décembre 2026 au dimanche 20 décembre 2026 : lundi, mardi, mercredi, jeudi, vendredi, samedi, dimanche de 11h00 à 20h00",
+   "lieu": "galerie paul*13",
+   "adresse": "13 rue La Condamine, 75017 Paris",
+   "lat": 48.856578,
+   "lon": 2.351828,
+   "thematiques": [
+    "Photographie",
+    "Beaux-arts",
+    "Design, mode & arts déco"
+   ],
+   "tarif": {
+    "type": "gratuit",
+    "detail": "Entrée libre. Vernissage le vendredi 11 décembre, de 18h à 21h, inscription conseillée.",
+    "prix_min": 0,
+    "billetterie": "https://www.eventbrite.fr/e/billets-vernissage-expo-de-noel-galerie-paul13-2005294488797"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/04/huge-f9a53bd01490a5834afd4621d0c20746.jpg",
+   "lien": "https://www.paris.fr/evenements/expo-de-noel-galerie-paul-13-13-artistes-et-createurs-128862",
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-07"
+  },
+  {
    "id": "qfap-127146",
    "titre": "Festival d'Automne : 55 ans d’affiches",
    "resume": "Rétrospective de 55 ans d'affiches du Festival d'Automne par les artistes visuels invités.",
@@ -1569,6 +1423,30 @@
    "accessible": true,
    "source": "Que faire à Paris (Open Data Ville de Paris)",
    "vu_le": "2026-11-03"
+  },
+  {
+   "id": "qfap-128917",
+   "titre": "comme des singes",
+   "resume": "évènement culturel et artistique, une centaine d'artistes venus de la belgique et de partout en france se réapproprient l'ancien musée Pierre Cardin au pied du centre Pompidou le 19 et 20 décembre.",
+   "debut": "2026-12-19",
+   "fin": "2026-12-20",
+   "horaires": "Du samedi 19 décembre 2026 au dimanche 20 décembre 2026 : samedi, dimanche de 12h00 à 22h00",
+   "lieu": "galerie joseph",
+   "adresse": "5 rue st merri, 75004 Paris",
+   "lat": 48.8590919873021,
+   "lon": 2.35336700563943,
+   "thematiques": [
+    "Autres"
+   ],
+   "tarif": {
+    "type": "payant",
+    "reservation": true
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/07/huge-a79c9b972f5041c8be326f692ea03822.jpg",
+   "lien": "https://www.paris.fr/evenements/comme-des-singes-128917",
+   "accessible": true,
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-07"
   },
   {
    "id": "qfap-106878",
@@ -2014,7 +1892,7 @@
    "resume": "Après une découverte de l'exposition temporaire « L’étoffe de l’artiste », réalisez la silhouette de votre artiste !",
    "debut": "2026-10-11",
    "fin": "2026-12-29",
-   "horaires": "Le mardi 29 décembre 2026 de 10h30 à 12h00 Le dimanche 27 décembre 2026 de 14h30 à 16h00 Le mardi 22 décembre 2026 de 10h30 à 12h00 Le dimanche 20 décembre 2026 de 14h30 à 16h00 Le dimanche 06 décembre 2026 de 14h30 à 16h00",
+   "horaires": "Le mardi 29 décembre 2026 de 10h30 à 12h00 Le dimanche 27 décembre 2026 de 14h30 à 16h00 Le mardi 22 décembre 2026 de 10h30 à 12h00 Le dimanche 20 décembre 2026 de 14h30 à 16h00",
    "lieu": "Musée Bourdelle",
    "adresse": "18, rue Antoine Bourdelle, 75015 Paris",
    "lat": 48.842975,
@@ -2048,7 +1926,7 @@
    "resume": "Un atelier textile en famille, à la découverte de la technique du \"punch needle\"",
    "debut": "2026-10-11",
    "fin": "2026-12-30",
-   "horaires": "Le mercredi 30 décembre 2026 de 10h30 à 12h30 Le dimanche 27 décembre 2026 de 16h00 à 18h00 Le mercredi 23 décembre 2026 de 10h30 à 12h30 Le dimanche 20 décembre 2026 de 16h00 à 18h00 Le dimanche 06 décembre 2026 de 16h00 à 18h00",
+   "horaires": "Le mercredi 30 décembre 2026 de 10h30 à 12h30 Le dimanche 27 décembre 2026 de 16h00 à 18h00 Le mercredi 23 décembre 2026 de 10h30 à 12h30 Le dimanche 20 décembre 2026 de 16h00 à 18h00",
    "lieu": "Musée Bourdelle",
    "adresse": "18, rue Antoine Bourdelle, 75015 Paris",
    "lat": 48.842975,
@@ -2945,6 +2823,33 @@
    }
   },
   {
+   "id": "qfap-124908",
+   "titre": "Kennedy Yanko. Ce qui nous rassemble",
+   "resume": "Artiste américaine de renom, Kennedy Yanko présente un ensemble inédit d’œuvres en regard des moulages de la Cité.",
+   "debut": "2026-10-16",
+   "fin": "2027-01-03",
+   "horaires": "Du vendredi 16 octobre 2026 au dimanche 03 janvier 2027 : jeudi de 11h00 à 21h00 lundi, mercredi, vendredi, samedi, dimanche de 11h00 à 19h00",
+   "lieu": "Cité de l'architecture et du patrimoine",
+   "adresse": "1, place du Trocadéro et du 11 Novembre, 75016 Paris",
+   "lat": 48.8629049988756,
+   "lon": 2.28834196100399,
+   "thematiques": [
+    "Art contemporain"
+   ],
+   "tarif": {
+    "type": "payant",
+    "detail": "De 0 à 13 euros.",
+    "prix_min": 13.0,
+    "reservation": true,
+    "billetterie": "https://billetterie.citedelarchitecture.fr/Exhibitions/Register?ID=88e54dde-aa8d-ed11-a2dd-b6a507c45f96"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/11/12/huge-db36fafb47c3d649e83d3f85d1e8c23c.jpg",
+   "lien": "https://www.paris.fr/evenements/kennedy-yanco-124908",
+   "accessible": true,
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-04"
+  },
+  {
    "id": "qfap-127436",
    "titre": "Kennedy Yanko. Ce qui nous rassemble",
    "resume": "Dans le cadre du programme dédié au dialogue entre l’architecture et l'art contemporain, la Cité de l’architecture et du patrimoine invite Kennedy Yanko, artiste américaine de premier plan, à investir ses espaces. Elle y présente un ensemble inédit de sculptures conçu en résonance avec les moulages de la galerie Carlu, offrant un regard contemporain sur cet espace.",
@@ -2972,33 +2877,6 @@
    "lien": "https://www.paris.fr/evenements/kennedy-yanko-ce-qui-nous-rassemble-127436",
    "source": "Que faire à Paris (Open Data Ville de Paris)",
    "vu_le": "2026-11-13"
-  },
-  {
-   "id": "qfap-124908",
-   "titre": "Kennedy Yanko. Ce qui nous rassemble",
-   "resume": "Artiste américaine de renom, Kennedy Yanko présente un ensemble inédit d’œuvres en regard des moulages de la Cité.",
-   "debut": "2026-10-16",
-   "fin": "2027-01-03",
-   "horaires": "Du vendredi 16 octobre 2026 au dimanche 03 janvier 2027 : jeudi de 11h00 à 21h00 lundi, mercredi, vendredi, samedi, dimanche de 11h00 à 19h00",
-   "lieu": "Cité de l'architecture et du patrimoine",
-   "adresse": "1, place du Trocadéro et du 11 Novembre, 75016 Paris",
-   "lat": 48.8629049988756,
-   "lon": 2.28834196100399,
-   "thematiques": [
-    "Art contemporain"
-   ],
-   "tarif": {
-    "type": "payant",
-    "detail": "De 0 à 13 euros.",
-    "prix_min": 13.0,
-    "reservation": true,
-    "billetterie": "https://billetterie.citedelarchitecture.fr/Exhibitions/Register?ID=88e54dde-aa8d-ed11-a2dd-b6a507c45f96"
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/12/huge-db36fafb47c3d649e83d3f85d1e8c23c.jpg",
-   "lien": "https://www.paris.fr/evenements/kennedy-yanco-124908",
-   "accessible": true,
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-12-04"
   },
   {
    "id": "qfap-113112",
@@ -3389,6 +3267,33 @@
    "lien": "https://www.paris.fr/evenements/exposition-manger-et-etre-mange-128191",
    "source": "Que faire à Paris (Open Data Ville de Paris)",
    "vu_le": "2026-11-25"
+  },
+  {
+   "id": "qfap-128930",
+   "titre": "« Le temps d’une image » - Rencontre avec Phil Casoar, journaliste et auteur",
+   "resume": "La MEP poursuit son nouveau cycle de rencontres « Le temps d’une image », proposé chaque premier jeudi du mois. Animé par le journaliste Arnaud Laporte, ce rendez-vous invite une personnalité à choisir une image qui l’accompagne, la trouble ou nourrit son imaginaire, et à en déplier les multiples résonances au cours d’une conversation de quarante-cinq minutes.",
+   "debut": "2027-01-07",
+   "fin": "2027-01-07",
+   "horaires": "Le jeudi 07 janvier 2027 de 19h00 à 20h00",
+   "lieu": "Maison Européenne de la Photographie",
+   "adresse": "5/7 rue de fourcy, 75004 Paris",
+   "lat": 48.85508,
+   "lon": 2.359244,
+   "thematiques": [
+    "Photographie"
+   ],
+   "tarif": {
+    "type": "payant",
+    "detail": "De 0 à 14 €. La billetterie ouvrira le 14 septembre.",
+    "prix_min": 14.0,
+    "reservation": true,
+    "billetterie": "https://billetterie.mep-fr.org/cycle-le-temps-dune-image-5-rencontre-avec-lorraine-de-sagazan-autrice-et-metteuse-en-scene.html?&cid=1&action=result&resa_action=result"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/07/huge-9fecb17d1033ad3cc9a61bbe6c011bb9.png",
+   "lien": "https://www.paris.fr/evenements/copie-de-le-temps-d-une-image-rencontre-avec-phil-casoar-journaliste-et-auteur-128930",
+   "accessible": true,
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-07"
   },
   {
    "id": "qfap-125975",
@@ -4476,6 +4381,31 @@
    "vu_le": "2026-11-03"
   },
   {
+   "id": "qfap-127878",
+   "titre": "Exposition solo « La gravité ascendante » : Xia JiQing",
+   "resume": "LooLooLook Gallery présente « La gravité ascendante », la première exposition personnelle à Paris de l’artiste chinois Xia JiQing. Inscrite dans le projet curatorial indépendant 2026–2027 de la galerie, l’exposition réunit des œuvres où le charbon de bois, matière transformée par le feu, devient un élément de construction. Par ses reliefs, ses textures et ses formes géométriques, l’artiste explore",
+   "debut": "2026-12-03",
+   "fin": "2027-01-23",
+   "horaires": "Du jeudi 03 décembre 2026 au dimanche 24 janvier 2027 : lundi, mardi, jeudi, vendredi, samedi de 11h00 à 19h00",
+   "lieu": "LooLooLook Gallery",
+   "adresse": "12 rue de la Sourdière, 75001 Paris",
+   "lat": 48.8656550174885,
+   "lon": 2.33207202625093,
+   "thematiques": [
+    "Art contemporain",
+    "Beaux-arts",
+    "Sciences & nature"
+   ],
+   "tarif": {
+    "type": "gratuit",
+    "prix_min": 0
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/11/19/huge-d343a11d8d09c183866400149d161e23.jpg",
+   "lien": "https://www.paris.fr/evenements/exposition-solo-la-gravite-ascendante-xia-jiqing-127878",
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-07"
+  },
+  {
    "id": "qfap-126867",
    "titre": "Jean Marquis, arpenteur du quotidien. Photographies 1951-1983",
    "resume": "La galerie Roger-Viollet explore pour la première fois le travail de Jean Marquis. Une sélection de 110 tirages contemporains proposés en édition limitée à 30 exemplaires.",
@@ -4890,6 +4820,31 @@
    }
   },
   {
+   "id": "qfap-128889",
+   "titre": "La célèbre brasserie \"Le Select\" à Montparnasse invite l'artiste Yumiko Seji en janvier.",
+   "resume": "L'artiste Yumiko Seki est invitée par la célèbre brasserie Le Select à Montparnasse pour y présenter ses peintures sur le thème du quartier des arts / 6ème arrondissement de Paris. 5-25 janvier.",
+   "debut": "2027-01-05",
+   "fin": "2027-01-26",
+   "horaires": "Du mardi 05 janvier 2027 au lundi 25 janvier 2027 : vendredi, samedi de 07h00 à 03h00 lundi, mardi, mercredi, jeudi, dimanche de 07h00 à 02h00",
+   "lieu": "LE SELECT",
+   "adresse": "99 bd du Montparnasse, 75006 Paris",
+   "lat": 48.8426140038495,
+   "lon": 2.32836697359028,
+   "thematiques": [
+    "Beaux-arts"
+   ],
+   "tarif": {
+    "type": "gratuit",
+    "detail": "«&nbsp;Yumiko nous prend par la main et nous entraîne dans des univers où le sentiment surprend. Par sa façon de croquer l’instant, elle charge d’une émotion contenue le moindre aspect du quotidien. Avec la minucie d’un entomologiste, elle décrit du bout de ses pinceaux des façades, des fenêtres, de",
+    "prix_min": 0,
+    "billetterie": "https://www.yumikoseki.com/"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/07/huge-5d50b7ab48c9b4826181513974bc3218.jpeg",
+   "lien": "https://www.paris.fr/evenements/la-celebre-brasserie-le-select-a-montparnasse-invite-l-artiste-yumiko-seki-en-janvier-te-yumiko-seki-128889",
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-07"
+  },
+  {
    "id": "qfap-128626",
    "titre": "La Nuit au Panthéon 2026",
    "resume": "La Nuit au Panthéon revient pour sa dixième édition ! Le 16 décembre 2026 ainsi que les 13 et 27 janvier 2027, le monument vous rouvre ses portes dès la nuit tombée pour une expérience insolite.",
@@ -4950,6 +4905,31 @@
     "score": 6.574,
     "source": "Liste Wikipédia « most-visited museums in France » ; Orsay + Orangerie = 4 949 835 (communiqué officiel)"
    }
+  },
+  {
+   "id": "qfap-128899",
+   "titre": "Elian Chrebor : encres et peintures au Jass Club",
+   "resume": "Exposition personnelle d'œuvres sur papier d'Elian Chrebor : encres de Chine et peintures noir et or, à voir au Jass Club Paris jusqu'à fin janvier.",
+   "debut": "2026-12-02",
+   "fin": "2027-01-31",
+   "horaires": "Du mercredi 02 décembre 2026 au dimanche 31 janvier 2027 : dimanche de 15h00 à 22h00 mercredi, jeudi, vendredi, samedi de 19h30 à 23h59",
+   "lieu": "JASS CLUB PARIS",
+   "adresse": "141 Rue de Tolbiac, 75013 Paris",
+   "lat": 48.8259553,
+   "lon": 2.3592185,
+   "thematiques": [
+    "Art contemporain",
+    "Beaux-arts"
+   ],
+   "tarif": {
+    "type": "gratuit",
+    "detail": "Exposition visible du mercredi au dimanche, aux heures d'ouverture du club.",
+    "prix_min": 0
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/07/huge-9cd535a919b33d78e83512be700f8d63.jpg",
+   "lien": "https://www.paris.fr/evenements/elian-chrebor-encres-et-peintures-au-jass-club-128899",
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-07"
   },
   {
    "id": "qfap-127573",
@@ -7098,6 +7078,29 @@
    "lien": "https://www.paris.fr/evenements/exposition-triomphe-la-nuit-126926",
    "source": "Que faire à Paris (Open Data Ville de Paris)",
    "vu_le": "2026-11-11"
+  },
+  {
+   "id": "qfap-128892",
+   "titre": "Exposition : portraits de directrices, une autre histoire du théâtre à Paris",
+   "resume": "Quand on associe « femmes » et « théâtres », ce sont avant tout des figures d’artistes qui viennent à l’esprit… Et pourtant ! Dans cette exposition, les femmes font la pluie et le beau temps du théâtre à Paris.",
+   "debut": "2026-12-17",
+   "fin": "2027-03-31",
+   "horaires": "Du jeudi 17 décembre 2026 au mercredi 31 mars 2027 :",
+   "lieu": "grilles du parc Georges-Brassens - halle des bouquinistes",
+   "adresse": "rue Brancion, 75015 Paris",
+   "lat": 48.8326373262891,
+   "lon": 2.30335144540455,
+   "thematiques": [
+    "Histoire & patrimoine"
+   ],
+   "tarif": {
+    "type": "gratuit",
+    "prix_min": 0
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/07/huge-7ca15bb78e061be5ae261c12a3fa38a6.jpg",
+   "lien": "https://www.paris.fr/evenements/exposition-portraits-de-directrices-une-autre-histoire-du-theatre-a-paris-128892",
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-07"
   },
   {
    "id": "qfap-105312",

@@ -471,5 +471,23 @@
   "retirees": 13,
   "api_ok": true,
   "titres_ajoutes": []
+ },
+ {
+  "jour": "2026-12-07",
+  "total": 339,
+  "ajoutees": 9,
+  "retirees": 9,
+  "api_ok": true,
+  "titres_ajoutes": [
+   "La célèbre brasserie \"Le Select\" à Montparnasse invite l'artiste Yumiko Seji en janvier.",
+   "Bookclub - rencontre avec Anthony Vessot, directeur des Éditions Louis Vuitton",
+   "Exposition solo « La gravité ascendante » : Xia JiQing",
+   "Expo de Noël, galerie paul*13 : 13 artistes et créateurs",
+   "Elian Chrebor : encres et peintures au Jass Club",
+   "comme des singes",
+   "Exposition : portraits de directrices, une autre histoire du théâtre à Paris",
+   "Éclats de Noël : marché de créateurs d’Afrique et de Colombie",
+   "« Le temps d’une image » - Rencontre avec Phil Casoar, journaliste et auteur"
+  ]
  }
 ]
