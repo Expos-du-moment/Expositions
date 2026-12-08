@@ -1,61 +1,17 @@
 {
- "genere": "2026-12-07T17:29:49+00:00",
- "jour": "2026-12-07",
+ "genere": "2026-12-08T17:07:56+00:00",
+ "jour": "2026-12-08",
  "api_ok": true,
- "total": 339,
+ "total": 338,
  "par_tarif": {
   "gratuit": 171,
   "gratuit_sous_condition": 10,
-  "payant": 158,
+  "payant": 157,
   "inconnu": 0
  },
- "nouvelles": [
-  "qfap-128889",
-  "qfap-128914",
-  "qfap-127878",
-  "qfap-128862",
-  "qfap-128899",
-  "qfap-128917",
-  "qfap-128892",
-  "qfap-128872",
-  "qfap-128930"
- ],
- "avec_affluence": 66,
+ "nouvelles": [],
+ "avec_affluence": 65,
  "expositions": [
-  {
-   "id": "qfap-127410",
-   "titre": "Talisman. Carte blanche à Ali Banisadr",
-   "resume": "En cette année de célébration du bicentenaire de sa naissance (1826-1898), le musée national Gustave Moreau inaugure un nouveau format de programmation autour d’une « carte blanche », confiée à un artiste contemporain et conçue en dialogue avec l’œuvre de ce créateur visionnaire.",
-   "debut": "2026-09-09",
-   "fin": "2026-12-07",
-   "horaires": "Du mercredi 09 septembre 2026 au lundi 07 décembre 2026 : lundi, mercredi, jeudi, vendredi, samedi, dimanche de 10h00 à 18h00",
-   "lieu": "Musée Gustave Moreau",
-   "adresse": "14, rue Catherine de la Rochefoucauld, 75009 Paris",
-   "lat": 48.8779120002305,
-   "lon": 2.33441602547393,
-   "thematiques": [
-    "Art contemporain"
-   ],
-   "tarif": {
-    "type": "payant",
-    "detail": "De 0 à 8 euros.",
-    "prix_min": 8.0,
-    "reservation": true,
-    "billetterie": "https://musee-moreau.fr/fr/agenda/event/talisman"
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/10/huge-6d3cb2e3c19f9b40c2c4ac2bc1256485.png",
-   "lien": "https://www.paris.fr/evenements/talisman-carte-blanche-a-ali-banisadr-127410",
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-11-11",
-   "affluence": {
-    "visiteurs": 41351,
-    "annee": 0,
-    "lieu": "musée Gustave Moreau",
-    "niveau": 0,
-    "score": 4.616,
-    "source": "Fréquentation des Musées de France (ministère de la Culture, data.gouv.fr)"
-   }
-  },
   {
    "id": "qfap-128210",
    "titre": "Exposition photo : Remote + Very Remote Australia",
@@ -2823,33 +2779,6 @@
    }
   },
   {
-   "id": "qfap-124908",
-   "titre": "Kennedy Yanko. Ce qui nous rassemble",
-   "resume": "Artiste américaine de renom, Kennedy Yanko présente un ensemble inédit d’œuvres en regard des moulages de la Cité.",
-   "debut": "2026-10-16",
-   "fin": "2027-01-03",
-   "horaires": "Du vendredi 16 octobre 2026 au dimanche 03 janvier 2027 : jeudi de 11h00 à 21h00 lundi, mercredi, vendredi, samedi, dimanche de 11h00 à 19h00",
-   "lieu": "Cité de l'architecture et du patrimoine",
-   "adresse": "1, place du Trocadéro et du 11 Novembre, 75016 Paris",
-   "lat": 48.8629049988756,
-   "lon": 2.28834196100399,
-   "thematiques": [
-    "Art contemporain"
-   ],
-   "tarif": {
-    "type": "payant",
-    "detail": "De 0 à 13 euros.",
-    "prix_min": 13.0,
-    "reservation": true,
-    "billetterie": "https://billetterie.citedelarchitecture.fr/Exhibitions/Register?ID=88e54dde-aa8d-ed11-a2dd-b6a507c45f96"
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/12/huge-db36fafb47c3d649e83d3f85d1e8c23c.jpg",
-   "lien": "https://www.paris.fr/evenements/kennedy-yanco-124908",
-   "accessible": true,
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-12-04"
-  },
-  {
    "id": "qfap-127436",
    "titre": "Kennedy Yanko. Ce qui nous rassemble",
    "resume": "Dans le cadre du programme dédié au dialogue entre l’architecture et l'art contemporain, la Cité de l’architecture et du patrimoine invite Kennedy Yanko, artiste américaine de premier plan, à investir ses espaces. Elle y présente un ensemble inédit de sculptures conçu en résonance avec les moulages de la galerie Carlu, offrant un regard contemporain sur cet espace.",
@@ -2877,6 +2806,33 @@
    "lien": "https://www.paris.fr/evenements/kennedy-yanko-ce-qui-nous-rassemble-127436",
    "source": "Que faire à Paris (Open Data Ville de Paris)",
    "vu_le": "2026-11-13"
+  },
+  {
+   "id": "qfap-124908",
+   "titre": "Kennedy Yanko. Ce qui nous rassemble",
+   "resume": "Artiste américaine de renom, Kennedy Yanko présente un ensemble inédit d’œuvres en regard des moulages de la Cité.",
+   "debut": "2026-10-16",
+   "fin": "2027-01-03",
+   "horaires": "Du vendredi 16 octobre 2026 au dimanche 03 janvier 2027 : jeudi de 11h00 à 21h00 lundi, mercredi, vendredi, samedi, dimanche de 11h00 à 19h00",
+   "lieu": "Cité de l'architecture et du patrimoine",
+   "adresse": "1, place du Trocadéro et du 11 Novembre, 75016 Paris",
+   "lat": 48.8629049988756,
+   "lon": 2.28834196100399,
+   "thematiques": [
+    "Art contemporain"
+   ],
+   "tarif": {
+    "type": "payant",
+    "detail": "De 0 à 13 euros.",
+    "prix_min": 13.0,
+    "reservation": true,
+    "billetterie": "https://billetterie.citedelarchitecture.fr/Exhibitions/Register?ID=88e54dde-aa8d-ed11-a2dd-b6a507c45f96"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/11/12/huge-db36fafb47c3d649e83d3f85d1e8c23c.jpg",
+   "lien": "https://www.paris.fr/evenements/kennedy-yanco-124908",
+   "accessible": true,
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-04"
   },
   {
    "id": "qfap-113112",
@@ -3479,10 +3435,10 @@
   {
    "id": "qfap-127460",
    "titre": "Exposition «Déchets D'oeuvres 2» du collectif Frères d'ART",
-   "resume": "DÉCHETS D’ŒUVRES 2 : L’art de donner une seconde vie aux matières ! Et si nos déchets avaient encore de belles choses à raconter ? Avec Déchets d’œuvres 2, le collectif Frères d’art nous invite à poser un autre regard sur la matière, les objets et ce que nous considérons habituellement comme des rebuts.",
+   "resume": "Déchets D’oeuvres 2 : L’art de donner une seconde vie aux matières ! Et si nos déchets avaient encore de belles choses à raconter ? Avec Déchets d’œuvres 2, le collectif Frères d’art nous invite à poser un autre regard sur la matière, les objets et ce que nous considérons habituellement comme des rebuts.",
    "debut": "2026-11-21",
    "fin": "2027-01-09",
-   "horaires": "Du samedi 21 novembre 2026 au samedi 09 janvier 2027 : lundi, mardi, mercredi, jeudi, vendredi, samedi de 14h00 à 20h00",
+   "horaires": "Du samedi 21 novembre 2026 au samedi 09 janvier 2027 : mardi, mercredi, jeudi, vendredi, samedi de 14h00 à 20h00",
    "lieu": "13 Korner",
    "adresse": "25 quai d'ivry, 75013 Paris",
    "lat": 48.8268289942419,
@@ -6542,10 +6498,10 @@
   {
    "id": "qfap-128692",
    "titre": "Exposition : Petits mondes et compagnie",
-   "resume": "A l'occasion du Mois du livre et de la petite enfance dans les bibliothèques du 19ème",
-   "debut": "2027-01-15",
+   "resume": "À l'occasion du Mois du livre et de la petite enfance dans les bibliothèques du 19ème, venez découvrir une exposition consacrée aux albums d'Agnès Domergue et Clémence Pollet",
+   "debut": "2027-01-08",
    "fin": "2027-02-28",
-   "horaires": "Le samedi 16 janvier 2027 de 12h30 à 13h00 Du vendredi 15 janvier 2027 au dimanche 28 février 2027 :",
+   "horaires": "Du vendredi 08 janvier 2027 au dimanche 28 février 2027 : Le samedi 16 janvier 2027 de 12h00 à 13h00",
    "lieu": "Bibliothèque Jacqueline Dreyfus-Weill",
    "adresse": "6 rue Fessart, 75019 Paris",
    "lat": 48.876269,
@@ -7183,7 +7139,7 @@
    "resume": "Une exposition d'œuvres et de travaux de Claire et Réno Marca, voyageurs, carnettistes, auteure et dessinateur à la rencontre de l'Algérie et de ses visages.",
    "debut": "2027-02-04",
    "fin": "2027-04-03",
-   "horaires": "Le samedi 03 avril 2027 de à Le jeudi 04 février 2027 de à",
+   "horaires": "Du jeudi 04 février 2027 au samedi 03 avril 2027 :",
    "lieu": "Bibliothèque du tourisme et des voyages - Germaine Tillion (BTV)",
    "adresse": "6 rue du Commandant Schloesing, 75016 Paris",
    "lat": 48.861836,
@@ -7621,6 +7577,33 @@
    "vu_le": "2026-11-03"
   },
   {
+   "id": "qfap-128052",
+   "titre": "Exposition « Photographier la scène »",
+   "resume": "Dans le cadre de l'année du bicentenaire de la photographie, cette exposition propose un parcours historique dans la photographie de spectacle du 19e au 20e siècle. Présentant des pièces rarement exposées issues des collections de l’Association de la régie théâtrale et de fonds récemment acquis par la BHVP, elle met en lumière les questions techniques et esthétiques qui conditionnent ce genre phot",
+   "debut": "2027-01-21",
+   "fin": "2027-04-30",
+   "horaires": "Du jeudi 21 janvier 2027 au vendredi 30 avril 2027 :",
+   "lieu": "Bibliothèque historique de la Ville de Paris (BHVP)",
+   "adresse": "24 rue Pavée, 75004 Paris",
+   "lat": 48.857065,
+   "lon": 2.361696,
+   "thematiques": [
+    "Photographie",
+    "Histoire & patrimoine"
+   ],
+   "tarif": {
+    "type": "gratuit",
+    "detail": "Réserver",
+    "prix_min": 0,
+    "reservation": true
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/11/28/huge-a60e1f6200b29c0aeea80980e1b1c447.png",
+   "lien": "https://www.paris.fr/evenements/exposition-photographier-la-scene-128052",
+   "accessible": true,
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-11-29"
+  },
+  {
    "id": "qfap-91521",
    "titre": "Toutes les expositions gratuites de la Ville",
    "resume": "La Ville de Paris habille les rues et les ponts d'expositions et prouve ainsi que l'art est partout mais surtout : il est gratuit !",
@@ -7642,33 +7625,6 @@
    "lien": "https://www.paris.fr/evenements/toutes-les-expositions-gratuites-de-la-ville-91521",
    "source": "Que faire à Paris (Open Data Ville de Paris)",
    "vu_le": "2026-11-03"
-  },
-  {
-   "id": "qfap-128052",
-   "titre": "Exposition « Photographier la scène »",
-   "resume": "Dans le cadre de l'année du bicentenaire de la photographie, cette exposition propose un parcours historique dans la photographie de spectacle du 19e au 20e siècle. Présentant des pièces rarement exposées issues des collections de l’Association de la régie théâtrale et de fonds récemment acquis par la BHVP, elle met en lumière les questions techniques et esthétiques qui conditionnent ce genre phot",
-   "debut": "2027-01-21",
-   "fin": "2027-05-01",
-   "horaires": "Du jeudi 21 janvier 2027 au samedi 01 mai 2027 :",
-   "lieu": "Bibliothèque historique de la Ville de Paris (BHVP)",
-   "adresse": "24 rue Pavée, 75004 Paris",
-   "lat": 48.857065,
-   "lon": 2.361696,
-   "thematiques": [
-    "Photographie",
-    "Histoire & patrimoine"
-   ],
-   "tarif": {
-    "type": "gratuit",
-    "detail": "Réserver",
-    "prix_min": 0,
-    "reservation": true
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/28/huge-a60e1f6200b29c0aeea80980e1b1c447.png",
-   "lien": "https://www.paris.fr/evenements/exposition-photographier-la-scene-128052",
-   "accessible": true,
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-11-29"
   },
   {
    "id": "qfap-127375",
