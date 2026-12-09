@@ -1,6 +1,6 @@
 {
- "genere": "2026-12-08T17:07:56+00:00",
- "jour": "2026-12-08",
+ "genere": "2026-12-09T19:23:28+00:00",
+ "jour": "2026-12-09",
  "api_ok": true,
  "total": 338,
  "par_tarif": {
@@ -9,35 +9,11 @@
   "payant": 157,
   "inconnu": 0
  },
- "nouvelles": [],
+ "nouvelles": [
+  "qfap-128983"
+ ],
  "avec_affluence": 65,
  "expositions": [
-  {
-   "id": "qfap-128210",
-   "titre": "Exposition photo : Remote + Very Remote Australia",
-   "resume": "Du 3 au 8 décembre 2026, la photographe émergente Narriman dévoile une série documentaire et personnelle née de son expérience en Australie.",
-   "debut": "2026-12-03",
-   "fin": "2026-12-08",
-   "horaires": "Du jeudi 03 décembre 2026 au mardi 08 décembre 2026 : lundi, mardi, jeudi, vendredi, samedi, dimanche de 11h00 à 19h00",
-   "lieu": "Galerie du PopUp",
-   "adresse": "14 rue Abel, 75012 Paris",
-   "lat": 48.8476480072586,
-   "lon": 2.37571198603871,
-   "thematiques": [
-    "Photographie",
-    "Art contemporain"
-   ],
-   "tarif": {
-    "type": "gratuit",
-    "prix_min": 0,
-    "billetterie": "https://www.instagram.com/callmenarri"
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/25/huge-0e75249d96fe189b7c4e3257f5581a36.jpg",
-   "lien": "https://www.paris.fr/evenements/exposition-photo-remote-very-remote-australia-128210",
-   "accessible": true,
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-11-26"
-  },
   {
    "id": "qfap-128914",
    "titre": "Bookclub - rencontre avec Anthony Vessot, directeur des Éditions Louis Vuitton",
@@ -2779,6 +2755,33 @@
    }
   },
   {
+   "id": "qfap-124908",
+   "titre": "Kennedy Yanko. Ce qui nous rassemble",
+   "resume": "Artiste américaine de renom, Kennedy Yanko présente un ensemble inédit d’œuvres en regard des moulages de la Cité.",
+   "debut": "2026-10-16",
+   "fin": "2027-01-03",
+   "horaires": "Du vendredi 16 octobre 2026 au dimanche 03 janvier 2027 : jeudi de 11h00 à 21h00 lundi, mercredi, vendredi, samedi, dimanche de 11h00 à 19h00",
+   "lieu": "Cité de l'architecture et du patrimoine",
+   "adresse": "1, place du Trocadéro et du 11 Novembre, 75016 Paris",
+   "lat": 48.8629049988756,
+   "lon": 2.28834196100399,
+   "thematiques": [
+    "Art contemporain"
+   ],
+   "tarif": {
+    "type": "payant",
+    "detail": "De 0 à 13 euros.",
+    "prix_min": 13.0,
+    "reservation": true,
+    "billetterie": "https://billetterie.citedelarchitecture.fr/Exhibitions/Register?ID=88e54dde-aa8d-ed11-a2dd-b6a507c45f96"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/11/12/huge-db36fafb47c3d649e83d3f85d1e8c23c.jpg",
+   "lien": "https://www.paris.fr/evenements/kennedy-yanco-124908",
+   "accessible": true,
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-04"
+  },
+  {
    "id": "qfap-127436",
    "titre": "Kennedy Yanko. Ce qui nous rassemble",
    "resume": "Dans le cadre du programme dédié au dialogue entre l’architecture et l'art contemporain, la Cité de l’architecture et du patrimoine invite Kennedy Yanko, artiste américaine de premier plan, à investir ses espaces. Elle y présente un ensemble inédit de sculptures conçu en résonance avec les moulages de la galerie Carlu, offrant un regard contemporain sur cet espace.",
@@ -2806,33 +2809,6 @@
    "lien": "https://www.paris.fr/evenements/kennedy-yanko-ce-qui-nous-rassemble-127436",
    "source": "Que faire à Paris (Open Data Ville de Paris)",
    "vu_le": "2026-11-13"
-  },
-  {
-   "id": "qfap-124908",
-   "titre": "Kennedy Yanko. Ce qui nous rassemble",
-   "resume": "Artiste américaine de renom, Kennedy Yanko présente un ensemble inédit d’œuvres en regard des moulages de la Cité.",
-   "debut": "2026-10-16",
-   "fin": "2027-01-03",
-   "horaires": "Du vendredi 16 octobre 2026 au dimanche 03 janvier 2027 : jeudi de 11h00 à 21h00 lundi, mercredi, vendredi, samedi, dimanche de 11h00 à 19h00",
-   "lieu": "Cité de l'architecture et du patrimoine",
-   "adresse": "1, place du Trocadéro et du 11 Novembre, 75016 Paris",
-   "lat": 48.8629049988756,
-   "lon": 2.28834196100399,
-   "thematiques": [
-    "Art contemporain"
-   ],
-   "tarif": {
-    "type": "payant",
-    "detail": "De 0 à 13 euros.",
-    "prix_min": 13.0,
-    "reservation": true,
-    "billetterie": "https://billetterie.citedelarchitecture.fr/Exhibitions/Register?ID=88e54dde-aa8d-ed11-a2dd-b6a507c45f96"
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/12/huge-db36fafb47c3d649e83d3f85d1e8c23c.jpg",
-   "lien": "https://www.paris.fr/evenements/kennedy-yanco-124908",
-   "accessible": true,
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-12-04"
   },
   {
    "id": "qfap-113112",
@@ -4938,6 +4914,30 @@
    "vu_le": "2026-11-26"
   },
   {
+   "id": "qfap-128983",
+   "titre": "Exposition « Souvenirs d'été » d'Agnès Decourchelle",
+   "resume": "« L’été m’évoque une multitude de moments simples mais précieux mêlés à des souvenirs d’enfance : mon grand-père, à bord de son petit voilier, m’apprenant le nom des nuages, les parfums mêlés de résine et d’iode, la lumière filtrant à travers les pins, les reflets dansant à la surface de l’eau. »",
+   "debut": "2026-11-27",
+   "fin": "2027-01-31",
+   "horaires": "Du vendredi 27 novembre 2026 au dimanche 31 janvier 2027 : dimanche de 11h00 à 19h30 lundi, mardi, jeudi, vendredi, samedi de 10h30 à 19h30 Fermé le vendredi 01 janvier 2027 Fermé le vendredi 25 décembre 2026",
+   "lieu": "Artazart",
+   "adresse": "83 quai de Valmy, 75010 Paris",
+   "lat": 48.8726920023899,
+   "lon": 2.36378696857196,
+   "thematiques": [
+    "Autres"
+   ],
+   "tarif": {
+    "type": "gratuit",
+    "prix_min": 0,
+    "billetterie": "https://artazart.com/exposition-dagnes-decourchelle-souvenirs-dete/"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/08/huge-f1660a0c056adb76e9e4098962740537.jpg",
+   "lien": "https://www.paris.fr/evenements/exposition-souvenirs-d-ete-d-agnes-decourchelle-128983",
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-09"
+  },
+  {
    "id": "qfap-117972",
    "titre": "Histoires de paysages De Monet à Hockney (1890-2026)",
    "resume": "Le musée Marmottan Monet et le musée de Grenoble présentent conjointement une exposition exceptionnelle consacrée à l’art du paysage, de 1890 à nos jours. Intitulée « Histoires de paysages (1890-2026) », elle sera présentée à Paris du 24 septembre 2026 au 31 janvier 2027, puis à Grenoble du 5 mars au 4 juillet 2027.",
@@ -6256,7 +6256,7 @@
     "prix_min": 0,
     "reservation": true
    },
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/28/huge-f73691ce5f2c5f0cb9287275d8053f85.png",
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/09/huge-082712aa70d5307c2849e2005378f23e.png",
    "lien": "https://www.paris.fr/evenements/livres-d-artistes-un-panorama-de-la-collection-de-la-mediatheque-marguerite-duras-128369",
    "accessible": true,
    "source": "Que faire à Paris (Open Data Ville de Paris)",
@@ -7135,8 +7135,8 @@
   },
   {
    "id": "qfap-128485",
-   "titre": "Voyages en Algérie(s) : une exposition de Claire et Reno Marca",
-   "resume": "Une exposition d'œuvres et de travaux de Claire et Réno Marca, voyageurs, carnettistes, auteure et dessinateur à la rencontre de l'Algérie et de ses visages.",
+   "titre": "Voyages en Algérie(s) : Une exposition et des récits de Claire & Reno Marca",
+   "resume": "Lieu des premières missions de Germaine Tillion, l'Algérie se refuse à tout résumé : il faut la finesse de deux regards d'artistes pour la célébrer et se donner une chance de la rencontrer.",
    "debut": "2027-02-04",
    "fin": "2027-04-03",
    "horaires": "Du jeudi 04 février 2027 au samedi 03 avril 2027 :",
@@ -7154,7 +7154,7 @@
     "detail": "En accès libre à l'espace exposition de la Bibliothèque Germaine Tillion",
     "prix_min": 0
    },
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/27/huge-c4b676f2eb45c7b67df4e88d0e32a2a2.jpg",
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/09/huge-7199113ea4226c3da6cafa6f66637974.jpg",
    "lien": "https://www.paris.fr/evenements/voyages-en-algerie-s-une-exposition-de-claire-et-reno-marca-128485",
    "accessible": true,
    "source": "Que faire à Paris (Open Data Ville de Paris)",
