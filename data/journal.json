@@ -507,5 +507,20 @@
   "titres_ajoutes": [
    "Exposition « Souvenirs d'été » d'Agnès Decourchelle"
   ]
+ },
+ {
+  "jour": "2026-12-10",
+  "total": 344,
+  "ajoutees": 6,
+  "retirees": 0,
+  "api_ok": true,
+  "titres_ajoutes": [
+   "Livres d'artistes : Découverte de livres singuliers",
+   "Exposition \"Livres d'artistes : un panorama de la collection de la médiathèque Marguerite Duras\"",
+   "Livres d'artistes : Atelier « Dessin au pochoir »",
+   "Livres d'artistes : atelier \"Carnets d'ombre\"",
+   "Livres d'artistes : Atelier-performance de dessins et d’écriture comestibles",
+   "Salon du Livre d'artistes : rencontre avec des artistes, expo-vente"
+  ]
  }
 ]

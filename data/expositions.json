@@ -1,16 +1,21 @@
 {
- "genere": "2026-12-09T19:23:28+00:00",
- "jour": "2026-12-09",
+ "genere": "2026-12-10T21:18:14+00:00",
+ "jour": "2026-12-10",
  "api_ok": true,
- "total": 338,
+ "total": 344,
  "par_tarif": {
-  "gratuit": 171,
+  "gratuit": 177,
   "gratuit_sous_condition": 10,
   "payant": 157,
   "inconnu": 0
  },
  "nouvelles": [
-  "qfap-128983"
+  "qfap-129215",
+  "qfap-129208",
+  "qfap-129212",
+  "qfap-129211",
+  "qfap-129214",
+  "qfap-129209"
  ],
  "avec_affluence": 65,
  "expositions": [
@@ -429,7 +434,7 @@
    "resume": "Exposition collective d'artistes sur le thème «Révolutions».",
    "debut": "2026-12-09",
    "fin": "2026-12-13",
-   "horaires": "Le mercredi 09 décembre 2026 de 18h00 à 22h00 Du jeudi 10 décembre 2026 au dimanche 13 décembre 2026 : jeudi, vendredi, samedi, dimanche de 11h00 à 19h00",
+   "horaires": "Du jeudi 10 décembre 2026 au dimanche 13 décembre 2026 : jeudi, vendredi, samedi, dimanche de 11h00 à 19h00",
    "lieu": "Galerie Épisodique",
    "adresse": "23, passage Ménilmontant, 75011 Paris",
    "lat": 48.8652909914336,
@@ -1033,7 +1038,7 @@
    "resume": "Dans l'Éphémère Galerie de Comptoir des Voyages, rue Saint-Victor à Paris, l’artiste Anne Steinlein expose Fenua, rêveries polynésiennes. En tahitien, le fenua désigne la terre, le pays auquel on appartient et que les Polynésiens portent profondément en eux. Un lien intime que la peintre voyageuse a, elle aussi, tissé avec la Polynésie, en s’imprégnant de ses paysages et de ses couleurs au fil de ",
    "debut": "2026-12-09",
    "fin": "2026-12-19",
-   "horaires": "Du jeudi 10 décembre 2026 au samedi 19 décembre 2026 : samedi de 11h30 à 18h30 lundi, mardi, mercredi, jeudi, vendredi de 12h00 à 18h30 Le mercredi 09 décembre 2026 de 18h00 à 20h30",
+   "horaires": "Du jeudi 10 décembre 2026 au samedi 19 décembre 2026 : samedi de 11h30 à 18h30 lundi, mardi, mercredi, jeudi, vendredi de 12h00 à 18h30",
    "thematiques": [
     "Art contemporain",
     "Beaux-arts",
@@ -2755,33 +2760,6 @@
    }
   },
   {
-   "id": "qfap-124908",
-   "titre": "Kennedy Yanko. Ce qui nous rassemble",
-   "resume": "Artiste américaine de renom, Kennedy Yanko présente un ensemble inédit d’œuvres en regard des moulages de la Cité.",
-   "debut": "2026-10-16",
-   "fin": "2027-01-03",
-   "horaires": "Du vendredi 16 octobre 2026 au dimanche 03 janvier 2027 : jeudi de 11h00 à 21h00 lundi, mercredi, vendredi, samedi, dimanche de 11h00 à 19h00",
-   "lieu": "Cité de l'architecture et du patrimoine",
-   "adresse": "1, place du Trocadéro et du 11 Novembre, 75016 Paris",
-   "lat": 48.8629049988756,
-   "lon": 2.28834196100399,
-   "thematiques": [
-    "Art contemporain"
-   ],
-   "tarif": {
-    "type": "payant",
-    "detail": "De 0 à 13 euros.",
-    "prix_min": 13.0,
-    "reservation": true,
-    "billetterie": "https://billetterie.citedelarchitecture.fr/Exhibitions/Register?ID=88e54dde-aa8d-ed11-a2dd-b6a507c45f96"
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/12/huge-db36fafb47c3d649e83d3f85d1e8c23c.jpg",
-   "lien": "https://www.paris.fr/evenements/kennedy-yanco-124908",
-   "accessible": true,
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-12-04"
-  },
-  {
    "id": "qfap-127436",
    "titre": "Kennedy Yanko. Ce qui nous rassemble",
    "resume": "Dans le cadre du programme dédié au dialogue entre l’architecture et l'art contemporain, la Cité de l’architecture et du patrimoine invite Kennedy Yanko, artiste américaine de premier plan, à investir ses espaces. Elle y présente un ensemble inédit de sculptures conçu en résonance avec les moulages de la galerie Carlu, offrant un regard contemporain sur cet espace.",
@@ -2809,6 +2787,33 @@
    "lien": "https://www.paris.fr/evenements/kennedy-yanko-ce-qui-nous-rassemble-127436",
    "source": "Que faire à Paris (Open Data Ville de Paris)",
    "vu_le": "2026-11-13"
+  },
+  {
+   "id": "qfap-124908",
+   "titre": "Kennedy Yanko. Ce qui nous rassemble",
+   "resume": "Artiste américaine de renom, Kennedy Yanko présente un ensemble inédit d’œuvres en regard des moulages de la Cité.",
+   "debut": "2026-10-16",
+   "fin": "2027-01-03",
+   "horaires": "Du vendredi 16 octobre 2026 au dimanche 03 janvier 2027 : jeudi de 11h00 à 21h00 lundi, mercredi, vendredi, samedi, dimanche de 11h00 à 19h00",
+   "lieu": "Cité de l'architecture et du patrimoine",
+   "adresse": "1, place du Trocadéro et du 11 Novembre, 75016 Paris",
+   "lat": 48.8629049988756,
+   "lon": 2.28834196100399,
+   "thematiques": [
+    "Art contemporain"
+   ],
+   "tarif": {
+    "type": "payant",
+    "detail": "De 0 à 13 euros.",
+    "prix_min": 13.0,
+    "reservation": true,
+    "billetterie": "https://billetterie.citedelarchitecture.fr/Exhibitions/Register?ID=88e54dde-aa8d-ed11-a2dd-b6a507c45f96"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/11/12/huge-db36fafb47c3d649e83d3f85d1e8c23c.jpg",
+   "lien": "https://www.paris.fr/evenements/kennedy-yanco-124908",
+   "accessible": true,
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-04"
   },
   {
    "id": "qfap-113112",
@@ -3937,6 +3942,32 @@
    "vu_le": "2026-12-04"
   },
   {
+   "id": "qfap-129211",
+   "titre": "Livres d'artistes : atelier \"Carnets d'ombre\"",
+   "resume": "La médiathèque Marguerite Duras possède une collection de 400 livres d’artistes qui s’articule autour de pièces uniques, de tirages limités et d’éditions rares.",
+   "debut": "2027-01-16",
+   "fin": "2027-01-16",
+   "horaires": "Le samedi 16 janvier 2027 de 15h30 à 16h30",
+   "lieu": "Médiathèque Marguerite Duras",
+   "adresse": "115, rue de Bagnolet, 75020 Paris",
+   "lat": 48.859839,
+   "lon": 2.403227,
+   "thematiques": [
+    "Art contemporain"
+   ],
+   "tarif": {
+    "type": "gratuit",
+    "detail": "Inscription pour les ateliers au 01.55.25.49.10 ou mediatheque.marguerite-duras@paris.fr",
+    "prix_min": 0,
+    "reservation": true
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/09/huge-87101db993b3d0fb78c6dc7d71b7fa27.png",
+   "lien": "https://www.paris.fr/evenements/livres-d-artistes-atelier-carnets-d-ombre-129211",
+   "accessible": true,
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-10"
+  },
+  {
    "id": "qfap-127128",
    "titre": "Rebekka Deubner. Strip",
    "resume": "Un fond rouge-orangé, presque incandescent. Une boucle jaune irrégulière, attachée par un petit anneau à ce qui semble être un fragment de tissu dont on distingue les coutures desquelles s’échappent quelques fils élimés. La matière a été portée, s’est même certainement adaptée à la forme d’un corps. Quelque chose semble s’être inscrit là, dans la tension même de la matière, à la surface brillante ",
@@ -4803,6 +4834,60 @@
    "vu_le": "2026-12-02"
   },
   {
+   "id": "qfap-129212",
+   "titre": "Livres d'artistes : Atelier « Dessin au pochoir »",
+   "resume": "La médiathèque Marguerite Duras possède une collection de 400 livres d’artistes qui s’articule autour de pièces uniques, de tirages limités et d’éditions rares.",
+   "debut": "2027-01-30",
+   "fin": "2027-01-30",
+   "horaires": "Le samedi 30 janvier 2027 de 10h30 à 12h00",
+   "lieu": "Médiathèque Marguerite Duras",
+   "adresse": "115, rue de Bagnolet, 75020 Paris",
+   "lat": 48.859839,
+   "lon": 2.403227,
+   "thematiques": [
+    "Art contemporain",
+    "Beaux-arts"
+   ],
+   "tarif": {
+    "type": "gratuit",
+    "detail": "Inscription pour les ateliers au 01.55.25.49.10 ou mediatheque.marguerite-duras@paris.fr",
+    "prix_min": 0,
+    "reservation": true
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/09/huge-bd14f17bc86ef5bd10b028a39e760a2d.png",
+   "lien": "https://www.paris.fr/evenements/livres-d-artistes-atelier-dessin-au-pochoir-129212",
+   "accessible": true,
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-10"
+  },
+  {
+   "id": "qfap-129214",
+   "titre": "Livres d'artistes : Atelier-performance de dessins et d’écriture comestibles",
+   "resume": "Atelier-performance de dessins et d’écriture comestibles animé par l'artiste Marie Sochor",
+   "debut": "2027-01-30",
+   "fin": "2027-01-30",
+   "horaires": "Le samedi 30 janvier 2027 de 16h30 à 17h15 Le samedi 30 janvier 2027 de 15h30 à 16h15",
+   "lieu": "Médiathèque Marguerite Duras",
+   "adresse": "115, rue de Bagnolet, 75020 Paris",
+   "lat": 48.859839,
+   "lon": 2.403227,
+   "thematiques": [
+    "Art contemporain",
+    "Beaux-arts"
+   ],
+   "tarif": {
+    "type": "gratuit",
+    "detail": "Inscription pour les ateliers au 01.55.25.49.10 ou mediatheque.marguerite-duras@paris.fr",
+    "prix_min": 0,
+    "reservation": true
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/09/huge-5c1a5c6afead7e8153ab5357dff7a53c.png",
+   "lien": "https://www.paris.fr/evenements/livres-d-artistes-atelier-performance-de-dessins-et-d-ecriture-comestibles-129214",
+   "accessible": true,
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-10"
+  },
+  {
    "id": "qfap-117930",
    "titre": "Auguste Bartholdi. La Liberté éclairant le monde",
    "resume": "Du 15 septembre 2026 au 31 janvier 2027 le musée d’Orsay consacre une exposition ainsi qu’une expérience immersive en réalité virtuelle à Auguste Bartholdi, figure majeure de la sculpture française du XIXe siècle et auteur d’œuvres emblématiques, ainsi qu'à son chef d'œuvre « La Liberté éclairant le monde ».",
@@ -5132,6 +5217,32 @@
    "vu_le": "2026-11-03"
   },
   {
+   "id": "qfap-129209",
+   "titre": "Salon du Livre d'artistes : rencontre avec des artistes, expo-vente",
+   "resume": "La médiathèque Marguerite Duras possède une collection de 400 livres d’artistes qui s’articule autour de pièces uniques, de tirages limités et d’éditions rares.",
+   "debut": "2027-01-30",
+   "fin": "2027-01-31",
+   "horaires": "Du samedi 30 janvier 2027 au dimanche 31 janvier 2027 :",
+   "lieu": "Médiathèque Marguerite Duras",
+   "adresse": "115, rue de Bagnolet, 75020 Paris",
+   "lat": 48.859839,
+   "lon": 2.403227,
+   "thematiques": [
+    "Art contemporain"
+   ],
+   "tarif": {
+    "type": "gratuit",
+    "detail": "Inscription pour les ateliers au 01.55.25.49.10 ou mediatheque.marguerite-duras@paris.fr",
+    "prix_min": 0,
+    "reservation": true
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/11/28/huge-f73691ce5f2c5f0cb9287275d8053f85.png",
+   "lien": "https://www.paris.fr/evenements/salon-du-livre-d-artistes-rencontre-avec-des-artistes-expo-vente-129209",
+   "accessible": true,
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-10"
+  },
+  {
    "id": "sel-louvre-sculpter-la-couleur",
    "titre": "Sculpter la couleur",
    "resume": "La sculpture polychrome au musée du Louvre.",
@@ -5382,6 +5493,32 @@
    "accessible": true,
    "source": "Que faire à Paris (Open Data Ville de Paris)",
    "vu_le": "2026-11-14"
+  },
+  {
+   "id": "qfap-129215",
+   "titre": "Livres d'artistes : Découverte de livres singuliers",
+   "resume": "La médiathèque Marguerite Duras possède une collection de 400 livres d’artistes qui s’articule autour de pièces uniques, de tirages limités et d’éditions rares.",
+   "debut": "2027-02-06",
+   "fin": "2027-02-06",
+   "horaires": "Le samedi 06 février 2027 de 11h00 à 11h30 Le samedi 06 février 2027 de 10h15 à 10h45",
+   "lieu": "Médiathèque Marguerite Duras",
+   "adresse": "115, rue de Bagnolet, 75020 Paris",
+   "lat": 48.859839,
+   "lon": 2.403227,
+   "thematiques": [
+    "Art contemporain"
+   ],
+   "tarif": {
+    "type": "gratuit",
+    "detail": "Inscription pour les ateliers au 01.55.25.49.10 ou mediatheque.marguerite-duras@paris.fr",
+    "prix_min": 0,
+    "reservation": true
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/09/huge-53666167124f344319973ae1eefbfdc3.png",
+   "lien": "https://www.paris.fr/evenements/livres-d-artistes-decouverte-de-livres-singuliers-129215",
+   "accessible": true,
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-10"
   },
   {
    "id": "qfap-125276",
@@ -6235,6 +6372,32 @@
     "score": 4.687,
     "source": "Fréquentation des Musées de France (ministère de la Culture, data.gouv.fr)"
    }
+  },
+  {
+   "id": "qfap-129208",
+   "titre": "Exposition \"Livres d'artistes : un panorama de la collection de la médiathèque Marguerite Duras\"",
+   "resume": "La médiathèque Marguerite Duras possède une collection de 400 livres d’artistes qui s’articule autour de pièces uniques, de tirages limités et d’éditions rares.",
+   "debut": "2027-01-09",
+   "fin": "2027-02-25",
+   "horaires": "Du samedi 09 janvier 2027 au jeudi 25 février 2027 :",
+   "lieu": "Médiathèque Marguerite Duras",
+   "adresse": "115, rue de Bagnolet, 75020 Paris",
+   "lat": 48.859839,
+   "lon": 2.403227,
+   "thematiques": [
+    "Art contemporain"
+   ],
+   "tarif": {
+    "type": "gratuit",
+    "detail": "Inscription pour les ateliers au 01.55.25.49.10 ou mediatheque.marguerite-duras@paris.fr",
+    "prix_min": 0,
+    "reservation": true
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/11/28/huge-f73691ce5f2c5f0cb9287275d8053f85.png",
+   "lien": "https://www.paris.fr/evenements/exposition-livres-d-artistes-un-panorama-de-la-collection-de-la-mediatheque-marguerite-duras-129208",
+   "accessible": true,
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-10"
   },
   {
    "id": "qfap-128369",
