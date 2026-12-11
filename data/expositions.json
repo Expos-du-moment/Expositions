@@ -1,101 +1,19 @@
 {
- "genere": "2026-12-10T21:18:14+00:00",
- "jour": "2026-12-10",
+ "genere": "2026-12-11T22:21:47+00:00",
+ "jour": "2026-12-11",
  "api_ok": true,
- "total": 344,
+ "total": 342,
  "par_tarif": {
-  "gratuit": 177,
+  "gratuit": 176,
   "gratuit_sous_condition": 10,
-  "payant": 157,
+  "payant": 156,
   "inconnu": 0
  },
  "nouvelles": [
-  "qfap-129215",
-  "qfap-129208",
-  "qfap-129212",
-  "qfap-129211",
-  "qfap-129214",
-  "qfap-129209"
+  "qfap-128788"
  ],
  "avec_affluence": 65,
  "expositions": [
-  {
-   "id": "qfap-128914",
-   "titre": "Bookclub - rencontre avec Anthony Vessot, directeur des Éditions Louis Vuitton",
-   "resume": "Anthony Vessot est directeur des Éditions Louis Vuitton. Il nous parlera de ses influences et de son parcours, ainsi que des livres dont il supervise l’édition.",
-   "debut": "2026-12-10",
-   "fin": "2026-12-10",
-   "horaires": "Le jeudi 10 décembre 2026 de 19h00 à 20h00",
-   "lieu": "Maison Européenne de la Photographie",
-   "adresse": "5/7 rue de fourcy, 75004 Paris",
-   "lat": 48.85508,
-   "lon": 2.359244,
-   "thematiques": [
-    "Photographie"
-   ],
-   "tarif": {
-    "type": "payant",
-    "detail": "De 0 à 14 €. Entrée dans la limite des places disponibles.&nbsp; La rencontre se déroule en français, avec la possibilité de traduire en anglais si&nbsp;nécessaire.&nbsp;",
-    "prix_min": 14.0,
-    "reservation": true,
-    "billetterie": "https://billetterie.mep-fr.org/bookclub-rencontre-avec-anthony-vessot-directeur-des-editions-louis-vuitton.html"
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/12/07/huge-1e9431e42d60b2a8f78677c641deb331.jpg",
-   "lien": "https://www.paris.fr/evenements/bookclub-rencontre-avec-anthony-vessot-directeur-des-editions-louis-vuitton-128914",
-   "accessible": true,
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-12-07"
-  },
-  {
-   "id": "qfap-127415",
-   "titre": "Exposition - L’art urbain déclare sa flamme avec l’artiste IN LOVE à la Galerie Woodgreen",
-   "resume": "La Galerie Woodgreen a le plaisir de présenter la nouvelle exposition solo de l’artiste IN LOVE, figure poétique incontournable du street art contemporain. Du 26 novembre au 10 décembre prochain, le public est invité à plonger dans un univers unique où la rue devient le théâtre d'un message universel d'amour et de poésie brute.",
-   "debut": "2026-11-26",
-   "fin": "2026-12-10",
-   "horaires": "Du jeudi 26 novembre 2026 au jeudi 10 décembre 2026 : lundi, mardi, mercredi, jeudi, vendredi, samedi de 11h00 à 19h00",
-   "lieu": "Galerie Woodgreen",
-   "adresse": "31 rue Meslay, 75003 Paris",
-   "lat": 48.867784020895,
-   "lon": 2.35942896565396,
-   "thematiques": [
-    "Art contemporain",
-    "Street art & BD"
-   ],
-   "tarif": {
-    "type": "gratuit",
-    "prix_min": 0,
-    "billetterie": "https://www.woodgreen.fr"
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/11/huge-6616680d3cafa2765adbe5909beb2976.png",
-   "lien": "https://www.paris.fr/evenements/exposition-l-art-urbain-declare-sa-flamme-avec-l-artiste-in-love-a-la-galerie-woodgreen-127415",
-   "accessible": true,
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-11-13"
-  },
-  {
-   "id": "qfap-127355",
-   "titre": "Nos forets, Nos mémoires - Au profit de l'association Kalaweit",
-   "resume": "Bornéo, Java et les îles de notre archipel subissent la dévastation des incendies et des inondations. Face à cette urgence, NOUS, artistes indonésiens, unissons nos voix et nos créations pour soutenir Kalaweit.",
-   "debut": "2026-11-14",
-   "fin": "2026-12-10",
-   "horaires": "Du samedi 14 novembre 2026 au jeudi 10 décembre 2026 : lundi, mardi, mercredi, jeudi, samedi, dimanche de 10h00 à 18h00",
-   "lieu": "Le Maung coffee roaster",
-   "adresse": "51 Rue Greneta,, 75002 Paris",
-   "lat": 48.8653940050236,
-   "lon": 2.34821297337683,
-   "thematiques": [
-    "Histoire & patrimoine",
-    "Sciences & nature"
-   ],
-   "tarif": {
-    "type": "gratuit",
-    "prix_min": 0
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/10/huge-05fc62c0bdc31fce20d8d7745cc996fb.jpg",
-   "lien": "https://www.paris.fr/evenements/nos-forets-nos-memoires-au-profit-de-l-association-kalaweit-127355",
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-11-11"
-  },
   {
    "id": "qfap-128022",
    "titre": "QJ fête ses 5 ans & «Quartier Libres» fête ses 10 ans",
@@ -709,6 +627,31 @@
    "vu_le": "2026-11-11"
   },
   {
+   "id": "qfap-128790",
+   "titre": "Exposition Lisa Ouakil : « Dans les échelles de la lumière »",
+   "resume": "Rejoignez-nous pour « Dans les échelles de la lumière », une résidence-exposition personnelle de l’artiste parisienne Lisa Ouakil. Se déroulant à l’historique Atelier 11 de la Cité Falguière et organisée par L’AiR Arts, l’exposition présente un corpus d’œuvres récentes, en dialogue avec l’histoire du lieu et des artistes qui y ont travaillé.",
+   "debut": "2026-12-05",
+   "fin": "2026-12-17",
+   "horaires": "Le jeudi 17 décembre 2026 de 16h00 à 20h00",
+   "lieu": "Atelier 11",
+   "adresse": "11 cité Falguière, 75015 Paris",
+   "lat": 48.8406680192988,
+   "lon": 2.31207900788266,
+   "thematiques": [
+    "Art contemporain"
+   ],
+   "tarif": {
+    "type": "gratuit",
+    "prix_min": 0,
+    "reservation": true,
+    "billetterie": "https://www.helloasso.com/associations/l-air-arts/evenements/dans-les-echelles-de-la-lumiere"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/03/huge-73f2bee387ca3a2ff0b16190791c4da8.jpg",
+   "lien": "https://www.paris.fr/evenements/open-studio-lisa-ouakil-dans-les-echelles-de-la-lumiere-128790",
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-04"
+  },
+  {
    "id": "qfap-124973",
    "titre": "Exposition en plein air « Les krâneuses qui tétonnent »",
    "resume": "Une autre réalité du cancer du sein, celle de la féminité, du rapport au corps, de l’intimité, de la maternité et de la vie après la maladie.",
@@ -731,31 +674,6 @@
    "accessible": true,
    "source": "Que faire à Paris (Open Data Ville de Paris)",
    "vu_le": "2026-11-03"
-  },
-  {
-   "id": "qfap-128790",
-   "titre": "Open Studio Lisa Ouakil : « Dans les échelles de la lumière »",
-   "resume": "Rejoignez-nous pour « Dans les échelles de la lumière », une résidence-exposition personnelle de l’artiste parisienne Lisa Ouakil. Se déroulant à l’historique Atelier 11 de la Cité Falguière et organisée par L’AiR Arts, l’exposition présente un corpus d’œuvres récentes, en dialogue avec l’histoire du lieu et des artistes qui y ont travaillé.",
-   "debut": "2026-12-05",
-   "fin": "2026-12-17",
-   "horaires": "Le jeudi 17 décembre 2026 de 16h00 à 20h00",
-   "lieu": "Atelier 11",
-   "adresse": "11 cité Falguière, 75015 Paris",
-   "lat": 48.8406680192988,
-   "lon": 2.31207900788266,
-   "thematiques": [
-    "Art contemporain"
-   ],
-   "tarif": {
-    "type": "gratuit",
-    "prix_min": 0,
-    "reservation": true,
-    "billetterie": "https://www.helloasso.com/associations/l-air-arts/evenements/dans-les-echelles-de-la-lumiere"
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/12/03/huge-73f2bee387ca3a2ff0b16190791c4da8.jpg",
-   "lien": "https://www.paris.fr/evenements/open-studio-lisa-ouakil-dans-les-echelles-de-la-lumiere-128790",
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-12-04"
   },
   {
    "id": "qfap-126885",
@@ -2327,8 +2245,7 @@
    ],
    "tarif": {
     "type": "gratuit",
-    "prix_min": 0,
-    "reservation": true
+    "prix_min": 0
    },
    "image": "https://cdn.paris.fr/qfapv4/2026/10/14/huge-3a7bd42502bd95656a17e8142c15c02c.png",
    "lien": "https://www.paris.fr/evenements/original-du-mois-exposition-le-petit-chaperon-rouge-126117",
@@ -2465,7 +2382,7 @@
    "resume": "La Galerie 9e Art expose en cette fin d’année des œuvres (dont certaines font plus d'un mètre) de l’album « Le Dernier Croque-Mitaine », un projet original mêlant narration, illustration et composition musicale.",
    "debut": "2026-12-10",
    "fin": "2027-01-02",
-   "horaires": "Le jeudi 10 décembre 2026 de 18h00 à 20h00 Du vendredi 11 décembre 2026 au samedi 02 janvier 2027 : mercredi, jeudi, vendredi, samedi de 14h00 à 19h00 mercredi, jeudi, vendredi, samedi de 11h00 à 13h00",
+   "horaires": "Du vendredi 11 décembre 2026 au samedi 02 janvier 2027 : mercredi, jeudi, vendredi, samedi de 14h00 à 19h00 mercredi, jeudi, vendredi, samedi de 11h00 à 13h00",
    "lieu": "Galerie 9e art",
    "adresse": "4, rue Crétet, 75009 Paris",
    "lat": 48.8819470065096,
@@ -6661,7 +6578,7 @@
   {
    "id": "qfap-128692",
    "titre": "Exposition : Petits mondes et compagnie",
-   "resume": "À l'occasion du Mois du livre et de la petite enfance dans les bibliothèques du 19ème, venez découvrir une exposition consacrée aux albums d'Agnès Domergue et Clémence Pollet",
+   "resume": "Dans le cadre du Mois du livre et de la petite enfance dans le 19ème",
    "debut": "2027-01-08",
    "fin": "2027-02-28",
    "horaires": "Du vendredi 08 janvier 2027 au dimanche 28 février 2027 : Le samedi 16 janvier 2027 de 12h00 à 13h00",
@@ -7295,6 +7212,31 @@
    "lien": "https://www.paris.fr/evenements/une-expo-photo-pour-decouvrir-l-agriculture-en-ville-114666",
    "source": "Que faire à Paris (Open Data Ville de Paris)",
    "vu_le": "2026-11-03"
+  },
+  {
+   "id": "qfap-128788",
+   "titre": "Exposition L’anglaise et le Duc. Musique en France au tournant de la révolution",
+   "resume": "Les élèves du département de musiques anciennes et des pratiques historiques présentent leurs projets personnels",
+   "debut": "2027-03-22",
+   "fin": "2027-04-02",
+   "horaires": "Du lundi 22 mars 2027 au vendredi 02 avril 2027 :",
+   "lieu": "Institut d’études supérieures des arts",
+   "adresse": "16 rue Claude Bernard, 75005 Paris",
+   "lat": 48.8395510049721,
+   "lon": 2.34819101279052,
+   "thematiques": [
+    "Autres"
+   ],
+   "tarif": {
+    "type": "gratuit",
+    "detail": "Informations",
+    "prix_min": 0,
+    "billetterie": "https://www.paris.fr/evenements/l-agenda-et-les-evenements-du-crr-de-paris-ida-rubinstein-90297"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/11/huge-1f19c43a55a5e1fb87b02bc00912552c.jpg",
+   "lien": "https://www.paris.fr/evenements/exposition-l-anglaise-et-le-duc-musique-en-france-au-tournant-de-la-revolution-128788",
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-11"
   },
   {
    "id": "qfap-128485",

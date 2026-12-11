@@ -522,5 +522,15 @@
    "Livres d'artistes : Atelier-performance de dessins et d’écriture comestibles",
    "Salon du Livre d'artistes : rencontre avec des artistes, expo-vente"
   ]
+ },
+ {
+  "jour": "2026-12-11",
+  "total": 342,
+  "ajoutees": 1,
+  "retirees": 3,
+  "api_ok": true,
+  "titres_ajoutes": [
+   "Exposition L’anglaise et le Duc. Musique en France au tournant de la révolution"
+  ]
  }
 ]
