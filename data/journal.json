@@ -532,5 +532,13 @@
   "titres_ajoutes": [
    "Exposition L’anglaise et le Duc. Musique en France au tournant de la révolution"
   ]
+ },
+ {
+  "jour": "2026-12-12",
+  "total": 340,
+  "ajoutees": 0,
+  "retirees": 2,
+  "api_ok": true,
+  "titres_ajoutes": []
  }
 ]

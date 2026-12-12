@@ -1,44 +1,17 @@
 {
- "genere": "2026-12-11T22:21:47+00:00",
- "jour": "2026-12-11",
+ "genere": "2026-12-12T21:00:14+00:00",
+ "jour": "2026-12-12",
  "api_ok": true,
- "total": 342,
+ "total": 340,
  "par_tarif": {
   "gratuit": 176,
-  "gratuit_sous_condition": 10,
-  "payant": 156,
+  "gratuit_sous_condition": 9,
+  "payant": 155,
   "inconnu": 0
  },
- "nouvelles": [
-  "qfap-128788"
- ],
+ "nouvelles": [],
  "avec_affluence": 65,
  "expositions": [
-  {
-   "id": "qfap-128022",
-   "titre": "QJ fête ses 5 ans & «Quartier Libres» fête ses 10 ans",
-   "resume": "Une soirée qui réunit expo photo, rencontres, escape game et DJ set.",
-   "debut": "2026-12-11",
-   "fin": "2026-12-11",
-   "horaires": "Le vendredi 11 décembre 2026 de 18h00 à 23h30",
-   "lieu": "QJ - Quartier Jeunes",
-   "adresse": "4, place du Louvre, 75001 Paris",
-   "lat": 48.860084,
-   "lon": 2.341064,
-   "thematiques": [
-    "Photographie"
-   ],
-   "tarif": {
-    "type": "gratuit_sous_condition",
-    "prix_min": 0,
-    "reservation": true,
-    "billetterie": "https://www.eventbrite.fr/e/billets-anniversaire-5-ans-de-qj-2005029897397?aff=oddtdtcreator"
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/23/huge-7857ac5c9d3c3ffd2def0d32c00e5470.jpg",
-   "lien": "https://www.paris.fr/evenements/quartiers-libres-fete-10-ans-de-projets-portes-par-les-jeunes-128022",
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-11-25"
-  },
   {
    "id": "qfap-126427",
    "titre": "\"Denise Colomb\", une exposition du festival PhotoSaintGermain et du comité Denise Colomb",
@@ -63,29 +36,6 @@
    "accessible": true,
    "source": "Que faire à Paris (Open Data Ville de Paris)",
    "vu_le": "2026-11-06"
-  },
-  {
-   "id": "qfap-127988",
-   "titre": "Affichez-vous les un·es les autres !",
-   "resume": "Grande expo-fête du collectif «Les affiches du mercredi» !",
-   "debut": "2026-12-12",
-   "fin": "2026-12-12",
-   "horaires": "Le samedi 12 décembre 2026 de 18h00 à 00h00",
-   "lieu": "Cirque Electrique",
-   "adresse": "Place du Maquis du Vercors, 75020 Paris",
-   "lat": 48.8777194,
-   "lon": 2.408857,
-   "thematiques": [
-    "Autres"
-   ],
-   "tarif": {
-    "type": "payant",
-    "detail": "Prix libre"
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/22/huge-dae8cc27a92355e4290d023085e4f59b.jpg",
-   "lien": "https://www.paris.fr/evenements/affichez-vous-les-un-es-les-autres-127988",
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-11-25"
   },
   {
    "id": "qfap-125442",
@@ -2677,6 +2627,33 @@
    }
   },
   {
+   "id": "qfap-124908",
+   "titre": "Kennedy Yanko. Ce qui nous rassemble",
+   "resume": "Artiste américaine de renom, Kennedy Yanko présente un ensemble inédit d’œuvres en regard des moulages de la Cité.",
+   "debut": "2026-10-16",
+   "fin": "2027-01-03",
+   "horaires": "Du vendredi 16 octobre 2026 au dimanche 03 janvier 2027 : jeudi de 11h00 à 21h00 lundi, mercredi, vendredi, samedi, dimanche de 11h00 à 19h00",
+   "lieu": "Cité de l'architecture et du patrimoine",
+   "adresse": "1, place du Trocadéro et du 11 Novembre, 75016 Paris",
+   "lat": 48.8629049988756,
+   "lon": 2.28834196100399,
+   "thematiques": [
+    "Art contemporain"
+   ],
+   "tarif": {
+    "type": "payant",
+    "detail": "De 0 à 13 euros.",
+    "prix_min": 13.0,
+    "reservation": true,
+    "billetterie": "https://billetterie.citedelarchitecture.fr/Exhibitions/Register?ID=88e54dde-aa8d-ed11-a2dd-b6a507c45f96"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/11/12/huge-db36fafb47c3d649e83d3f85d1e8c23c.jpg",
+   "lien": "https://www.paris.fr/evenements/kennedy-yanco-124908",
+   "accessible": true,
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-04"
+  },
+  {
    "id": "qfap-127436",
    "titre": "Kennedy Yanko. Ce qui nous rassemble",
    "resume": "Dans le cadre du programme dédié au dialogue entre l’architecture et l'art contemporain, la Cité de l’architecture et du patrimoine invite Kennedy Yanko, artiste américaine de premier plan, à investir ses espaces. Elle y présente un ensemble inédit de sculptures conçu en résonance avec les moulages de la galerie Carlu, offrant un regard contemporain sur cet espace.",
@@ -2704,33 +2681,6 @@
    "lien": "https://www.paris.fr/evenements/kennedy-yanko-ce-qui-nous-rassemble-127436",
    "source": "Que faire à Paris (Open Data Ville de Paris)",
    "vu_le": "2026-11-13"
-  },
-  {
-   "id": "qfap-124908",
-   "titre": "Kennedy Yanko. Ce qui nous rassemble",
-   "resume": "Artiste américaine de renom, Kennedy Yanko présente un ensemble inédit d’œuvres en regard des moulages de la Cité.",
-   "debut": "2026-10-16",
-   "fin": "2027-01-03",
-   "horaires": "Du vendredi 16 octobre 2026 au dimanche 03 janvier 2027 : jeudi de 11h00 à 21h00 lundi, mercredi, vendredi, samedi, dimanche de 11h00 à 19h00",
-   "lieu": "Cité de l'architecture et du patrimoine",
-   "adresse": "1, place du Trocadéro et du 11 Novembre, 75016 Paris",
-   "lat": 48.8629049988756,
-   "lon": 2.28834196100399,
-   "thematiques": [
-    "Art contemporain"
-   ],
-   "tarif": {
-    "type": "payant",
-    "detail": "De 0 à 13 euros.",
-    "prix_min": 13.0,
-    "reservation": true,
-    "billetterie": "https://billetterie.citedelarchitecture.fr/Exhibitions/Register?ID=88e54dde-aa8d-ed11-a2dd-b6a507c45f96"
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/12/huge-db36fafb47c3d649e83d3f85d1e8c23c.jpg",
-   "lien": "https://www.paris.fr/evenements/kennedy-yanco-124908",
-   "accessible": true,
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-12-04"
   },
   {
    "id": "qfap-113112",
@@ -5964,7 +5914,7 @@
    "resume": "Initiez-vous étape par étape, à la technique de la linogravure et repartez avec votre impression originale !",
    "debut": "2026-12-11",
    "fin": "2027-02-20",
-   "horaires": "Le samedi 20 février 2027 de 10h30 à 12h30 Le vendredi 05 février 2027 de 14h30 à 16h30 Le vendredi 11 décembre 2026 de 14h30 à 16h30 Le vendredi 15 janvier 2027 de 14h30 à 16h30 Le dimanche 03 janvier 2027 de 10h30 à 12h30",
+   "horaires": "Le samedi 20 février 2027 de 10h30 à 12h30 Le vendredi 05 février 2027 de 14h30 à 16h30 Le vendredi 15 janvier 2027 de 14h30 à 16h30 Le dimanche 03 janvier 2027 de 10h30 à 12h30",
    "lieu": "Musée Zadkine",
    "adresse": "100 bis, rue d'Assas, 75006 Paris",
    "lat": 48.843099,
