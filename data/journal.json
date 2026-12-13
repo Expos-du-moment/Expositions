@@ -540,5 +540,13 @@
   "retirees": 2,
   "api_ok": true,
   "titres_ajoutes": []
+ },
+ {
+  "jour": "2026-12-13",
+  "total": 337,
+  "ajoutees": 0,
+  "retirees": 3,
+  "api_ok": true,
+  "titres_ajoutes": []
  }
 ]

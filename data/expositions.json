@@ -1,100 +1,17 @@
 {
- "genere": "2026-12-12T21:00:14+00:00",
- "jour": "2026-12-12",
+ "genere": "2026-12-13T20:18:44+00:00",
+ "jour": "2026-12-13",
  "api_ok": true,
- "total": 340,
+ "total": 337,
  "par_tarif": {
-  "gratuit": 176,
+  "gratuit": 174,
   "gratuit_sous_condition": 9,
-  "payant": 155,
+  "payant": 154,
   "inconnu": 0
  },
  "nouvelles": [],
- "avec_affluence": 65,
+ "avec_affluence": 64,
  "expositions": [
-  {
-   "id": "qfap-126427",
-   "titre": "\"Denise Colomb\", une exposition du festival PhotoSaintGermain et du comité Denise Colomb",
-   "resume": "Du 5 novembre au 5 décembre, le Ville de Paris, le festival PhotoSaintGermain et le comité Denise Colomb souhaitent faire découvrir aux Parisiennes et Parisiens le travail remarquable et encore trop méconnu de Denise Colomb.",
-   "debut": "2026-11-05",
-   "fin": "2026-12-12",
-   "horaires": "Du jeudi 05 novembre 2026 au samedi 12 décembre 2026 :",
-   "lieu": "Port Solférino",
-   "adresse": "Promenade Edouard Glissant, 75007 Paris",
-   "lat": 48.8606843528291,
-   "lon": 2.32640551551781,
-   "thematiques": [
-    "Photographie",
-    "Architecture & ville"
-   ],
-   "tarif": {
-    "type": "gratuit",
-    "prix_min": 0
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/10/22/huge-0acfedf34dbcd4e0a44f995e28c1e1e1.png",
-   "lien": "https://www.paris.fr/evenements/denise-colomb-une-exposition-du-festival-photosaintgermain-et-du-comite-denise-colomb-126427",
-   "accessible": true,
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-11-06"
-  },
-  {
-   "id": "qfap-125442",
-   "titre": "Costume en papier tissé et coloré - Atelier de création en famille, autour de l'exposition « L’étoffe de l’artiste »",
-   "resume": "Un atelier en famille, à la découverte de la nouvelle exposition temporaire du musée Bourdelle",
-   "debut": "2026-10-24",
-   "fin": "2026-12-12",
-   "horaires": "Le samedi 12 décembre 2026 de 16h30 à 18h00",
-   "lieu": "Musée Bourdelle",
-   "adresse": "18, rue Antoine Bourdelle, 75015 Paris",
-   "lat": 48.842975,
-   "lon": 2.318588,
-   "thematiques": [
-    "Jeunesse"
-   ],
-   "tarif": {
-    "type": "payant",
-    "detail": "Achetez vos billets sur la billetterie en ligne de Paris Musées",
-    "reservation": true,
-    "billetterie": "https://www.billetterie-parismusees.paris.fr/selection/timeslotpass?productId=10229967371077"
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/10/05/huge-8e398d1ac9a417bbafcf80ef2bc9d741.jpg",
-   "lien": "https://www.paris.fr/evenements/costume-en-papier-tisse-et-colore-atelier-de-creation-en-famille-autour-de-l-exposition-l-etoffe-de-l-artiste-125442",
-   "accessible": true,
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-11-03",
-   "affluence": {
-    "visiteurs": 167414,
-    "annee": 2021,
-    "lieu": "musée Bourdelle",
-    "niveau": 0,
-    "score": 5.224,
-    "source": "Fréquentation des Musées de France (ministère de la Culture, data.gouv.fr)"
-   }
-  },
-  {
-   "id": "qfap-126865",
-   "titre": "Paris Humaniste",
-   "resume": "À l’occasion du Bicentenaire de la photographie, La Galerie Rouge vous invite à une exposition sur le thème du Paris Humaniste.",
-   "debut": "2026-10-01",
-   "fin": "2026-12-12",
-   "horaires": "Du jeudi 01 octobre 2026 au samedi 12 décembre 2026 : mercredi, jeudi, vendredi, samedi de 11h00 à 19h00",
-   "lieu": "La Galerie Rouge",
-   "adresse": "3 Rue du Pont Louis-Philippe, 75004 Paris",
-   "lat": 48.8548690168442,
-   "lon": 2.35530297381584,
-   "thematiques": [
-    "Photographie"
-   ],
-   "tarif": {
-    "type": "gratuit",
-    "prix_min": 0,
-    "billetterie": "https://lagalerierouge.paris/exposition/paris-humaniste/"
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/10/30/huge-8076b1275b8076a06dea8e5b5ed7b04b.jpg",
-   "lien": "https://www.paris.fr/evenements/paris-humaniste-126865",
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-11-03"
-  },
   {
    "id": "qfap-125427",
    "titre": "Blouses brodées : atelier textile autour de l'exposition « L’étoffe de l’artiste »",
@@ -1037,7 +954,7 @@
    "resume": "Un atelier de modelage en famille autour de la nouvelle exposition temporaire du musée Bourdelle",
    "debut": "2026-10-24",
    "fin": "2026-12-19",
-   "horaires": "Le samedi 19 décembre 2026 de 14h00 à 16h00 Le samedi 12 décembre 2026 de 14h30 à 16h30",
+   "horaires": "Le samedi 19 décembre 2026 de 14h00 à 16h00",
    "lieu": "Musée Bourdelle",
    "adresse": "18, rue Antoine Bourdelle, 75015 Paris",
    "lat": 48.842975,
@@ -1318,7 +1235,7 @@
    "resume": "Exposition gratuite présentée aux Archives de Paris dans le cadre du bicentenaire de la photographie",
    "debut": "2026-09-17",
    "fin": "2026-12-23",
-   "horaires": "Le samedi 12 décembre 2026 de 09h30 à 17h00 Du jeudi 17 septembre 2026 au mercredi 23 décembre 2026 : mardi, mercredi, jeudi, vendredi de 13h30 à 17h30 lundi de 13h30 à 17h30",
+   "horaires": "Du jeudi 17 septembre 2026 au mercredi 23 décembre 2026 : mardi, mercredi, jeudi, vendredi de 13h30 à 17h30 lundi de 13h30 à 17h30",
    "lieu": "Hall des Archives de Paris",
    "adresse": "18 boulevard Sérurier, 75019 Paris",
    "lat": 48.856578,
@@ -2627,33 +2544,6 @@
    }
   },
   {
-   "id": "qfap-124908",
-   "titre": "Kennedy Yanko. Ce qui nous rassemble",
-   "resume": "Artiste américaine de renom, Kennedy Yanko présente un ensemble inédit d’œuvres en regard des moulages de la Cité.",
-   "debut": "2026-10-16",
-   "fin": "2027-01-03",
-   "horaires": "Du vendredi 16 octobre 2026 au dimanche 03 janvier 2027 : jeudi de 11h00 à 21h00 lundi, mercredi, vendredi, samedi, dimanche de 11h00 à 19h00",
-   "lieu": "Cité de l'architecture et du patrimoine",
-   "adresse": "1, place du Trocadéro et du 11 Novembre, 75016 Paris",
-   "lat": 48.8629049988756,
-   "lon": 2.28834196100399,
-   "thematiques": [
-    "Art contemporain"
-   ],
-   "tarif": {
-    "type": "payant",
-    "detail": "De 0 à 13 euros.",
-    "prix_min": 13.0,
-    "reservation": true,
-    "billetterie": "https://billetterie.citedelarchitecture.fr/Exhibitions/Register?ID=88e54dde-aa8d-ed11-a2dd-b6a507c45f96"
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/12/huge-db36fafb47c3d649e83d3f85d1e8c23c.jpg",
-   "lien": "https://www.paris.fr/evenements/kennedy-yanco-124908",
-   "accessible": true,
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-12-04"
-  },
-  {
    "id": "qfap-127436",
    "titre": "Kennedy Yanko. Ce qui nous rassemble",
    "resume": "Dans le cadre du programme dédié au dialogue entre l’architecture et l'art contemporain, la Cité de l’architecture et du patrimoine invite Kennedy Yanko, artiste américaine de premier plan, à investir ses espaces. Elle y présente un ensemble inédit de sculptures conçu en résonance avec les moulages de la galerie Carlu, offrant un regard contemporain sur cet espace.",
@@ -2681,6 +2571,33 @@
    "lien": "https://www.paris.fr/evenements/kennedy-yanko-ce-qui-nous-rassemble-127436",
    "source": "Que faire à Paris (Open Data Ville de Paris)",
    "vu_le": "2026-11-13"
+  },
+  {
+   "id": "qfap-124908",
+   "titre": "Kennedy Yanko. Ce qui nous rassemble",
+   "resume": "Artiste américaine de renom, Kennedy Yanko présente un ensemble inédit d’œuvres en regard des moulages de la Cité.",
+   "debut": "2026-10-16",
+   "fin": "2027-01-03",
+   "horaires": "Du vendredi 16 octobre 2026 au dimanche 03 janvier 2027 : jeudi de 11h00 à 21h00 lundi, mercredi, vendredi, samedi, dimanche de 11h00 à 19h00",
+   "lieu": "Cité de l'architecture et du patrimoine",
+   "adresse": "1, place du Trocadéro et du 11 Novembre, 75016 Paris",
+   "lat": 48.8629049988756,
+   "lon": 2.28834196100399,
+   "thematiques": [
+    "Art contemporain"
+   ],
+   "tarif": {
+    "type": "payant",
+    "detail": "De 0 à 13 euros.",
+    "prix_min": 13.0,
+    "reservation": true,
+    "billetterie": "https://billetterie.citedelarchitecture.fr/Exhibitions/Register?ID=88e54dde-aa8d-ed11-a2dd-b6a507c45f96"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/11/12/huge-db36fafb47c3d649e83d3f85d1e8c23c.jpg",
+   "lien": "https://www.paris.fr/evenements/kennedy-yanco-124908",
+   "accessible": true,
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-04"
   },
   {
    "id": "qfap-113112",
