@@ -548,5 +548,15 @@
   "retirees": 3,
   "api_ok": true,
   "titres_ajoutes": []
+ },
+ {
+  "jour": "2026-12-14",
+  "total": 328,
+  "ajoutees": 1,
+  "retirees": 10,
+  "api_ok": true,
+  "titres_ajoutes": [
+   "« L’éducation est une urgence – Passons à l’action ! » Une exposition pour faire bouger les lignes !"
+  ]
  }
 ]
