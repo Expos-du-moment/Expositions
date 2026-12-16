@@ -1,117 +1,22 @@
 {
- "genere": "2026-12-14T23:20:18+00:00",
- "jour": "2026-12-14",
+ "genere": "2026-12-16T01:30:30+00:00",
+ "jour": "2026-12-16",
  "api_ok": true,
- "total": 328,
+ "total": 327,
  "par_tarif": {
-  "gratuit": 169,
+  "gratuit": 167,
   "gratuit_sous_condition": 8,
-  "payant": 151,
+  "payant": 152,
   "inconnu": 0
  },
  "nouvelles": [
-  "qfap-129277"
+  "qfap-129653",
+  "qfap-129435",
+  "qfap-129513",
+  "qfap-129466"
  ],
  "avec_affluence": 61,
  "expositions": [
-  {
-   "id": "qfap-126499",
-   "titre": "Exposition « 1910… Et soudain, Paris fut sous l'eau »",
-   "resume": "A l'occasion du Bicentenaire de la photographie, la Ville de Paris fait découvrir aux Parisiennes et aux Parisiens des clichés inédits du quotidien lors de la crue exceptionnelle de la Seine de 1910.",
-   "debut": "2026-11-03",
-   "fin": "2026-12-15",
-   "horaires": "Du mardi 03 novembre 2026 au mardi 15 décembre 2026 :",
-   "adresse": "75004",
-   "lat": 48.8531303608743,
-   "lon": 2.35737935290398,
-   "thematiques": [
-    "Photographie",
-    "Histoire & patrimoine",
-    "Architecture & ville"
-   ],
-   "tarif": {
-    "type": "gratuit",
-    "prix_min": 0
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/10/23/huge-029ad5adacea611a892bf7989fbcdcf9.png",
-   "lien": "https://www.paris.fr/evenements/exposition-1910-et-soudain-paris-fut-sous-l-eau-126499",
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-11-03"
-  },
-  {
-   "id": "qfap-125824",
-   "titre": "Exposition « Día de Muertos : une célébration de la vie »",
-   "resume": "Découvrez le Día de Muertos, une célébration mexicaine qui célèbre la vie et la mémoire.",
-   "debut": "2026-10-28",
-   "fin": "2026-12-15",
-   "horaires": "Du mercredi 28 octobre 2026 au mardi 15 décembre 2026 :",
-   "lieu": "Place Roger Madec, à l’entrée principale du parc des Buttes-Chaumont",
-   "adresse": "5 Place Roger Madec, 75019 Paris, 75019 Paris",
-   "lat": 48.8827927824495,
-   "lon": 2.38191249891273,
-   "thematiques": [
-    "Histoire & patrimoine"
-   ],
-   "tarif": {
-    "type": "gratuit",
-    "prix_min": 0
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/10/12/huge-2265c9b415cf3898860ada15cb99ec89.png",
-   "lien": "https://www.paris.fr/evenements/exposition-dia-de-muertos-une-celebration-de-la-vie-125824",
-   "accessible": true,
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-11-03"
-  },
-  {
-   "id": "qfap-123284",
-   "titre": "Exposition « La fabrique des collections » : les dons à la bibliothèque Sainte-Geneviève",
-   "resume": "Retrouvez dans le hall de la bibliothèque Sainte-Geneviève cette nouvelle exposition qui dévoile, à travers une centaine d’ouvrages et d'archives, l’histoire des dons et du précieux enrichissement de ses collections encyclopédiques par ses lecteurs et mécènes.",
-   "debut": "2026-09-18",
-   "fin": "2026-12-15",
-   "horaires": "Du vendredi 18 septembre 2026 au mardi 15 décembre 2026 : lundi, mardi, mercredi, jeudi, vendredi, samedi de 10h30 à 21h00",
-   "lieu": "Bibliothèque Sainte-Geneviève",
-   "adresse": "10, place du Panthéon, 75005 Paris",
-   "lat": 48.8469670195351,
-   "lon": 2.34587098581059,
-   "thematiques": [
-    "Histoire & patrimoine"
-   ],
-   "tarif": {
-    "type": "gratuit",
-    "prix_min": 0,
-    "reservation": true,
-    "billetterie": "https://affluences.com/fr/sites/bsg/reservation?type=5434&date=2026-04-17"
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/09/08/huge-a4ce2acf02ea6e023e531af6d79e5f6c.jpg",
-   "lien": "https://www.paris.fr/evenements/exposition-le-graveur-et-les-sortileges-plongez-vous-dans-l-oeuvre-de-lars-bo-123284",
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-11-03"
-  },
-  {
-   "id": "qfap-127483",
-   "titre": "Plongez-vous dans une collection majeure d’iconographie médiévale et de topographie",
-   "resume": "Dans le cadre de son année thématique consacrée aux dons, la bibliothèque Sainte‑Geneviève présente des ouvrages issus du don du spécialiste d’iconographie religieuse, Louis-Jean Guénebault.",
-   "debut": "2026-09-18",
-   "fin": "2026-12-15",
-   "horaires": "Du vendredi 18 septembre 2026 au mardi 15 décembre 2026 : lundi, mardi, mercredi, jeudi, vendredi de 14h00 à 18h00 samedi de 10h00 à 18h00",
-   "lieu": "Bibliothèque Sainte-Geneviève",
-   "adresse": "10 place du Panthéon, 75005 Paris",
-   "lat": 48.8469670195351,
-   "lon": 2.34587098581059,
-   "thematiques": [
-    "Histoire & patrimoine"
-   ],
-   "tarif": {
-    "type": "gratuit",
-    "prix_min": 0,
-    "reservation": true,
-    "billetterie": "https://affluences.com/fr/sites/bsg/reservation?type=5434"
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/13/huge-d6b594619e5ffeba989f835a2fb94192.jpg",
-   "lien": "https://www.paris.fr/evenements/plongez-vous-dans-une-collection-majeure-d-iconographie-medievale-et-de-topographie-127483",
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-11-25"
-  },
   {
    "id": "qfap-126426",
    "titre": "\"Totalement composite\", une exposition de Sara Domenach et l'Association Parcours",
@@ -2269,6 +2174,33 @@
    }
   },
   {
+   "id": "qfap-124908",
+   "titre": "Kennedy Yanko. Ce qui nous rassemble",
+   "resume": "Artiste américaine de renom, Kennedy Yanko présente un ensemble inédit d’œuvres en regard des moulages de la Cité.",
+   "debut": "2026-10-16",
+   "fin": "2027-01-03",
+   "horaires": "Du vendredi 16 octobre 2026 au dimanche 03 janvier 2027 : jeudi de 11h00 à 21h00 lundi, mercredi, vendredi, samedi, dimanche de 11h00 à 19h00",
+   "lieu": "Cité de l'architecture et du patrimoine",
+   "adresse": "1, place du Trocadéro et du 11 Novembre, 75016 Paris",
+   "lat": 48.8629049988756,
+   "lon": 2.28834196100399,
+   "thematiques": [
+    "Art contemporain"
+   ],
+   "tarif": {
+    "type": "payant",
+    "detail": "De 0 à 13 euros.",
+    "prix_min": 13.0,
+    "reservation": true,
+    "billetterie": "https://billetterie.citedelarchitecture.fr/Exhibitions/Register?ID=88e54dde-aa8d-ed11-a2dd-b6a507c45f96"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/11/12/huge-db36fafb47c3d649e83d3f85d1e8c23c.jpg",
+   "lien": "https://www.paris.fr/evenements/kennedy-yanco-124908",
+   "accessible": true,
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-04"
+  },
+  {
    "id": "qfap-127436",
    "titre": "Kennedy Yanko. Ce qui nous rassemble",
    "resume": "Dans le cadre du programme dédié au dialogue entre l’architecture et l'art contemporain, la Cité de l’architecture et du patrimoine invite Kennedy Yanko, artiste américaine de premier plan, à investir ses espaces. Elle y présente un ensemble inédit de sculptures conçu en résonance avec les moulages de la galerie Carlu, offrant un regard contemporain sur cet espace.",
@@ -2296,33 +2228,6 @@
    "lien": "https://www.paris.fr/evenements/kennedy-yanko-ce-qui-nous-rassemble-127436",
    "source": "Que faire à Paris (Open Data Ville de Paris)",
    "vu_le": "2026-11-13"
-  },
-  {
-   "id": "qfap-124908",
-   "titre": "Kennedy Yanko. Ce qui nous rassemble",
-   "resume": "Artiste américaine de renom, Kennedy Yanko présente un ensemble inédit d’œuvres en regard des moulages de la Cité.",
-   "debut": "2026-10-16",
-   "fin": "2027-01-03",
-   "horaires": "Du vendredi 16 octobre 2026 au dimanche 03 janvier 2027 : jeudi de 11h00 à 21h00 lundi, mercredi, vendredi, samedi, dimanche de 11h00 à 19h00",
-   "lieu": "Cité de l'architecture et du patrimoine",
-   "adresse": "1, place du Trocadéro et du 11 Novembre, 75016 Paris",
-   "lat": 48.8629049988756,
-   "lon": 2.28834196100399,
-   "thematiques": [
-    "Art contemporain"
-   ],
-   "tarif": {
-    "type": "payant",
-    "detail": "De 0 à 13 euros.",
-    "prix_min": 13.0,
-    "reservation": true,
-    "billetterie": "https://billetterie.citedelarchitecture.fr/Exhibitions/Register?ID=88e54dde-aa8d-ed11-a2dd-b6a507c45f96"
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/12/huge-db36fafb47c3d649e83d3f85d1e8c23c.jpg",
-   "lien": "https://www.paris.fr/evenements/kennedy-yanco-124908",
-   "accessible": true,
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-12-04"
   },
   {
    "id": "qfap-113112",
@@ -3552,6 +3457,34 @@
    "vu_le": "2026-11-03"
   },
   {
+   "id": "qfap-129435",
+   "titre": "Trois nocturnes exceptionnelles à la Bourse de Commerce - Pinault Collection",
+   "resume": "Les 30 décembre, 9 et 16 janvier, profitez de nocturnes exceptionnelles pour parcourir autrement l'exposition « Remember Me ».",
+   "debut": "2026-12-30",
+   "fin": "2027-01-16",
+   "horaires": "Le samedi 16 janvier 2027 de 19h00 à 23h00 Le samedi 09 janvier 2027 de 19h00 à 23h00 Le mercredi 30 décembre 2026 de 19h00 à 23h00",
+   "lieu": "Bourse de commerce - Pinault Collection",
+   "adresse": "2, rue de Viarmes, 75001 Paris",
+   "lat": 48.8629459863822,
+   "lon": 2.34240003970564,
+   "thematiques": [
+    "Photographie",
+    "Art contemporain"
+   ],
+   "tarif": {
+    "type": "payant",
+    "detail": "Plein tarif 15€ / tarif réduit 10€ et gratuité selon les conditions de réductions et de gratuité. Entrée gratuite avec réservation après 16h pour les adhérents Super Cercle, la carte gratuite des 18-26 ans.",
+    "prix_min": 10.0,
+    "reservation": true,
+    "billetterie": "https://billetterie.pinaultcollection.com/selection/timeslotpass?productId=10229955490476&gtmStepTracking=true"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/14/huge-f7bcec18b9617607d8ce3686c1150584.jpg",
+   "lien": "https://www.paris.fr/evenements/trois-nocturnes-exceptionnelles-a-la-bourse-de-commerce-pinault-collection-129435",
+   "accessible": true,
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-16"
+  },
+  {
    "id": "qfap-127126",
    "titre": "Yves Marchand & Romain Meffre. Les Ruines de Détroit, 20 ans après",
    "resume": "Vingt ans après leur première rencontre avec Détroit, Yves Marchand et Romain Meffre reviennent là où tout a commencé. Cette fois, la question n’est plus de savoir ce que cet ancien bastion industriel a perdu, mais de regarder ce qu’il est devenu. Pour accompagner la sortie de leur nouveau livre chez Albin Michel, la galerie Polka revient sur ce travail qui a marqué le début de leur aventu",
@@ -3799,6 +3732,32 @@
    "accessible": true,
    "source": "Que faire à Paris (Open Data Ville de Paris)",
    "vu_le": "2026-11-29"
+  },
+  {
+   "id": "qfap-129466",
+   "titre": "Anarkhé-exposition - NOVA_XX",
+   "resume": "Sous pavillon de la Biennale externationale NOVA_XX 2026/2027 “Epokhè & Instauration”, à découvrir la nouvelle exposition du Centre Wallonie-Bruxelles à Paris.",
+   "debut": "2027-01-22",
+   "fin": "2027-01-22",
+   "horaires": "Le vendredi 22 janvier 2027 de à",
+   "lieu": "Centre Wallonie-Bruxelles",
+   "adresse": "127-129 rue Saint-Martin, 75004 Paris",
+   "lat": 48.8610000018315,
+   "lon": 2.35126096864755,
+   "thematiques": [
+    "Autres"
+   ],
+   "tarif": {
+    "type": "gratuit",
+    "prix_min": 0,
+    "reservation": true,
+    "billetterie": "https://my.weezevent.com/vernissage-anarkhe-exposition-nova_xx"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/15/huge-2c00c7b1f4f46f8db58b56eb862db3ff.jpg",
+   "lien": "https://www.paris.fr/evenements/anarkhe-exposition-nova_xx-129466",
+   "accessible": true,
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-16"
   },
   {
    "id": "qfap-125069",
@@ -4293,8 +4252,8 @@
   },
   {
    "id": "qfap-128889",
-   "titre": "La célèbre brasserie \"Le Select\" à Montparnasse invite l'artiste Yumiko Seji en janvier.",
-   "resume": "L'artiste Yumiko Seki est invitée par la célèbre brasserie Le Select à Montparnasse pour y présenter ses peintures sur le thème du quartier des arts / 6ème arrondissement de Paris. 5-25 janvier.",
+   "titre": "La célèbre brasserie «Le Select» à Montparnasse invite l'artiste Yumiko Seki en janvier.",
+   "resume": "L'artiste Yumiko Seki est invitée par la célèbre brasserie «Le Select» à Montparnasse pour y présenter ses peintures sur le thème du quartier des arts / 6ème arrondissement de Paris. 5-25 janvier.",
    "debut": "2027-01-05",
    "fin": "2027-01-26",
    "horaires": "Du mardi 05 janvier 2027 au lundi 25 janvier 2027 : vendredi, samedi de 07h00 à 03h00 lundi, mardi, mercredi, jeudi, dimanche de 07h00 à 02h00",
@@ -4307,7 +4266,7 @@
    ],
    "tarif": {
     "type": "gratuit",
-    "detail": "«&nbsp;Yumiko nous prend par la main et nous entraîne dans des univers où le sentiment surprend. Par sa façon de croquer l’instant, elle charge d’une émotion contenue le moindre aspect du quotidien. Avec la minucie d’un entomologiste, elle décrit du bout de ses pinceaux des façades, des fenêtres, de",
+    "detail": "«&nbsp;Yumiko nous prend par la main et nous entraîne dans des univers où le sentiment surprend. Par sa façon de croquer l’instant, elle charge d’une émotion contenue le moindre aspect du quotidien. Avec la minutie d’un entomologiste, elle décrit du bout de ses pinceaux des façades, des fenêtres, de",
     "prix_min": 0,
     "billetterie": "https://www.yumikoseki.com/"
    },
@@ -4397,31 +4356,6 @@
    "vu_le": "2026-12-10"
   },
   {
-   "id": "qfap-129277",
-   "titre": "« L’éducation est une urgence – Passons à l’action ! » Une exposition pour faire bouger les lignes !",
-   "resume": "A l'occasion de la Journée Mondiale de l'éducation, le 24 janvier prochain, et des 45 ans d'Action Education, la Maison de la Vie Associative et Citoyenne du 14ème arrondissement accueille cette exposition qui met en lumière les enjeux de la crise éducative mondiale et les missions de l'association de solidarité internationale.",
-   "debut": "2027-01-12",
-   "fin": "2027-01-30",
-   "horaires": "Du mardi 12 janvier 2027 au samedi 30 janvier 2027 : samedi de 10h00 à 14h00 jeudi de 13h30 à 19h00 mardi, mercredi, vendredi de 10h00 à 18h30",
-   "lieu": "Maison de la Vie Associative et Citoyenne du 14e arrondissement",
-   "adresse": "76 rue Daguerre, 75014 Paris",
-   "lat": 48.835536,
-   "lon": 2.325533,
-   "thematiques": [
-    "Société & monde",
-    "Jeunesse"
-   ],
-   "tarif": {
-    "type": "gratuit",
-    "prix_min": 0
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/12/11/huge-acca7d40edf82390b6025ed7f3d57042.jpg",
-   "lien": "https://www.paris.fr/evenements/l-education-est-une-urgence-passons-a-l-action-une-exposition-pour-faire-bouger-les-lignes-129277",
-   "accessible": true,
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-12-14"
-  },
-  {
    "id": "qfap-117930",
    "titre": "Auguste Bartholdi. La Liberté éclairant le monde",
    "resume": "Du 15 septembre 2026 au 31 janvier 2027 le musée d’Orsay consacre une exposition ainsi qu’une expérience immersive en réalité virtuelle à Auguste Bartholdi, figure majeure de la sculpture française du XIXe siècle et auteur d’œuvres emblématiques, ainsi qu'à son chef d'œuvre « La Liberté éclairant le monde ».",
@@ -4481,6 +4415,31 @@
    "lien": "https://www.paris.fr/evenements/elian-chrebor-encres-et-peintures-au-jass-club-128899",
    "source": "Que faire à Paris (Open Data Ville de Paris)",
    "vu_le": "2026-12-07"
+  },
+  {
+   "id": "qfap-129513",
+   "titre": "Elles vécurent heureuses : une exposition gratuite sur les contes de fées à découvrir en janvier",
+   "resume": "À travers \"Elles vécurent heureuses\", six artistes revisitent I'univers merveilleux des contes et de ses protagonistes. Princesses et marâtres, fées et sorcières, naïves et rusées, captives et fugitives : autant de figures qui nous invitent à questionner ce que ces récits racontent de l'enfance, des violences et des émancipations.",
+   "debut": "2027-01-10",
+   "fin": "2027-01-31",
+   "horaires": "Du jeudi 07 janvier 2027 au dimanche 31 janvier 2027 : dimanche de 09h00 à 18h00 Du jeudi 07 janvier 2027 au dimanche 31 janvier 2027 : lundi, mardi, mercredi, jeudi, vendredi, samedi de 08h30 à 22h30",
+   "lieu": "Centre Paris Anim' Jacques Bravo",
+   "adresse": "14-18 rue de la Tour des Dames, 75009 Paris",
+   "lat": 48.877827,
+   "lon": 2.332604,
+   "thematiques": [
+    "Art contemporain",
+    "Beaux-arts"
+   ],
+   "tarif": {
+    "type": "gratuit",
+    "prix_min": 0
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/15/huge-99bbfb0c1a6d09eaa6fc4b0287b344d1.png",
+   "lien": "https://www.paris.fr/evenements/elles-vecurent-heureuses-une-exposition-gratuite-sur-les-contes-de-fees-a-decouvrir-en-janvier-129513",
+   "accessible": true,
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-16"
   },
   {
    "id": "qfap-127573",
@@ -5635,10 +5594,10 @@
   {
    "id": "qfap-127551",
    "titre": "Tournois d'échecs au musée Zadkine - Parties blitz/visite flash adultes",
-   "resume": "Grands débutants, initiés, tous niveaux… Participez à un tournoi d’échecs (cadence blitz, 6 rondes en 3+2min) unique, au cœur des collections.",
-   "debut": "2026-12-18",
+   "resume": "Grands débutants, initiés, tous niveaux… Participez à un tournoi d’échecs unique (cadence blitz, 6 rondes en 3+2min), au cœur des collections.",
+   "debut": "2027-01-03",
    "fin": "2027-02-20",
-   "horaires": "Le vendredi 18 décembre 2026 de 14h30 à 16h00 Le dimanche 03 janvier 2027 de 16h00 à 17h30 Le samedi 20 février 2027 de 16h00 à 17h30",
+   "horaires": "Le dimanche 03 janvier 2027 de 16h00 à 17h30 Le samedi 20 février 2027 de 16h00 à 17h30",
    "lieu": "Musée Zadkine",
    "adresse": "100 bis, rue d'Assas, 75006 Paris",
    "lat": 48.843099,
@@ -5651,7 +5610,7 @@
     "detail": "Tarif plein : 7€ Tarif réduit : 5€",
     "prix_min": 5.0,
     "reservation": true,
-    "billetterie": "https://www.billetterie-parismusees.paris.fr/selection/timeslotpass?productId=10230096299742"
+    "billetterie": "https://www.billetterie-parismusees.paris.fr/selection/timeslotpass?productId=10230107017803"
    },
    "image": "https://cdn.paris.fr/qfapv4/2026/11/13/huge-cbd486a0265d50c7600737cca498b7c1.jpg",
    "lien": "https://www.paris.fr/evenements/copie-de-tournois-d-echecs-au-musee-zadkine-parties-blitz-visite-flash-adultes-127551",
@@ -5670,9 +5629,9 @@
    "id": "qfap-127550",
    "titre": "Tournois d'échecs au musée Zadkine - Parties blitz/visite flash en famille",
    "resume": "Grands débutants, initiés, tous niveaux… Participez à un tournoi d’échecs unique (cadence blitz, 6 rondes en 3+2min) au cœur des collections.",
-   "debut": "2026-12-16",
+   "debut": "2027-01-03",
    "fin": "2027-02-20",
-   "horaires": "Le samedi 20 février 2027 de 14h00 à 15h30 Le mardi 16 février 2027 de 14h30 à 16h00 Le dimanche 03 janvier 2027 de 14h00 à 15h30 Le mercredi 16 décembre 2026 de 14h30 à 16h00",
+   "horaires": "Le samedi 20 février 2027 de 14h00 à 15h30 Le mardi 16 février 2027 de 14h30 à 16h00 Le dimanche 03 janvier 2027 de 14h00 à 15h30",
    "lieu": "Musée Zadkine",
    "adresse": "100 bis, rue d'Assas, 75006 Paris",
    "lat": 48.843099,
@@ -5685,7 +5644,7 @@
     "detail": "Tarif plein : 7€ Tarif réduit : 5€",
     "prix_min": 5.0,
     "reservation": true,
-    "billetterie": "https://www.billetterie-parismusees.paris.fr/selection/timeslotpass?productId=10230096299743"
+    "billetterie": "https://www.billetterie-parismusees.paris.fr/selection/timeslotpass?productId=10230107017804"
    },
    "image": "https://cdn.paris.fr/qfapv4/2026/11/13/huge-cbd486a0265d50c7600737cca498b7c1.jpg",
    "lien": "https://www.paris.fr/evenements/tournois-d-echecs-au-musee-zadkine-parties-blitz-visite-flash-en-famille-127550",
@@ -5875,7 +5834,7 @@
    "id": "qfap-116964",
    "titre": "Zadkine et les héros de la mythologie - visite dessinée",
    "resume": "Diane, Vénus, Hercule, Orphée, Pomone… Laissez-vous conter leurs histoires et dessinez votre figure héroïque en vous inspirant de Zadkine !",
-   "debut": "2026-12-02",
+   "debut": "2027-01-13",
    "fin": "2027-02-24",
    "horaires": "Le mercredi 13 janvier 2027 de 10h30 à 12h00 Le mercredi 17 février 2027 de 14h30 à 16h00 Le jeudi 18 février 2027 de 10h30 à 12h00 Le mercredi 24 février 2027 de 14h30 à 16h00",
    "lieu": "Musée Zadkine",
@@ -5892,7 +5851,7 @@
     "detail": "Tarif plein : 7€ Tarif réduit : 5€",
     "prix_min": 5.0,
     "reservation": true,
-    "billetterie": "https://www.billetterie-parismusees.paris.fr/selection/timeslotpass?productId=10230078677008"
+    "billetterie": "https://www.billetterie-parismusees.paris.fr/selection/timeslotpass?productId=10230096299738"
    },
    "image": "https://cdn.paris.fr/qfapv4/2026/11/13/huge-d2618a0f934c5df52ff1227758ab8b25.jpeg",
    "lien": "https://www.paris.fr/evenements/zadkine-et-la-mythologie-116964",
@@ -6161,7 +6120,7 @@
    "id": "qfap-127555",
    "titre": "\"Crée ta bande dessinée\" : Atelier BD au musée Zadkine",
    "resume": "Inspirez vous de l’univers de Zadkine pour créer votre propre planche dessinée.",
-   "debut": "2026-11-28",
+   "debut": "2026-12-18",
    "fin": "2027-02-28",
    "horaires": "Le dimanche 28 février 2027 de 14h30 à 16h30 Le samedi 23 janvier 2027 de 14h30 à 16h30 Le vendredi 18 décembre 2026 de 11h00 à 13h00",
    "lieu": "Musée Zadkine",
@@ -6177,7 +6136,7 @@
     "detail": "Tarif plein : 10€ Tarif réduit : 8€",
     "prix_min": 8.0,
     "reservation": true,
-    "billetterie": "https://www.billetterie-parismusees.paris.fr/selection/timeslotpass?productId=10230096299745"
+    "billetterie": "https://www.billetterie-parismusees.paris.fr/selection/timeslotpass?productId=10230096299744"
    },
    "image": "https://cdn.paris.fr/qfapv4/2026/11/13/huge-8d5b6fd1c34b321380806fc47e779dcd.jpg",
    "lien": "https://www.paris.fr/evenements/cree-ta-bande-dessinee-atelier-bd-au-musee-zadkine-127555",
@@ -7790,6 +7749,31 @@
    "accessible": true,
    "source": "Que faire à Paris (Open Data Ville de Paris)",
    "vu_le": "2026-12-04"
+  },
+  {
+   "id": "qfap-129653",
+   "titre": "Enfances, Emmanuel Guibert à la bibliothèque Forney",
+   "resume": "Dans le cadre d’une collaboration inédite, la Bibliothèque Forney et la Bibliothèque publique d’information (Bpi) présentent, du 16 mars au 10 juillet 2027, une exposition consacrée à l’enfance dans l’œuvre d’Emmanuel Guibert, en résonance avec les collections des bibliothèques patrimoniales de la Ville de Paris.",
+   "debut": "2027-03-16",
+   "fin": "2027-07-10",
+   "horaires": "Du mardi 16 mars 2027 au samedi 10 juillet 2027 : jeudi de 13h00 à 21h00 mardi, mercredi, vendredi, samedi de 13h00 à 19h00",
+   "lieu": "Bibliothèque Forney",
+   "adresse": "1 rue du Figuier, 75004 Paris",
+   "lat": 48.853775,
+   "lon": 2.361192,
+   "thematiques": [
+    "Architecture & ville",
+    "Street art & BD",
+    "Jeunesse"
+   ],
+   "tarif": {
+    "type": "gratuit",
+    "prix_min": 0
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/15/huge-09ba950ba98bd10ea8b1e2e8a96c526a.jpg",
+   "lien": "https://www.paris.fr/evenements/enfances-emmanuel-guibert-a-la-bibliotheque-forney-129653",
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-16"
   },
   {
    "id": "qfap-127411",
