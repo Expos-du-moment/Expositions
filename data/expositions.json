@@ -1,21 +1,22 @@
 {
- "genere": "2026-12-16T01:30:30+00:00",
+ "genere": "2026-12-16T16:17:56+00:00",
  "jour": "2026-12-16",
  "api_ok": true,
- "total": 327,
+ "total": 332,
  "par_tarif": {
-  "gratuit": 167,
-  "gratuit_sous_condition": 8,
+  "gratuit": 170,
+  "gratuit_sous_condition": 10,
   "payant": 152,
   "inconnu": 0
  },
  "nouvelles": [
-  "qfap-129653",
-  "qfap-129435",
-  "qfap-129513",
-  "qfap-129466"
+  "qfap-129768",
+  "qfap-129277",
+  "qfap-129774",
+  "qfap-129767",
+  "qfap-128209"
  ],
- "avec_affluence": 61,
+ "avec_affluence": 63,
  "expositions": [
   {
    "id": "qfap-126426",
@@ -2174,33 +2175,6 @@
    }
   },
   {
-   "id": "qfap-124908",
-   "titre": "Kennedy Yanko. Ce qui nous rassemble",
-   "resume": "Artiste américaine de renom, Kennedy Yanko présente un ensemble inédit d’œuvres en regard des moulages de la Cité.",
-   "debut": "2026-10-16",
-   "fin": "2027-01-03",
-   "horaires": "Du vendredi 16 octobre 2026 au dimanche 03 janvier 2027 : jeudi de 11h00 à 21h00 lundi, mercredi, vendredi, samedi, dimanche de 11h00 à 19h00",
-   "lieu": "Cité de l'architecture et du patrimoine",
-   "adresse": "1, place du Trocadéro et du 11 Novembre, 75016 Paris",
-   "lat": 48.8629049988756,
-   "lon": 2.28834196100399,
-   "thematiques": [
-    "Art contemporain"
-   ],
-   "tarif": {
-    "type": "payant",
-    "detail": "De 0 à 13 euros.",
-    "prix_min": 13.0,
-    "reservation": true,
-    "billetterie": "https://billetterie.citedelarchitecture.fr/Exhibitions/Register?ID=88e54dde-aa8d-ed11-a2dd-b6a507c45f96"
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/12/huge-db36fafb47c3d649e83d3f85d1e8c23c.jpg",
-   "lien": "https://www.paris.fr/evenements/kennedy-yanco-124908",
-   "accessible": true,
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-12-04"
-  },
-  {
    "id": "qfap-127436",
    "titre": "Kennedy Yanko. Ce qui nous rassemble",
    "resume": "Dans le cadre du programme dédié au dialogue entre l’architecture et l'art contemporain, la Cité de l’architecture et du patrimoine invite Kennedy Yanko, artiste américaine de premier plan, à investir ses espaces. Elle y présente un ensemble inédit de sculptures conçu en résonance avec les moulages de la galerie Carlu, offrant un regard contemporain sur cet espace.",
@@ -2228,6 +2202,33 @@
    "lien": "https://www.paris.fr/evenements/kennedy-yanko-ce-qui-nous-rassemble-127436",
    "source": "Que faire à Paris (Open Data Ville de Paris)",
    "vu_le": "2026-11-13"
+  },
+  {
+   "id": "qfap-124908",
+   "titre": "Kennedy Yanko. Ce qui nous rassemble",
+   "resume": "Artiste américaine de renom, Kennedy Yanko présente un ensemble inédit d’œuvres en regard des moulages de la Cité.",
+   "debut": "2026-10-16",
+   "fin": "2027-01-03",
+   "horaires": "Du vendredi 16 octobre 2026 au dimanche 03 janvier 2027 : jeudi de 11h00 à 21h00 lundi, mercredi, vendredi, samedi, dimanche de 11h00 à 19h00",
+   "lieu": "Cité de l'architecture et du patrimoine",
+   "adresse": "1, place du Trocadéro et du 11 Novembre, 75016 Paris",
+   "lat": 48.8629049988756,
+   "lon": 2.28834196100399,
+   "thematiques": [
+    "Art contemporain"
+   ],
+   "tarif": {
+    "type": "payant",
+    "detail": "De 0 à 13 euros.",
+    "prix_min": 13.0,
+    "reservation": true,
+    "billetterie": "https://billetterie.citedelarchitecture.fr/Exhibitions/Register?ID=88e54dde-aa8d-ed11-a2dd-b6a507c45f96"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/11/12/huge-db36fafb47c3d649e83d3f85d1e8c23c.jpg",
+   "lien": "https://www.paris.fr/evenements/kennedy-yanco-124908",
+   "accessible": true,
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-04"
   },
   {
    "id": "qfap-113112",
@@ -3621,31 +3622,6 @@
    }
   },
   {
-   "id": "qfap-126429",
-   "titre": "\"Lucky Luke, icône de la pop culture\" en exposition !",
-   "resume": "À l’occasion des 80 ans de Lucky Luke, France Télévisions et la Ville de Paris mettent à l’honneur ce personnage emblématique de la bande dessinée en proposant une exposition gratuite du 15 décembre 2026 au 18 janvier 2027 rue de Rivoli près de l’Hôtel de Ville.",
-   "debut": "2026-12-15",
-   "fin": "2027-01-18",
-   "horaires": "Du mardi 15 décembre 2026 au lundi 18 janvier 2027 :",
-   "lieu": "Grilles de l'Hôtel de Ville",
-   "adresse": "29 rue de Rivoli, 75004 Paris",
-   "lat": 48.8570190169183,
-   "lon": 2.35284799819479,
-   "thematiques": [
-    "Beaux-arts",
-    "Architecture & ville",
-    "Street art & BD"
-   ],
-   "tarif": {
-    "type": "gratuit",
-    "prix_min": 0
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/12/03/huge-46272a65a641a9c388ef7aa52fcc5565.png",
-   "lien": "https://www.paris.fr/evenements/lucky-luke-icone-de-la-pop-culture-en-exposition-126429",
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-12-04"
-  },
-  {
    "id": "qfap-117964",
    "titre": "Open Space #19 Mohammad Alfaraj",
    "resume": "Dans le cadre de son programme Open Space, la Fondation Louis Vuitton invite l’artiste Saoudien Mohammad Alfaraj (1993, Arabie Saoudite) à concevoir une œuvre in situ en en galerie 8, à l’occasion de sa première exposition personnelle dans une institution française.",
@@ -3708,6 +3684,32 @@
    "vu_le": "2026-11-03"
   },
   {
+   "id": "qfap-126429",
+   "titre": "« Lucky Luke, icône de la pop culture » : l'exposition",
+   "resume": "À l’occasion des 80 ans de Lucky Luke, France Télévisions et la Ville de Paris mettent à l’honneur ce personnage emblématique de la bande dessinée en proposant une exposition gratuite du 15 décembre 2026 au 18 janvier 2027 rue de Rivoli près de l’Hôtel de Ville.",
+   "debut": "2026-12-15",
+   "fin": "2027-01-18",
+   "horaires": "Du mardi 15 décembre 2026 au lundi 18 janvier 2027 :",
+   "lieu": "Grilles de l'Hôtel de Ville",
+   "adresse": "29 rue de Rivoli, 75004 Paris",
+   "lat": 48.8570190169183,
+   "lon": 2.35284799819479,
+   "thematiques": [
+    "Beaux-arts",
+    "Architecture & ville",
+    "Street art & BD",
+    "Jeunesse"
+   ],
+   "tarif": {
+    "type": "gratuit",
+    "prix_min": 0
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/03/huge-46272a65a641a9c388ef7aa52fcc5565.png",
+   "lien": "https://www.paris.fr/evenements/lucky-luke-icone-de-la-pop-culture-en-exposition-126429",
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-04"
+  },
+  {
    "id": "qfap-128083",
    "titre": "Moments d'enfance, découverte sensorielle avec le Louvre",
    "resume": "Depuis 1793, le musée du Louvre conserve et expose une importante collection d’œuvres d’art. Aujourd’hui, il accueille plus de 9 millions de visiteurs par an qui viennent y admirer plus de 30 000 œuvres. Le musée développe aussi des actions afin d’aller à la rencontre des publics.",
@@ -3758,6 +3760,72 @@
    "accessible": true,
    "source": "Que faire à Paris (Open Data Ville de Paris)",
    "vu_le": "2026-12-16"
+  },
+  {
+   "id": "qfap-129767",
+   "titre": "Les Nuits de la lecture au musée Zadkine - « L’enfance de l’art »",
+   "resume": "Participez à une promenade littéraire dans les collections du musée Zadkine.",
+   "debut": "2027-01-21",
+   "fin": "2027-01-22",
+   "horaires": "Le vendredi 22 janvier 2027 de 16h30 à 17h30 Le vendredi 22 janvier 2027 de 15h00 à 16h00 Le jeudi 21 janvier 2027 de 16h30 à 17h30 Le jeudi 21 janvier 2027 de 15h00 à 16h00",
+   "lieu": "Musée Zadkine",
+   "adresse": "100 bis, rue d'Assas, 75006 Paris",
+   "lat": 48.843099,
+   "lon": 2.33398,
+   "thematiques": [
+    "Autres"
+   ],
+   "tarif": {
+    "type": "gratuit_sous_condition",
+    "detail": "Gratuit sur inscription - lien à paraître",
+    "prix_min": 0,
+    "reservation": true
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/16/huge-12612f597c5464efd32967d0871e386d.jpg",
+   "lien": "https://www.paris.fr/evenements/les-nuits-de-la-lecture-au-musee-zadkine-l-enfance-de-l-art-129767",
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-16",
+   "affluence": {
+    "visiteurs": 48607,
+    "annee": 0,
+    "lieu": "musée Zadkine",
+    "niveau": 0,
+    "score": 4.687,
+    "source": "Fréquentation des Musées de France (ministère de la Culture, data.gouv.fr)"
+   }
+  },
+  {
+   "id": "qfap-129768",
+   "titre": "Reading Party | Les Nuits de la Lecture 2027 | The Offline Club Paris et le Musée Zadkine",
+   "resume": "Pour les Nuits de la Lecture, The Offline Club Paris et le Musée Zadkine s'associent pour une Offline Reading Party d'exception : une soirée de lecture au cœur des salles du musée, après la fermeture.",
+   "debut": "2027-01-22",
+   "fin": "2027-01-22",
+   "horaires": "Le vendredi 22 janvier 2027 de 18h30 à 21h00",
+   "lieu": "Musée Zadkine",
+   "adresse": "100 bis, rue d'Assas, 75006 Paris",
+   "lat": 48.843099,
+   "lon": 2.33398,
+   "thematiques": [
+    "Autres"
+   ],
+   "tarif": {
+    "type": "gratuit_sous_condition",
+    "detail": "Gratuit sur inscription - lien à paraître",
+    "prix_min": 0,
+    "reservation": true
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/16/huge-febd1992b752e97da2bd8cf1a4b4e607.jpg",
+   "lien": "https://www.paris.fr/evenements/reading-party-les-nuits-de-la-lecture-2027-the-offline-club-paris-x-musee-zadkine-129768",
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-16",
+   "affluence": {
+    "visiteurs": 48607,
+    "annee": 0,
+    "lieu": "musée Zadkine",
+    "niveau": 0,
+    "score": 4.687,
+    "source": "Fréquentation des Musées de France (ministère de la Culture, data.gouv.fr)"
+   }
   },
   {
    "id": "qfap-125069",
@@ -4277,7 +4345,7 @@
   },
   {
    "id": "qfap-128626",
-   "titre": "La Nuit au Panthéon 2026",
+   "titre": "La Nuit au Panthéon",
    "resume": "La Nuit au Panthéon revient pour sa dixième édition ! Le 16 décembre 2026 ainsi que les 13 et 27 janvier 2027, le monument vous rouvre ses portes dès la nuit tombée pour une expérience insolite.",
    "debut": "2026-12-16",
    "fin": "2027-01-27",
@@ -4300,6 +4368,31 @@
    "lien": "https://www.paris.fr/evenements/la-nuit-au-pantheon-2026-128626",
    "source": "Que faire à Paris (Open Data Ville de Paris)",
    "vu_le": "2026-12-02"
+  },
+  {
+   "id": "qfap-129277",
+   "titre": "« L’éducation est une urgence – Passons à l’action ! » Une exposition pour faire bouger les lignes !",
+   "resume": "A l'occasion de la Journée Mondiale de l'éducation, le 24 janvier prochain, et des 45 ans d'Action Education, la Maison de la Vie Associative et Citoyenne du 14ème arrondissement accueille cette exposition qui met en lumière les enjeux de la crise éducative mondiale et les missions de l'association de solidarité internationale.",
+   "debut": "2027-01-13",
+   "fin": "2027-01-27",
+   "horaires": "Le mercredi 27 janvier 2027 de 10h00 à 15h00 Le samedi 23 janvier 2027 de 10h00 à 18h00 Le mercredi 20 janvier 2027 de 10h00 à 15h00 Le samedi 16 janvier 2027 de 10h00 à 14h00 Le mercredi 13 janvier 2027 de 10h00 à 15h00",
+   "lieu": "Maison de la Vie Associative et Citoyenne du 14e arrondissement",
+   "adresse": "76 rue Daguerre, 75014 Paris",
+   "lat": 48.835536,
+   "lon": 2.325533,
+   "thematiques": [
+    "Société & monde",
+    "Jeunesse"
+   ],
+   "tarif": {
+    "type": "gratuit",
+    "prix_min": 0
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/11/huge-acca7d40edf82390b6025ed7f3d57042.jpg",
+   "lien": "https://www.paris.fr/evenements/l-education-est-une-urgence-passons-a-l-action-une-exposition-pour-faire-bouger-les-lignes-129277",
+   "accessible": true,
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-16"
   },
   {
    "id": "qfap-129212",
@@ -5111,6 +5204,31 @@
    }
   },
   {
+   "id": "qfap-128209",
+   "titre": "Exposition : Matière du mouvement / Mouvement de la matière",
+   "resume": "Le mouvement produit des formes, celles ci peuvent elles à leur tour susciter mouvement, perception et transformation ? C'est à travers un dialogue des pratiques de Nicole Gruyer, danseuse-chorégraphe et plasticienne et de Bertrand Gruyer, photographe que cette interrogation tentera de trouver des ébauches de réponse.",
+   "debut": "2027-01-30",
+   "fin": "2027-02-10",
+   "horaires": "Du samedi 30 janvier 2027 au mercredi 10 février 2027 : dimanche de 12h00 à 19h00 samedi de 13h00 à 20h00 lundi, mardi, mercredi, jeudi, vendredi de 16h00 à 20h00",
+   "lieu": "Galerie du Montparnasse",
+   "adresse": "55 rue de Montparnasse, 75014 Paris",
+   "lat": 48.842093,
+   "lon": 2.325682,
+   "thematiques": [
+    "Photographie",
+    "Art contemporain"
+   ],
+   "tarif": {
+    "type": "gratuit",
+    "prix_min": 0
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/11/26/huge-05da3478661c5746a351242ffe9ab655.jpg",
+   "lien": "https://www.paris.fr/evenements/exposition-matiere-du-mouvement-mouvement-de-la-matiere-128209",
+   "accessible": true,
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-16"
+  },
+  {
    "id": "qfap-124048",
    "titre": "RENVERSER LA TABLE avec Victoire Tuaillon – Comment désarmer ceux qui veulent la guerre ?",
    "resume": "Face à tous les malheurs du monde, le découragement nous guette. Vers quelles formes d’engagement et de militantisme faut-il se tourner si on veut agir pour un monde meilleur ? Est-il possible de militer sans violence et de lutter sans sectarisme ? A son micro, Victoire Tuaillon invite militant·es et chercheureuses à s’exprimer sans jargon ni tabous pour des enregistrements en public de son podcas",
@@ -5590,6 +5708,31 @@
    "lien": "https://www.paris.fr/evenements/exposition-edo-tokyo-kirari-128581",
    "source": "Que faire à Paris (Open Data Ville de Paris)",
    "vu_le": "2026-11-30"
+  },
+  {
+   "id": "qfap-129774",
+   "titre": "Exposition «Dès l'aube»",
+   "resume": "Exposition «Dès l'aube», géo-poétique du ciel avec les artistes : Sabatina Leccia, Marie Lannou, Luka Perkins-Petit et Alexia Dreschmann",
+   "debut": "2027-02-04",
+   "fin": "2027-02-20",
+   "horaires": "Du jeudi 04 février 2027 au dimanche 21 février 2027 : mercredi, jeudi, vendredi, samedi de 14h30 à 19h00",
+   "lieu": "art-exprim",
+   "adresse": "87 rue marcadet, 75018 Paris",
+   "lat": 48.8904970087532,
+   "lon": 2.34602596720029,
+   "thematiques": [
+    "Art contemporain"
+   ],
+   "tarif": {
+    "type": "gratuit",
+    "prix_min": 0,
+    "billetterie": "https://www.art-exprim.com"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/16/huge-4474f2076510a8d848f0f83a4dfb3160.png",
+   "lien": "https://www.paris.fr/evenements/exposition-des-l-aube-129774",
+   "accessible": true,
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-16"
   },
   {
    "id": "qfap-127551",
