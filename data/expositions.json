@@ -1,129 +1,20 @@
 {
- "genere": "2026-12-16T16:17:56+00:00",
- "jour": "2026-12-16",
+ "genere": "2026-12-17T11:53:53+00:00",
+ "jour": "2026-12-17",
  "api_ok": true,
- "total": 332,
+ "total": 330,
  "par_tarif": {
-  "gratuit": 170,
+  "gratuit": 169,
   "gratuit_sous_condition": 10,
-  "payant": 152,
+  "payant": 151,
   "inconnu": 0
  },
  "nouvelles": [
-  "qfap-129768",
-  "qfap-129277",
-  "qfap-129774",
-  "qfap-129767",
-  "qfap-128209"
+  "qfap-129785",
+  "qfap-129783"
  ],
  "avec_affluence": 63,
  "expositions": [
-  {
-   "id": "qfap-126426",
-   "titre": "\"Totalement composite\", une exposition de Sara Domenach et l'Association Parcours",
-   "resume": "Du 16 novembre au 15 décembre, la Ville de Paris, l'association Parcours et l'artiste Sara Domenach souhaitent inviter les Parisiennes et Parisiens à découvrir une société française contemporaine, diverse et plurielle, et à ouvrir un dialogue entre patrimoine, institutions et société multiculturelle.",
-   "debut": "2026-11-16",
-   "fin": "2026-12-16",
-   "horaires": "Du lundi 16 novembre 2026 au mercredi 16 décembre 2026 :",
-   "lieu": "Sur les façades de la Caserne Napoléon",
-   "adresse": "4, rue de Lobau, 75004 Paris",
-   "lat": 48.8564630033711,
-   "lon": 2.35374402364425,
-   "thematiques": [
-    "Photographie",
-    "Art contemporain",
-    "Histoire & patrimoine",
-    "Architecture & ville",
-    "Société & monde"
-   ],
-   "tarif": {
-    "type": "gratuit",
-    "prix_min": 0
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/10/22/huge-40c3af9cc522149ae913c7f6ad3217f3.jpg",
-   "lien": "https://www.paris.fr/evenements/totalement-composite-une-exposition-de-sara-domenach-et-l-association-parcours-126426",
-   "accessible": true,
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-11-03"
-  },
-  {
-   "id": "qfap-127950",
-   "titre": "Exposition « Remember me » à la Bourse de Commerce",
-   "resume": "Une grande exposition collective de photos à découvrir à l'occasion du bicentenaire de l'art de la photographie.",
-   "debut": "2026-12-16",
-   "fin": "2026-12-16",
-   "horaires": "Le mercredi 16 décembre 2026 de 14h15 à 16h15",
-   "lieu": "Bourse du commerce",
-   "adresse": "2 place de Viarmes, 75002 Paris",
-   "lat": 48.8629459863822,
-   "lon": 2.34240003970564,
-   "thematiques": [
-    "Photographie"
-   ],
-   "tarif": {
-    "type": "payant",
-    "detail": "Tarif : 22€",
-    "prix_min": 22.0,
-    "reservation": true,
-    "billetterie": "https://agedordefrance.fr/event/exposition-remember-me-a-la-bourse-de-commerce/"
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/20/huge-40e704f174008f618b4fc7af9fb119f6.jpg",
-   "lien": "https://www.paris.fr/evenements/exposition-remember-me-a-la-bourse-de-commerce-127950",
-   "accessible": true,
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-11-25"
-  },
-  {
-   "id": "qfap-128638",
-   "titre": "Un marché de Noël artistique à la piscine Thérèse et Jeanne Brûlé",
-   "resume": "Le mercredi 16 décembre 2026, de 13h30 à 20h, la piscine Thérèse et Jeanne Brûlé vous invite à découvrir son marché de Noël. Une occasion originale de dénicher des cadeaux uniques, de découvrir des créations artistiques et de partager un moment convivial à l’approche des fêtes.",
-   "debut": "2026-12-16",
-   "fin": "2026-12-16",
-   "horaires": "Le mercredi 16 décembre 2026 de 13h30 à 20h00",
-   "lieu": "Piscine Thérèse et Jeanne Brulé",
-   "adresse": "1, place Edith Thomas, 75014 Paris",
-   "lat": 48.821666,
-   "lon": 2.325983,
-   "thematiques": [
-    "Photographie",
-    "Beaux-arts"
-   ],
-   "tarif": {
-    "type": "gratuit",
-    "prix_min": 0,
-    "billetterie": "https://www.piscine-brule.com/"
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/12/01/huge-79ad09332d8693eca7d50cb793d8b2ed.png",
-   "lien": "https://www.paris.fr/evenements/un-marche-de-noel-artistique-a-la-piscine-therese-et-jeanne-brule-128638",
-   "accessible": true,
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-12-02"
-  },
-  {
-   "id": "qfap-126203",
-   "titre": "« p. 39 » de Nina Wakeford à la Cité internationale des arts",
-   "resume": "La Cité internationale des arts présente l'installation « p. 39 » de Nina Wakeford, du 20 octobre au 16 décembre 2026 dans la Vitrine.",
-   "debut": "2026-10-20",
-   "fin": "2026-12-16",
-   "horaires": "Du mardi 20 octobre 2026 au mercredi 16 décembre 2026 : lundi, mardi, mercredi, jeudi, vendredi, samedi de 10h00 à 19h00",
-   "lieu": "Cité internationale des arts",
-   "adresse": "18, rue de l’Hôtel de Ville, 75004 Paris",
-   "lat": 48.8539130188776,
-   "lon": 2.35720298362764,
-   "thematiques": [
-    "Art contemporain"
-   ],
-   "tarif": {
-    "type": "gratuit",
-    "prix_min": 0,
-    "billetterie": "https://www.citeinternationaledesarts.fr/evenements/p-39-nina-wakeford/"
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/05/huge-86117130081391ca8ac093395c6314c6.jpg",
-   "lien": "https://www.paris.fr/evenements/p-39-de-nina-wakeford-a-la-cite-internationale-des-arts-126203",
-   "accessible": true,
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-11-11"
-  },
   {
    "id": "qfap-128790",
    "titre": "Exposition Lisa Ouakil : « Dans les échelles de la lumière »",
@@ -1101,7 +992,7 @@
    "resume": "Une visite guidée en famille, à la découverte de la nouvelle exposition temporaire du musée Bourdelle",
    "debut": "2026-10-14",
    "fin": "2026-12-24",
-   "horaires": "Le jeudi 24 décembre 2026 de 15h00 à 16h30 Le mercredi 23 décembre 2026 de 16h00 à 17h30 Le mercredi 16 décembre 2026 de 16h00 à 17h30",
+   "horaires": "Le jeudi 24 décembre 2026 de 15h00 à 16h30 Le mercredi 23 décembre 2026 de 16h00 à 17h30",
    "lieu": "Musée Bourdelle",
    "adresse": "18, rue Antoine Bourdelle, 75015 Paris",
    "lat": 48.842975,
@@ -3736,6 +3627,39 @@
    "vu_le": "2026-11-29"
   },
   {
+   "id": "qfap-129768",
+   "titre": "Reading Party | Les Nuits de la Lecture 2027 | The Offline Club Paris et le Musée Zadkine",
+   "resume": "Pour les Nuits de la Lecture, The Offline Club Paris et le Musée Zadkine s'associent pour une Offline Reading Party d'exception : une soirée de lecture au cœur des salles du musée, après la fermeture.",
+   "debut": "2027-01-21",
+   "fin": "2027-01-21",
+   "horaires": "Le jeudi 21 janvier 2027 de 18h30 à 21h00",
+   "lieu": "Musée Zadkine",
+   "adresse": "100 bis, rue d'Assas, 75006 Paris",
+   "lat": 48.843099,
+   "lon": 2.33398,
+   "thematiques": [
+    "Autres"
+   ],
+   "tarif": {
+    "type": "gratuit_sous_condition",
+    "detail": "Gratuit sur inscription - lien à paraître",
+    "prix_min": 0,
+    "reservation": true
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/16/huge-febd1992b752e97da2bd8cf1a4b4e607.jpg",
+   "lien": "https://www.paris.fr/evenements/reading-party-les-nuits-de-la-lecture-2027-the-offline-club-paris-x-musee-zadkine-129768",
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-16",
+   "affluence": {
+    "visiteurs": 48607,
+    "annee": 0,
+    "lieu": "musée Zadkine",
+    "niveau": 0,
+    "score": 4.687,
+    "source": "Fréquentation des Musées de France (ministère de la Culture, data.gouv.fr)"
+   }
+  },
+  {
    "id": "qfap-129466",
    "titre": "Anarkhé-exposition - NOVA_XX",
    "resume": "Sous pavillon de la Biennale externationale NOVA_XX 2026/2027 “Epokhè & Instauration”, à découvrir la nouvelle exposition du Centre Wallonie-Bruxelles à Paris.",
@@ -3783,39 +3707,6 @@
    },
    "image": "https://cdn.paris.fr/qfapv4/2026/12/16/huge-12612f597c5464efd32967d0871e386d.jpg",
    "lien": "https://www.paris.fr/evenements/les-nuits-de-la-lecture-au-musee-zadkine-l-enfance-de-l-art-129767",
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-12-16",
-   "affluence": {
-    "visiteurs": 48607,
-    "annee": 0,
-    "lieu": "musée Zadkine",
-    "niveau": 0,
-    "score": 4.687,
-    "source": "Fréquentation des Musées de France (ministère de la Culture, data.gouv.fr)"
-   }
-  },
-  {
-   "id": "qfap-129768",
-   "titre": "Reading Party | Les Nuits de la Lecture 2027 | The Offline Club Paris et le Musée Zadkine",
-   "resume": "Pour les Nuits de la Lecture, The Offline Club Paris et le Musée Zadkine s'associent pour une Offline Reading Party d'exception : une soirée de lecture au cœur des salles du musée, après la fermeture.",
-   "debut": "2027-01-22",
-   "fin": "2027-01-22",
-   "horaires": "Le vendredi 22 janvier 2027 de 18h30 à 21h00",
-   "lieu": "Musée Zadkine",
-   "adresse": "100 bis, rue d'Assas, 75006 Paris",
-   "lat": 48.843099,
-   "lon": 2.33398,
-   "thematiques": [
-    "Autres"
-   ],
-   "tarif": {
-    "type": "gratuit_sous_condition",
-    "detail": "Gratuit sur inscription - lien à paraître",
-    "prix_min": 0,
-    "reservation": true
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/12/16/huge-febd1992b752e97da2bd8cf1a4b4e607.jpg",
-   "lien": "https://www.paris.fr/evenements/reading-party-les-nuits-de-la-lecture-2027-the-offline-club-paris-x-musee-zadkine-129768",
    "source": "Que faire à Paris (Open Data Ville de Paris)",
    "vu_le": "2026-12-16",
    "affluence": {
@@ -4349,7 +4240,7 @@
    "resume": "La Nuit au Panthéon revient pour sa dixième édition ! Le 16 décembre 2026 ainsi que les 13 et 27 janvier 2027, le monument vous rouvre ses portes dès la nuit tombée pour une expérience insolite.",
    "debut": "2026-12-16",
    "fin": "2027-01-27",
-   "horaires": "Le mercredi 27 janvier 2027 de 19h00 à 21h30 Le mercredi 13 janvier 2027 de 19h00 à 21h30 Le mercredi 16 décembre 2026 de 19h00 à 21h30",
+   "horaires": "Le mercredi 27 janvier 2027 de 19h00 à 21h30 Le mercredi 13 janvier 2027 de 19h00 à 21h30",
    "lieu": "Le Panthéon",
    "adresse": "Place du Panthéon, 75005 Paris",
    "lat": 48.856578,
@@ -4393,6 +4284,30 @@
    "accessible": true,
    "source": "Que faire à Paris (Open Data Ville de Paris)",
    "vu_le": "2026-12-16"
+  },
+  {
+   "id": "qfap-129785",
+   "titre": "Exposition « Réparer, re-parer… rhabillées pour l'hiver » de l'EPAT au Centre Paris Anim' Maurice Ravel",
+   "resume": "Du 6 au 29 janvier 2027, la galerie du CPA Maurice Ravel accueille l'exposition Réparer, re-parer… rhabillées pour l'hiver de l'association EPAT (Exploration Pour l'Art Textile). Une occasion parfaite pour découvrir la diversité de l'art textile !",
+   "debut": "2027-01-06",
+   "fin": "2027-01-29",
+   "horaires": "Du mercredi 06 janvier 2027 au vendredi 29 janvier 2027 : lundi, mardi, mercredi, jeudi, vendredi, samedi, dimanche de 09h00 à 21h00",
+   "lieu": "Centre Paris Anim' Maurice Ravel",
+   "adresse": "6 avenue Maurice Ravel, 75012 Paris",
+   "lat": 48.84156,
+   "lon": 2.411535,
+   "thematiques": [
+    "Art contemporain"
+   ],
+   "tarif": {
+    "type": "gratuit",
+    "prix_min": 0
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/16/huge-2fdb4adfa28951b8bd021266dcaf16ff.jpg",
+   "lien": "https://www.paris.fr/evenements/exposition-reparer-re-parer-rhabillees-pour-l-hiver-de-l-epat-au-centre-paris-anim-maurice-ravel-129785",
+   "accessible": true,
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-17"
   },
   {
    "id": "qfap-129212",
@@ -6833,6 +6748,30 @@
    "lien": "https://www.paris.fr/evenements/exposition-triomphe-la-nuit-126926",
    "source": "Que faire à Paris (Open Data Ville de Paris)",
    "vu_le": "2026-11-11"
+  },
+  {
+   "id": "qfap-129783",
+   "titre": "\"César disait vrai\" : l'exposition",
+   "resume": "La Lutèce gauloise enfin mise au jour sur l’île de la Cité ? Venez en savoir plus et découvrir l'exposition composée d'une vingtaine de panneaux avec des images exclusives des fouilles encore en cours dans le centre de Paris, sur l'Île de la Cité.",
+   "debut": "2026-12-14",
+   "fin": "2027-03-31",
+   "horaires": "Du lundi 14 décembre 2026 au mercredi 31 mars 2027 :",
+   "lieu": "Rue d'Arcole",
+   "adresse": "rue d'Arcole, 75004 Paris",
+   "lat": 48.8543154822715,
+   "lon": 2.34970048816994,
+   "thematiques": [
+    "Photographie"
+   ],
+   "tarif": {
+    "type": "gratuit",
+    "prix_min": 0,
+    "billetterie": "https://www.paris.fr/pages/cette-decouverte-archeologique-exceptionnelle-pourrait-changer-l-histoire-de-paris-36514"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/16/huge-ed71857ce442725a9c474eba3a97a31a.jpg",
+   "lien": "https://www.paris.fr/evenements/cesar-disait-vrai-l-exposition-129783",
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-17"
   },
   {
    "id": "qfap-128892",

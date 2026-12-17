@@ -572,5 +572,16 @@
    "Les Nuits de la lecture au musée Zadkine - « L’enfance de l’art »",
    "Exposition : Matière du mouvement / Mouvement de la matière"
   ]
+ },
+ {
+  "jour": "2026-12-17",
+  "total": 330,
+  "ajoutees": 2,
+  "retirees": 4,
+  "api_ok": true,
+  "titres_ajoutes": [
+   "Exposition « Réparer, re-parer… rhabillées pour l'hiver » de l'EPAT au Centre Paris Anim' Maurice Ravel",
+   "\"César disait vrai\" : l'exposition"
+  ]
  }
 ]
