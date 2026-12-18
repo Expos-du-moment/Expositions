@@ -1,69 +1,25 @@
 {
- "genere": "2026-12-17T11:53:53+00:00",
- "jour": "2026-12-17",
+ "genere": "2026-12-18T11:35:41+00:00",
+ "jour": "2026-12-18",
  "api_ok": true,
- "total": 330,
+ "total": 335,
  "par_tarif": {
-  "gratuit": 169,
-  "gratuit_sous_condition": 10,
-  "payant": 151,
+  "gratuit": 172,
+  "gratuit_sous_condition": 11,
+  "payant": 152,
   "inconnu": 0
  },
  "nouvelles": [
-  "qfap-129785",
-  "qfap-129783"
+  "qfap-129895",
+  "qfap-129891",
+  "qfap-129875",
+  "qfap-129881",
+  "qfap-129888",
+  "qfap-129696",
+  "qfap-117197"
  ],
- "avec_affluence": 63,
+ "avec_affluence": 67,
  "expositions": [
-  {
-   "id": "qfap-128790",
-   "titre": "Exposition Lisa Ouakil : « Dans les échelles de la lumière »",
-   "resume": "Rejoignez-nous pour « Dans les échelles de la lumière », une résidence-exposition personnelle de l’artiste parisienne Lisa Ouakil. Se déroulant à l’historique Atelier 11 de la Cité Falguière et organisée par L’AiR Arts, l’exposition présente un corpus d’œuvres récentes, en dialogue avec l’histoire du lieu et des artistes qui y ont travaillé.",
-   "debut": "2026-12-05",
-   "fin": "2026-12-17",
-   "horaires": "Le jeudi 17 décembre 2026 de 16h00 à 20h00",
-   "lieu": "Atelier 11",
-   "adresse": "11 cité Falguière, 75015 Paris",
-   "lat": 48.8406680192988,
-   "lon": 2.31207900788266,
-   "thematiques": [
-    "Art contemporain"
-   ],
-   "tarif": {
-    "type": "gratuit",
-    "prix_min": 0,
-    "reservation": true,
-    "billetterie": "https://www.helloasso.com/associations/l-air-arts/evenements/dans-les-echelles-de-la-lumiere"
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/12/03/huge-73f2bee387ca3a2ff0b16190791c4da8.jpg",
-   "lien": "https://www.paris.fr/evenements/open-studio-lisa-ouakil-dans-les-echelles-de-la-lumiere-128790",
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-12-04"
-  },
-  {
-   "id": "qfap-124973",
-   "titre": "Exposition en plein air « Les krâneuses qui tétonnent »",
-   "resume": "Une autre réalité du cancer du sein, celle de la féminité, du rapport au corps, de l’intimité, de la maternité et de la vie après la maladie.",
-   "debut": "2026-10-15",
-   "fin": "2026-12-17",
-   "horaires": "Du jeudi 15 octobre 2026 au jeudi 17 décembre 2026 :",
-   "lieu": "Square Paul Robin",
-   "adresse": "10 place Hebert, 75018 Paris",
-   "lat": 48.893389,
-   "lon": 2.363387,
-   "thematiques": [
-    "Autres"
-   ],
-   "tarif": {
-    "type": "gratuit",
-    "prix_min": 0
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/09/28/huge-367d66e26c6e79cdda214435ed0cddba.png",
-   "lien": "https://www.paris.fr/evenements/exposition-en-plein-air-les-kraneuses-qui-tetonnent-124973",
-   "accessible": true,
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-11-03"
-  },
   {
    "id": "qfap-126885",
    "titre": "Exposition de Tina Barney, Early Works",
@@ -3060,6 +3016,40 @@
    "vu_le": "2026-11-03"
   },
   {
+   "id": "qfap-129881",
+   "titre": "Table-ronde autour de l'exposition «De la vigne au verre. Le vin chez Balzac»",
+   "resume": "Venez assister à la table ronde «L'aventure du vin effervescent de champagne. Émergence et expansion d'un produit de luxe».",
+   "debut": "2027-01-10",
+   "fin": "2027-01-10",
+   "horaires": "Le dimanche 10 janvier 2027 de 14h30 à 17h30",
+   "lieu": "Maison de Balzac musée et bibliothèque",
+   "adresse": "47, rue Raynouard, 75016 Paris",
+   "lat": 48.855356,
+   "lon": 2.280847,
+   "thematiques": [
+    "Autres"
+   ],
+   "tarif": {
+    "type": "gratuit_sous_condition",
+    "detail": "Réservations obligatoire après de balzac.reservations@paris.fr Entrée gratuite dans la limite des places disponibles + Entrée dans l'exposition (TP: 11€/TR: 9€)",
+    "prix_min": 0,
+    "reservation": true
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/17/huge-1e9165d204a9e7bef63d16114a948a2e.jpg",
+   "lien": "https://www.paris.fr/evenements/table-ronde-autour-de-l-exposition-de-la-vigne-au-verre-le-vin-chez-balzac-129881",
+   "accessible": true,
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-18",
+   "affluence": {
+    "visiteurs": 40036,
+    "annee": 0,
+    "lieu": "maison de Balzac",
+    "niveau": 0,
+    "score": 4.602,
+    "source": "Fréquentation des Musées de France (ministère de la Culture, data.gouv.fr)"
+   }
+  },
+  {
    "id": "qfap-102409",
    "titre": "Zeus, le cheval métallique au MuAM - L'installation",
    "resume": "Le Musée des Arts et Métiers accueille sur son parvis du 17 décembre 2025 au 10 janvier 2027 le cheval métallique Zeus, œuvre monumentale qui a marqué les esprits lors de la cérémonie d’ouverture des Jeux Olympiques et Paralympiques de Paris 2024.",
@@ -3267,7 +3257,7 @@
     "prix_min": 0,
     "reservation": true
    },
-   "image": "https://cdn.paris.fr/qfapv4/2026/12/09/huge-87101db993b3d0fb78c6dc7d71b7fa27.png",
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/17/huge-38da035accf2b3d6bd91bf8f86f80caa.png",
    "lien": "https://www.paris.fr/evenements/livres-d-artistes-atelier-carnets-d-ombre-129211",
    "accessible": true,
    "source": "Que faire à Paris (Open Data Ville de Paris)",
@@ -3449,6 +3439,31 @@
    "accessible": true,
    "source": "Que faire à Paris (Open Data Ville de Paris)",
    "vu_le": "2026-11-03"
+  },
+  {
+   "id": "qfap-129696",
+   "titre": "Exposition «Les Fleurs du béton»",
+   "resume": "Du verbe, des punchlines percutantes, de l’onirisme, du lyrisme, de la rime, un peu de frime, c’est l’antidote à la déprime et la résignation qu’ont produit depuis 40 ans les romanciers, chanteurs, réalisateurs, auteurs, issus des quartiers à travers des romans, films, chansons, ou pièces de théâtre. Les quartiers populaires et leurs poètes du béton ont produit des mots qui ont su décrire si bien ",
+   "debut": "2026-12-18",
+   "fin": "2027-01-17",
+   "horaires": "Du vendredi 18 décembre 2026 au dimanche 17 janvier 2027 :",
+   "lieu": "Espace Paris Jeunes Davout",
+   "adresse": "32 boulevard Davout, 75020 Paris",
+   "lat": 48.850354,
+   "lon": 2.411479,
+   "thematiques": [
+    "Histoire & patrimoine",
+    "Société & monde"
+   ],
+   "tarif": {
+    "type": "gratuit",
+    "prix_min": 0
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/17/huge-3cdb6eed52620cc86f122d8b46acf8a1.jpeg",
+   "lien": "https://www.paris.fr/evenements/exposition-les-fleurs-du-beton-129696",
+   "accessible": true,
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-18"
   },
   {
    "id": "qfap-117999",
@@ -3819,6 +3834,40 @@
    "lien": "https://www.paris.fr/evenements/jean-marquis-arpenteur-du-quotidien-photographies-1951-1983-126867",
    "source": "Que faire à Paris (Open Data Ville de Paris)",
    "vu_le": "2026-11-03"
+  },
+  {
+   "id": "qfap-129895",
+   "titre": "Nuit de la lecture à la Maison de Balzac - «Gambara», une lecture en musique",
+   "resume": "À l'occasion des Nuits de la lecture, la Maison de Balzac s'associe à la Compagnie Conticinio pour vous proposer une lecture en musique de la nouvelle «Gambara» de Balzac.",
+   "debut": "2027-01-23",
+   "fin": "2027-01-23",
+   "horaires": "Le samedi 23 janvier 2027 de 20h30 à 21h30 Le samedi 23 janvier 2027 de 19h00 à 20h00",
+   "lieu": "Maison de Balzac musée et bibliothèque",
+   "adresse": "47, rue Raynouard, 75016 Paris",
+   "lat": 48.855356,
+   "lon": 2.280847,
+   "thematiques": [
+    "Autres"
+   ],
+   "tarif": {
+    "type": "gratuit",
+    "detail": "Spectacle gratuit. Réservations obligatoire à balzac.reservations@paris.fr Merci de préciser la session que vous souhaitez réserver.",
+    "prix_min": 0,
+    "reservation": true
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/17/huge-7a4d4e57b72a6da8da33a9b8598af577.jpg",
+   "lien": "https://www.paris.fr/evenements/nuit-de-la-lecture-a-la-maison-de-balzac-gambara-une-lecture-en-musique-129895",
+   "accessible": true,
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-18",
+   "affluence": {
+    "visiteurs": 40036,
+    "annee": 0,
+    "lieu": "maison de Balzac",
+    "niveau": 0,
+    "score": 4.602,
+    "source": "Fréquentation des Musées de France (ministère de la Culture, data.gouv.fr)"
+   }
   },
   {
    "id": "qfap-127326",
@@ -5084,6 +5133,31 @@
    }
   },
   {
+   "id": "qfap-117197",
+   "titre": "Le bal des Ogresses",
+   "resume": "Ogresse, déesse, marocaine, cananéenne, djinn, marabout, séduisante, monstrueuse, féminine, animale…. Aïcha Kandisha est tout ça à la fois et plus encore.",
+   "debut": "2026-09-25",
+   "fin": "2027-02-07",
+   "horaires": "Du samedi 26 septembre 2026 au dimanche 07 février 2027 : mercredi, jeudi, vendredi, samedi, dimanche de 12h00 à 19h00",
+   "lieu": "Institut des Cultures d'Islam (ICI)",
+   "adresse": "19 rue Léon, 75018 Paris",
+   "lat": 48.887787,
+   "lon": 2.353435,
+   "thematiques": [
+    "Art contemporain",
+    "Sciences & nature"
+   ],
+   "tarif": {
+    "type": "gratuit",
+    "prix_min": 0,
+    "billetterie": "https://www.institut-cultures-islam.org/expositions/le-bal-des-ogresses/"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/07/29/huge-7dd7d4019573acc1af66a3e517bbe9be.jpg",
+   "lien": "https://www.paris.fr/evenements/prolongations-117197",
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-18"
+  },
+  {
    "id": "qfap-127332",
    "titre": "Parcours : « André Malraux et Pablo Picasso : le musée imaginaire »",
    "resume": "À la mort de Picasso, en 1973, sa veuve Jacqueline Roque sollicite André Malraux afin qu’il l’accompagne dans la gestion de la succession du peintre. Lors d’une visite à Notre-Dame-de-Vie, le romancier et homme politique découvre l’ultime demeure et atelier de l’artiste ainsi que l’ensemble des œuvres de sa collection personnelle, accumulées au fil des années. Malraux accède ainsi à la démarche ar",
@@ -5338,7 +5412,7 @@
    "resume": "Pendant près d’un siècle, de 1873 à 1972, le cirque fait battre le cœur de Montmartre. À quelques pas des ateliers du Bateau-Lavoir, le Cirque Fernando, devenu par la suite le Cirque Medrano, s’impose comme l’un des hauts lieux de la vie parisienne. Derrière les prouesses des acrobates, l’éclat des costumes et la magie de la piste, des générations de peintres découvrent un terrain d’expérimentatio",
    "debut": "2026-10-16",
    "fin": "2027-02-14",
-   "horaires": "Le dimanche 14 février 2027 de 10h00 à 18h00",
+   "horaires": "Du vendredi 16 octobre 2026 au dimanche 14 février 2027 : lundi, mardi, mercredi, jeudi, vendredi, samedi, dimanche de 10h00 à 18h00",
    "lieu": "Musée de Montmartre",
    "adresse": "12, rue Cortot, 75018 Paris",
    "lat": 48.8877039909771,
@@ -6780,8 +6854,8 @@
    "debut": "2026-12-17",
    "fin": "2027-03-31",
    "horaires": "Du jeudi 17 décembre 2026 au mercredi 31 mars 2027 :",
-   "lieu": "grilles du parc Georges-Brassens - halle des bouquinistes",
-   "adresse": "rue Brancion, 75015 Paris",
+   "lieu": "Grilles du parc Georges-Brassens - halle des bouquinistes",
+   "adresse": "Rue Brancion, 75015 Paris",
    "lat": 48.8326373262891,
    "lon": 2.30335144540455,
    "thematiques": [
@@ -7276,6 +7350,30 @@
    "accessible": true,
    "source": "Que faire à Paris (Open Data Ville de Paris)",
    "vu_le": "2026-11-03"
+  },
+  {
+   "id": "qfap-129888",
+   "titre": "Levains. Les entours Marie Preston avec le groupe LEVAINS",
+   "resume": "LEVAINS est un projet de recherche participative associant boulanger·ères artisan·nes et paysan·nes, chercheur·euses en biologie, formateur·ices et artistes, ainsi que l’artiste et chercheuse Marie Preston¹.",
+   "debut": "2027-02-05",
+   "fin": "2027-04-24",
+   "horaires": "Du vendredi 05 février 2027 au samedi 24 avril 2027 : samedi de 14h00 à 19h00 mercredi, jeudi, vendredi de 11h00 à 19h00",
+   "lieu": "Bétonsalon — Centre d'art et de recherche",
+   "adresse": "9, esplanade Pierre Vidal-Naquet, 75013 Paris",
+   "lat": 48.8294620014864,
+   "lon": 2.38182599767197,
+   "thematiques": [
+    "Art contemporain"
+   ],
+   "tarif": {
+    "type": "gratuit",
+    "prix_min": 0,
+    "billetterie": "https://www.betonsalon.net/expositions/levains-les-entours/"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/17/huge-7e4b651f9b64410db0870f8b74c9aabd.jpg",
+   "lien": "https://www.paris.fr/evenements/levains-les-entours-marie-preston-avec-le-groupe-levains-129888",
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-18"
   },
   {
    "id": "sel-petitpalais-bruxelles-1900",
@@ -7927,7 +8025,8 @@
    ],
    "tarif": {
     "type": "payant",
-    "detail": "Ouverture des réservations en&nbsp; janvier 2027.",
+    "detail": "De 9 à 16 euros. Ouverture des réservations en&nbsp; janvier 2027.",
+    "prix_min": 16.0,
     "reservation": true,
     "billetterie": "https://philharmoniedeparis.fr/fr/activite/exposition/30027-billie-holiday"
    },
@@ -8476,6 +8575,41 @@
    "vu_le": "2026-11-11"
   },
   {
+   "id": "qfap-129891",
+   "titre": "Mela Muter. La force d'un regard",
+   "resume": "Née Maria Melania Klingsland en 1876 à Varsovie, dans une famille polonaise juive aisée et cultivée, Mela Muter s’inscrit d’emblée dans une trajectoire hors du commun.",
+   "debut": "2027-03-19",
+   "fin": "2027-09-12",
+   "horaires": "Du vendredi 19 mars 2027 au dimanche 12 septembre 2027 : lundi, mardi, mercredi, jeudi, vendredi, samedi, dimanche de 10h00 à 19h00",
+   "lieu": "Musée de Montmartre",
+   "adresse": "12, rue Cortot, 75018 Paris",
+   "lat": 48.8877039909771,
+   "lon": 2.34062600989856,
+   "thematiques": [
+    "Beaux-arts",
+    "Jeunesse"
+   ],
+   "tarif": {
+    "type": "payant",
+    "detail": "De 10,50 à 16 euros.",
+    "prix_min": 16.0,
+    "reservation": true,
+    "billetterie": "https://www.museedemontmartre.fr/fr/mela-muter-9b33af82"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/17/huge-a5f961104b45087359f8d72915db51c4.png",
+   "lien": "https://www.paris.fr/evenements/mela-muter-la-force-d-un-regard-129891",
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-18",
+   "affluence": {
+    "visiteurs": 75407,
+    "annee": 0,
+    "lieu": "musée de Montmartre",
+    "niveau": 0,
+    "score": 4.877,
+    "source": "Fréquentation des Musées de France (ministère de la Culture, data.gouv.fr)"
+   }
+  },
+  {
    "id": "qfap-127319",
    "titre": "Laura Huertas Millan. Poison / Remède",
    "resume": "La cinéaste et plasticienne Laura Huertas Millan (Bogotá, 1983) explore les multiples façons dont l’Histoire et les récits s’écrivent à partir des expériences, des savoirs et des rituels de communautés perçues comme marginales. À travers ses films, installations, photographies et performances, l’artiste fait dialoguer archives officielles et témoignages de voix effacées, révélant des contre-récits",
@@ -8690,6 +8824,39 @@
    "lien": "https://www.paris.fr/evenements/machine-arriere-3-l-autochrome-128747",
    "source": "Que faire à Paris (Open Data Ville de Paris)",
    "vu_le": "2026-12-04"
+  },
+  {
+   "id": "qfap-129875",
+   "titre": "Nouveau Paris, de 1977 à nos jours",
+   "resume": "Accrochage à découvrir dans la dernière salle du parcours des collections permanentes • Salle : de 1977 à nos jours.",
+   "debut": "2026-09-25",
+   "fin": "2027-12-05",
+   "horaires": "Du vendredi 25 septembre 2026 au dimanche 05 décembre 2027 : mardi, mercredi, jeudi, vendredi, samedi, dimanche de 10h00 à 17h45",
+   "lieu": "Musée Carnavalet - Histoire de Paris",
+   "adresse": "23, rue Madame de Sévigné, 75003 Paris",
+   "lat": 48.856981,
+   "lon": 2.36279,
+   "thematiques": [
+    "Art contemporain",
+    "Histoire & patrimoine"
+   ],
+   "tarif": {
+    "type": "gratuit",
+    "detail": "Fermeture les lundis",
+    "prix_min": 0
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/17/huge-e0c4b48d0f27430cab41836ce8c18803.jpg",
+   "lien": "https://www.paris.fr/evenements/nouveau-paris-de-1977-a-nos-jours-129875",
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-18",
+   "affluence": {
+    "visiteurs": 8187,
+    "annee": 2016,
+    "lieu": "musée Carnavalet - histoire de Paris",
+    "niveau": 0,
+    "score": 3.913,
+    "source": "Fréquentation des Musées de France (ministère de la Culture, data.gouv.fr)"
+   }
   },
   {
    "id": "qfap-48697",
