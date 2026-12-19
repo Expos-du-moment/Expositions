@@ -1,153 +1,19 @@
 {
- "genere": "2026-12-18T11:35:41+00:00",
- "jour": "2026-12-18",
+ "genere": "2026-12-19T10:58:47+00:00",
+ "jour": "2026-12-19",
  "api_ok": true,
- "total": 335,
+ "total": 331,
  "par_tarif": {
-  "gratuit": 172,
+  "gratuit": 169,
   "gratuit_sous_condition": 11,
-  "payant": 152,
+  "payant": 151,
   "inconnu": 0
  },
  "nouvelles": [
-  "qfap-129895",
-  "qfap-129891",
-  "qfap-129875",
-  "qfap-129881",
-  "qfap-129888",
-  "qfap-129696",
-  "qfap-117197"
+  "qfap-129960"
  ],
  "avec_affluence": 67,
  "expositions": [
-  {
-   "id": "qfap-126885",
-   "titre": "Exposition de Tina Barney, Early Works",
-   "resume": "Zander Galerie Paris a le plaisir d’annoncer une exposition consacrée aux premières photographies en noir et blanc de Tina Barney. Redécouvertes par l’artiste alors qu’elle se replongeait dans ses archives durant la pandémie, ces images rarement montrées offrent un regard intime sur la société de la côte Est américaine à la fin des années 1970.",
-   "debut": "2026-11-05",
-   "fin": "2026-12-18",
-   "horaires": "Du jeudi 05 novembre 2026 au samedi 19 décembre 2026 : jeudi, vendredi de 11h00 à 19h00",
-   "lieu": "Zander Galerie Paris",
-   "adresse": "6, rue Jacob, 75006 Paris",
-   "lat": 48.8547769835474,
-   "lon": 2.33623397645366,
-   "thematiques": [
-    "Photographie",
-    "Société & monde"
-   ],
-   "tarif": {
-    "type": "gratuit",
-    "prix_min": 0,
-    "billetterie": "https://zandergalerie.com/exhibitions/beginnings-da7007fb/"
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/10/30/huge-12845bae1bae931c0240fb3165c43af7.jpg",
-   "lien": "https://www.paris.fr/evenements/exposition-de-tina-barney-early-works-126885",
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-11-03"
-  },
-  {
-   "id": "qfap-127228",
-   "titre": "Musée des égouts : Visites nocturnes à la lampe à carbure.",
-   "resume": "Dans l’obscurité… à la lueur des lampes à carbure, explorez les égouts du passé.",
-   "debut": "2026-11-20",
-   "fin": "2026-12-18",
-   "horaires": "Le vendredi 18 décembre 2026 de à",
-   "lieu": "Musée des égouts de Paris",
-   "adresse": "Pont de l'Alma, 75007 Paris",
-   "lat": 48.86295,
-   "lon": 2.3018,
-   "thematiques": [
-    "Autres"
-   ],
-   "tarif": {
-    "type": "payant",
-    "detail": "La tarification correspond au tarif de visite habituel + 5€",
-    "prix_min": 5.0,
-    "reservation": true,
-    "billetterie": "https://billetterie-egouts.paris.fr/fr-FR/produits"
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/06/huge-3108124e842389b357563923a19241e4.jpg",
-   "lien": "https://www.paris.fr/evenements/musee-des-egouts-visites-nocturnes-a-la-lampe-a-carbure-127228",
-   "accessible": true,
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-11-11"
-  },
-  {
-   "id": "qfap-128835",
-   "titre": "Noir Vivant",
-   "resume": "une exploration dense et plurielle de la couleur noire.",
-   "debut": "2026-12-14",
-   "fin": "2026-12-18",
-   "horaires": "Du dimanche 13 décembre 2026 au vendredi 18 décembre 2026 : lundi, mercredi, jeudi, vendredi, samedi de 13h00 à 18h00",
-   "lieu": "Art vivienne galerie",
-   "adresse": "30 galerie Vivienne, 75002 Paris 2e",
-   "lat": 48.856578,
-   "lon": 2.351828,
-   "thematiques": [
-    "Art contemporain"
-   ],
-   "tarif": {
-    "type": "gratuit",
-    "prix_min": 0,
-    "billetterie": "https://www.instagram.com/art_field21/"
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/12/04/huge-56dfa1cb318bbb2704b127f2803b52f4.jpg",
-   "lien": "https://www.paris.fr/evenements/noir-vivant-128835",
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-12-05"
-  },
-  {
-   "id": "qfap-124445",
-   "titre": "U2 : Une histoire irlandaise",
-   "resume": "À l’occasion du 50e anniversaire du légendaire groupe, le CCI est heureux d’accueillir dans sa cour l'exposition de photographies U2 : Une histoire irlandaise, organisée conjointement par Tourisme Irlandais et Paris Match.",
-   "debut": "2026-09-23",
-   "fin": "2026-12-18",
-   "horaires": "Du mercredi 23 septembre 2026 au vendredi 18 décembre 2026 :",
-   "lieu": "Centre Culturel Irlandais",
-   "adresse": "5 Rue des Irlandais, 75005 Paris",
-   "lat": 48.8442110078615,
-   "lon": 2.34602102187742,
-   "thematiques": [
-    "Photographie",
-    "Histoire & patrimoine"
-   ],
-   "tarif": {
-    "type": "gratuit",
-    "prix_min": 0
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/09/21/huge-f6d66cedf0aa4177428debca88c2fa3f.jpg",
-   "lien": "https://www.paris.fr/evenements/u2-une-histoire-irlandaise-124445",
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-11-03"
-  },
-  {
-   "id": "qfap-123111",
-   "titre": "« Cabaret(s) - Histoire d'une transmission vivante », une exposition photo sur les grilles du square du Temple Elie-Wiesel",
-   "resume": "L’exposition « Cabaret(s) – Histoire d’une transmission vivante » a pour objectifs de valoriser le cabaret sous toutes ses formes, de démontrer sa capacité à traverser les époques, à transmettre ses savoir-faire, ses imaginaires et ses espaces de liberté, tout en se réinventant sans cesse.",
-   "debut": "2026-09-22",
-   "fin": "2026-12-18",
-   "horaires": "Du mardi 22 septembre 2026 au vendredi 18 décembre 2026 :",
-   "lieu": "Square du Temple - Elie Wiesel",
-   "adresse": "64, rue de Bretagne, 75003 Paris",
-   "lat": 48.864524,
-   "lon": 2.36005,
-   "thematiques": [
-    "Photographie",
-    "Histoire & patrimoine",
-    "Sciences & nature"
-   ],
-   "tarif": {
-    "type": "gratuit",
-    "detail": "Entrée libre&nbsp;",
-    "prix_min": 0,
-    "billetterie": "https://weez.li/2L3BIUTD"
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/09/03/huge-79efb5c1687df0ef38610507b3bac7a9.jpg",
-   "lien": "https://www.paris.fr/evenements/cabaret-s-histoire-d-une-transmission-vivante-exposition-photo-sur-les-grilles-du-square-du-temple-elie-wiese-123111",
-   "accessible": true,
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-11-03"
-  },
   {
    "id": "qfap-125496",
    "titre": "200 LUX EXPO",
@@ -3441,6 +3307,31 @@
    "vu_le": "2026-11-03"
   },
   {
+   "id": "qfap-129960",
+   "titre": "Exposition « Nature à la loupe : du trait à la couleur »",
+   "resume": "Pour cette nouvelle année 2027, la galerie Nathalie Béreau propose une exposition intitulée « Nature à la loupe : du trait à la couleur » réunissant six artistes de la galerie.",
+   "debut": "2027-01-13",
+   "fin": "2027-01-17",
+   "horaires": "Du mercredi 13 janvier 2027 au dimanche 17 janvier 2027 : dimanche de 11h00 à 18h00 jeudi de 11h00 à 21h00 mercredi, vendredi, samedi de 11h00 à 20h00 mardi de 15h00 à 17h00",
+   "lieu": "Espace Chapon",
+   "adresse": "17 rue Chapon, 75003 Paris",
+   "lat": 48.8633830188137,
+   "lon": 2.35601803397574,
+   "thematiques": [
+    "Art contemporain",
+    "Sciences & nature"
+   ],
+   "tarif": {
+    "type": "gratuit",
+    "prix_min": 0
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/18/huge-67b73aaad62182ca6eeecd31f83b7152.jpeg",
+   "lien": "https://www.paris.fr/evenements/exposition-nature-a-la-loupe-du-trait-a-la-couleur-129960",
+   "accessible": true,
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-19"
+  },
+  {
    "id": "qfap-129696",
    "titre": "Exposition «Les Fleurs du béton»",
    "resume": "Du verbe, des punchlines percutantes, de l’onirisme, du lyrisme, de la rime, un peu de frime, c’est l’antidote à la déprime et la résignation qu’ont produit depuis 40 ans les romanciers, chanteurs, réalisateurs, auteurs, issus des quartiers à travers des romans, films, chansons, ou pièces de théâtre. Les quartiers populaires et leurs poètes du béton ont produit des mots qui ont su décrire si bien ",
@@ -6254,7 +6145,7 @@
    "resume": "Inspirez vous de l’univers de Zadkine pour créer votre propre planche dessinée.",
    "debut": "2026-12-18",
    "fin": "2027-02-28",
-   "horaires": "Le dimanche 28 février 2027 de 14h30 à 16h30 Le samedi 23 janvier 2027 de 14h30 à 16h30 Le vendredi 18 décembre 2026 de 11h00 à 13h00",
+   "horaires": "Le dimanche 28 février 2027 de 14h30 à 16h30 Le samedi 23 janvier 2027 de 14h30 à 16h30",
    "lieu": "Musée Zadkine",
    "adresse": "100 bis, rue d'Assas, 75006 Paris",
    "lat": 48.843099,

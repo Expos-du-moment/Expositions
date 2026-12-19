@@ -599,5 +599,15 @@
    "Exposition «Les Fleurs du béton»",
    "Le bal des Ogresses"
   ]
+ },
+ {
+  "jour": "2026-12-19",
+  "total": 331,
+  "ajoutees": 1,
+  "retirees": 5,
+  "api_ok": true,
+  "titres_ajoutes": [
+   "Exposition « Nature à la loupe : du trait à la couleur »"
+  ]
  }
 ]
