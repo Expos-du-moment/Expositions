@@ -609,5 +609,13 @@
   "titres_ajoutes": [
    "Exposition « Nature à la loupe : du trait à la couleur »"
   ]
+ },
+ {
+  "jour": "2026-12-20",
+  "total": 317,
+  "ajoutees": 0,
+  "retirees": 14,
+  "api_ok": true,
+  "titres_ajoutes": []
  }
 ]
