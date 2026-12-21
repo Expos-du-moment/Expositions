@@ -1,221 +1,26 @@
 {
- "genere": "2026-12-20T11:07:11+00:00",
- "jour": "2026-12-20",
+ "genere": "2026-12-21T13:29:39+00:00",
+ "jour": "2026-12-21",
  "api_ok": true,
- "total": 317,
+ "total": 312,
  "par_tarif": {
-  "gratuit": 156,
+  "gratuit": 155,
   "gratuit_sous_condition": 11,
-  "payant": 150,
+  "payant": 146,
   "inconnu": 0
  },
- "nouvelles": [],
- "avec_affluence": 66,
+ "nouvelles": [
+  "qfap-130013",
+  "qfap-128209"
+ ],
+ "avec_affluence": 64,
  "expositions": [
-  {
-   "id": "qfap-128862",
-   "titre": "Expo de Noël, galerie paul*13 : 13 artistes et créateurs",
-   "resume": "Peinture, céramique, bijoux, cartes pop-up, photo, papeterie, sérigraphie…",
-   "debut": "2026-12-10",
-   "fin": "2026-12-20",
-   "horaires": "Du jeudi 10 décembre 2026 au dimanche 20 décembre 2026 : lundi, mardi, mercredi, jeudi, vendredi, samedi, dimanche de 11h00 à 20h00",
-   "lieu": "galerie paul*13",
-   "adresse": "13 rue La Condamine, 75017 Paris",
-   "lat": 48.856578,
-   "lon": 2.351828,
-   "thematiques": [
-    "Photographie",
-    "Beaux-arts",
-    "Design, mode & arts déco"
-   ],
-   "tarif": {
-    "type": "gratuit",
-    "detail": "Entrée libre. Vernissage le vendredi 11 décembre, de 18h à 21h, inscription conseillée.",
-    "prix_min": 0,
-    "billetterie": "https://www.eventbrite.fr/e/billets-vernissage-expo-de-noel-galerie-paul13-2005294488797"
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/12/04/huge-f9a53bd01490a5834afd4621d0c20746.jpg",
-   "lien": "https://www.paris.fr/evenements/expo-de-noel-galerie-paul-13-13-artistes-et-createurs-128862",
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-12-07"
-  },
-  {
-   "id": "qfap-127146",
-   "titre": "Festival d'Automne : 55 ans d’affiches",
-   "resume": "Rétrospective de 55 ans d'affiches du Festival d'Automne par les artistes visuels invités.",
-   "debut": "2026-11-06",
-   "fin": "2026-12-20",
-   "horaires": "Du vendredi 06 novembre 2026 au dimanche 20 décembre 2026 : jeudi, vendredi, samedi, dimanche de 13h00 à 19h00",
-   "lieu": "APHP Sorbonne Université Chapelle Saint-Louis Hôpital Pitié-Salpêtrière",
-   "adresse": "47-83 Boulevard de l'hôpital, 75013 Paris",
-   "lat": 48.8386090047837,
-   "lon": 2.36116502543965,
-   "thematiques": [
-    "Art contemporain",
-    "Beaux-arts"
-   ],
-   "tarif": {
-    "type": "gratuit",
-    "detail": "Accès à la Chapelle par le square Marie-Curie au 45 boulevard de l’Hôpital, entrée piétons secteur Salpêtrière.",
-    "prix_min": 0,
-    "billetterie": "https://www.festival-automne.com/fr/edition-2026/55-ans-daffiches-55-ans-daffiches"
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/09/huge-86e4af6112f8bc8e96ad12f18cb6fdff.jpg",
-   "lien": "https://www.paris.fr/evenements/festival-d-automne-55-ans-d-affiches-127146",
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-11-07"
-  },
-  {
-   "id": "qfap-128386",
-   "titre": "La naissance des vagues",
-   "resume": "L’installation des artistes Emilie Faïf et Nicolas André, fragment de poésie suspendu aux voûtes médiévales de la Conciergerie, invite à la contemplation.",
-   "debut": "2026-11-04",
-   "fin": "2026-12-20",
-   "horaires": "Du mercredi 04 novembre 2026 au dimanche 20 décembre 2026 : mardi de 09h30 à 20h00 lundi, mercredi, jeudi, vendredi, samedi, dimanche de 09h30 à 18h00",
-   "lieu": "La Conciergerie",
-   "adresse": "2 boulevard du Palais, 75001 Paris",
-   "lat": 48.8556810137144,
-   "lon": 2.34592001994417,
-   "thematiques": [
-    "Art contemporain"
-   ],
-   "tarif": {
-    "type": "payant",
-    "detail": "De 0 à 13 euros.",
-    "prix_min": 13.0,
-    "reservation": true,
-    "billetterie": "https://www.paris-conciergerie.fr/agenda/la-naissance-des-vagues"
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/26/huge-1f48e40207bc237efd4e84514181cae6.jpg",
-   "lien": "https://www.paris.fr/evenements/la-naissance-des-vagues-128386",
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-11-27"
-  },
-  {
-   "id": "qfap-127147",
-   "titre": "Lubaina Himid et Magda Stawarska, Attendre ensemble",
-   "resume": "Exposition monumentale de Lubaina Himid avec Magda Stawarska à la Chapelle Saint-Louis de la Salpêtrière.",
-   "debut": "2026-11-06",
-   "fin": "2026-12-20",
-   "horaires": "Du vendredi 06 novembre 2026 au dimanche 20 décembre 2026 : jeudi, vendredi, samedi, dimanche de 13h00 à 19h00",
-   "lieu": "APHP Sorbonne Université Chapelle Saint-Louis Hôpital Pitié-Salpêtrière",
-   "adresse": "47-83 Boulevard de l'hôpital, 75013 Paris",
-   "lat": 48.8386090047837,
-   "lon": 2.36116502543965,
-   "thematiques": [
-    "Art contemporain"
-   ],
-   "tarif": {
-    "type": "gratuit",
-    "prix_min": 0,
-    "billetterie": "https://www.festival-automne.com/fr/edition-2026/lubaina-himid-avec-magda-stawarska-attendre-ensemble"
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/05/huge-ae2feebe09f148a453f1503f8a9c9dab.jpg",
-   "lien": "https://www.paris.fr/evenements/lubaina-himid-et-magda-stawarska-attendre-ensemble-127147",
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-11-10"
-  },
-  {
-   "id": "qfap-125423",
-   "titre": "Mon nécessaire à couture : atelier textile en famille autour de l'exposition « L’étoffe de l’artiste »",
-   "resume": "Un atelier textile pour coudre vos propres accessoires en famille",
-   "debut": "2026-10-18",
-   "fin": "2026-12-20",
-   "horaires": "Le dimanche 20 décembre 2026 de 10h30 à 12h30",
-   "lieu": "Musée Bourdelle",
-   "adresse": "18, rue Antoine Bourdelle, 75015 Paris",
-   "lat": 48.842975,
-   "lon": 2.318588,
-   "thematiques": [
-    "Design, mode & arts déco",
-    "Jeunesse"
-   ],
-   "tarif": {
-    "type": "payant",
-    "detail": "Achetez vos billets sur la billetterie en ligne de Paris Musées",
-    "reservation": true,
-    "billetterie": "https://www.billetterie-parismusees.paris.fr/selection/timeslotpass?productId=10230047569003"
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/10/05/huge-a736f5c1fba53c7853ba7fdd3be184b9.jpeg",
-   "lien": "https://www.paris.fr/evenements/mon-necessaire-a-couture-atelier-textile-en-famille-autour-de-l-exposition-l-etoffe-de-l-artiste-125423",
-   "accessible": true,
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-11-03",
-   "affluence": {
-    "visiteurs": 167414,
-    "annee": 2021,
-    "lieu": "musée Bourdelle",
-    "niveau": 0,
-    "score": 5.224,
-    "source": "Fréquentation des Musées de France (ministère de la Culture, data.gouv.fr)"
-   }
-  },
-  {
-   "id": "qfap-128917",
-   "titre": "comme des singes",
-   "resume": "évènement culturel et artistique, une centaine d'artistes venus de la belgique et de partout en france se réapproprient l'ancien musée Pierre Cardin au pied du centre Pompidou le 19 et 20 décembre.",
-   "debut": "2026-12-19",
-   "fin": "2026-12-20",
-   "horaires": "Du samedi 19 décembre 2026 au dimanche 20 décembre 2026 : samedi, dimanche de 12h00 à 22h00",
-   "lieu": "galerie joseph",
-   "adresse": "5 rue st merri, 75004 Paris",
-   "lat": 48.8590919873021,
-   "lon": 2.35336700563943,
-   "thematiques": [
-    "Autres"
-   ],
-   "tarif": {
-    "type": "payant",
-    "reservation": true
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/12/07/huge-a79c9b972f5041c8be326f692ea03822.jpg",
-   "lien": "https://www.paris.fr/evenements/comme-des-singes-128917",
-   "accessible": true,
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-12-07"
-  },
-  {
-   "id": "qfap-106878",
-   "titre": "« Robert Capa. Photographe de guerre »",
-   "resume": "Robert Capa a inventé un style : le photographe de guerre, l’œil rivé à l’objectif, le scoop toujours à l’esprit. Témoin engagé, son regard a marqué durablement l’histoire du photojournalisme et a façonné la figure nouvelle du photographe de guerre.",
-   "debut": "2026-02-18",
-   "fin": "2026-12-20",
-   "horaires": "Du mercredi 18 février 2026 au dimanche 20 décembre 2026 : mardi, mercredi, jeudi, vendredi, samedi, dimanche de 10h00 à 18h00",
-   "lieu": "Musée de la Libération de Paris - Musée du général Leclerc - Musée Jean Moulin",
-   "adresse": "4 avenue du colonel Henri Rol-Tanguy, 75014 Paris",
-   "lat": 48.834006,
-   "lon": 2.331883,
-   "thematiques": [
-    "Photographie",
-    "Histoire & patrimoine"
-   ],
-   "tarif": {
-    "type": "payant",
-    "detail": "De 0 à 11 euros.",
-    "prix_min": 11.0,
-    "reservation": true,
-    "billetterie": "https://www.museeliberation-leclerc-moulin.paris.fr/expositions/robert-capa-photographe-de-guerre"
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/02/25/huge-87d14b1e0a529862e07ef509b10a8780.jpg",
-   "lien": "https://www.paris.fr/evenements/robert-capa-photographe-de-guerre-106878",
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-11-03",
-   "affluence": {
-    "visiteurs": 80833,
-    "annee": 2018,
-    "lieu": "musée de la Libération de Paris - musée du général Leclerc - musée Jean Moulin",
-    "niveau": 0,
-    "score": 4.908,
-    "source": "Fréquentation des Musées de France (ministère de la Culture, data.gouv.fr)"
-   }
-  },
   {
    "id": "qfap-126878",
    "titre": "Teenage Dream",
    "resume": "Présentée du 16 octobre au 20 décembre à Quai de la Photo, l’exposition Teenage Dream rassemble une sélection de photographies anonymes exposées dans l’ensemble du centre d’art sous de multiples formats.",
    "debut": "2026-10-16",
    "fin": "2026-12-21",
-   "horaires": "Du vendredi 16 octobre 2026 au dimanche 20 décembre 2026 : mercredi, jeudi, vendredi, samedi, dimanche de 12h00 à 02h00",
    "lieu": "Quai de la Photo",
    "adresse": "9 port de la Gare, 75013 Paris",
    "lat": 48.8348278119915,
@@ -618,7 +423,7 @@
    "resume": "Après une découverte de l'exposition temporaire « L’étoffe de l’artiste », réalisez la silhouette de votre artiste !",
    "debut": "2026-10-11",
    "fin": "2026-12-29",
-   "horaires": "Le mardi 29 décembre 2026 de 10h30 à 12h00 Le dimanche 27 décembre 2026 de 14h30 à 16h00 Le mardi 22 décembre 2026 de 10h30 à 12h00 Le dimanche 20 décembre 2026 de 14h30 à 16h00",
+   "horaires": "Le mardi 29 décembre 2026 de 10h30 à 12h00 Le dimanche 27 décembre 2026 de 14h30 à 16h00 Le mardi 22 décembre 2026 de 10h30 à 12h00",
    "lieu": "Musée Bourdelle",
    "adresse": "18, rue Antoine Bourdelle, 75015 Paris",
    "lat": 48.842975,
@@ -652,7 +457,7 @@
    "resume": "Un atelier textile en famille, à la découverte de la technique du \"punch needle\"",
    "debut": "2026-10-11",
    "fin": "2026-12-30",
-   "horaires": "Le mercredi 30 décembre 2026 de 10h30 à 12h30 Le dimanche 27 décembre 2026 de 16h00 à 18h00 Le mercredi 23 décembre 2026 de 10h30 à 12h30 Le dimanche 20 décembre 2026 de 16h00 à 18h00",
+   "horaires": "Le mercredi 30 décembre 2026 de 10h30 à 12h30 Le dimanche 27 décembre 2026 de 16h00 à 18h00 Le mercredi 23 décembre 2026 de 10h30 à 12h30",
    "lieu": "Musée Bourdelle",
    "adresse": "18, rue Antoine Bourdelle, 75015 Paris",
    "lat": 48.842975,
@@ -1548,6 +1353,33 @@
    }
   },
   {
+   "id": "qfap-124908",
+   "titre": "Kennedy Yanko. Ce qui nous rassemble",
+   "resume": "Artiste américaine de renom, Kennedy Yanko présente un ensemble inédit d’œuvres en regard des moulages de la Cité.",
+   "debut": "2026-10-16",
+   "fin": "2027-01-03",
+   "horaires": "Du vendredi 16 octobre 2026 au dimanche 03 janvier 2027 : jeudi de 11h00 à 21h00 lundi, mercredi, vendredi, samedi, dimanche de 11h00 à 19h00",
+   "lieu": "Cité de l'architecture et du patrimoine",
+   "adresse": "1, place du Trocadéro et du 11 Novembre, 75016 Paris",
+   "lat": 48.8629049988756,
+   "lon": 2.28834196100399,
+   "thematiques": [
+    "Art contemporain"
+   ],
+   "tarif": {
+    "type": "payant",
+    "detail": "De 0 à 13 euros.",
+    "prix_min": 13.0,
+    "reservation": true,
+    "billetterie": "https://billetterie.citedelarchitecture.fr/Exhibitions/Register?ID=88e54dde-aa8d-ed11-a2dd-b6a507c45f96"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/11/12/huge-db36fafb47c3d649e83d3f85d1e8c23c.jpg",
+   "lien": "https://www.paris.fr/evenements/kennedy-yanco-124908",
+   "accessible": true,
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-04"
+  },
+  {
    "id": "qfap-127436",
    "titre": "Kennedy Yanko. Ce qui nous rassemble",
    "resume": "Dans le cadre du programme dédié au dialogue entre l’architecture et l'art contemporain, la Cité de l’architecture et du patrimoine invite Kennedy Yanko, artiste américaine de premier plan, à investir ses espaces. Elle y présente un ensemble inédit de sculptures conçu en résonance avec les moulages de la galerie Carlu, offrant un regard contemporain sur cet espace.",
@@ -1575,33 +1407,6 @@
    "lien": "https://www.paris.fr/evenements/kennedy-yanko-ce-qui-nous-rassemble-127436",
    "source": "Que faire à Paris (Open Data Ville de Paris)",
    "vu_le": "2026-11-13"
-  },
-  {
-   "id": "qfap-124908",
-   "titre": "Kennedy Yanko. Ce qui nous rassemble",
-   "resume": "Artiste américaine de renom, Kennedy Yanko présente un ensemble inédit d’œuvres en regard des moulages de la Cité.",
-   "debut": "2026-10-16",
-   "fin": "2027-01-03",
-   "horaires": "Du vendredi 16 octobre 2026 au dimanche 03 janvier 2027 : jeudi de 11h00 à 21h00 lundi, mercredi, vendredi, samedi, dimanche de 11h00 à 19h00",
-   "lieu": "Cité de l'architecture et du patrimoine",
-   "adresse": "1, place du Trocadéro et du 11 Novembre, 75016 Paris",
-   "lat": 48.8629049988756,
-   "lon": 2.28834196100399,
-   "thematiques": [
-    "Art contemporain"
-   ],
-   "tarif": {
-    "type": "payant",
-    "detail": "De 0 à 13 euros.",
-    "prix_min": 13.0,
-    "reservation": true,
-    "billetterie": "https://billetterie.citedelarchitecture.fr/Exhibitions/Register?ID=88e54dde-aa8d-ed11-a2dd-b6a507c45f96"
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/12/huge-db36fafb47c3d649e83d3f85d1e8c23c.jpg",
-   "lien": "https://www.paris.fr/evenements/kennedy-yanco-124908",
-   "accessible": true,
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-12-04"
   },
   {
    "id": "qfap-113112",
@@ -4596,6 +4401,33 @@
    "vu_le": "2026-11-14"
   },
   {
+   "id": "qfap-130013",
+   "titre": "Galerie du Haut Pavé : exposition d'Azul Andrea",
+   "resume": "Cette exposition intitulée Finis, réunit des sculptures et des peintures-sculptures récentes réalisées à partir d’oeufs et de leurs coquilles. Ils convoquent de multiples images, évoquant tour à tour le dedans et le dehors, le plein et le vide, le visible et le caché, le clos et le libéré. Finis invite à penser l’origine comme la fin, et vice versa, mais aussi cet espace de l’entre-deux qui dessin",
+   "debut": "2027-01-05",
+   "fin": "2027-02-06",
+   "horaires": "Du mardi 05 janvier 2027 au samedi 06 février 2027 : mardi, mercredi, jeudi, vendredi, samedi de 14h30 à 18h30",
+   "lieu": "Galerie du Haut Pavé",
+   "adresse": "3 quai Montebello, 75005 Paris",
+   "lat": 48.8514820154996,
+   "lon": 2.34995397848542,
+   "thematiques": [
+    "Art contemporain",
+    "Beaux-arts",
+    "Sciences & nature"
+   ],
+   "tarif": {
+    "type": "gratuit",
+    "prix_min": 0,
+    "billetterie": "https://www.haut-pave.org"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/20/huge-fa3b12ce2fca9a92c2d34f3cb64d3319.jpg",
+   "lien": "https://www.paris.fr/evenements/galerie-du-haut-pave-exposition-d-azul-andrea-130013",
+   "accessible": true,
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-21"
+  },
+  {
    "id": "qfap-129215",
    "titre": "Livres d'artistes : Découverte de livres singuliers",
    "resume": "La médiathèque Marguerite Duras possède une collection de 400 livres d’artistes qui s’articule autour de pièces uniques, de tirages limités et d’éditions rares.",
@@ -4742,6 +4574,32 @@
     "score": 5.324,
     "source": "Fréquentation des Musées de France (ministère de la Culture, data.gouv.fr)"
    }
+  },
+  {
+   "id": "qfap-128209",
+   "titre": "Exposition : Matière du mouvement / Mouvement de la matière",
+   "resume": "Le mouvement produit des formes, celles ci peuvent elles à leur tour susciter mouvement, perception et transformation ? C'est à travers un dialogue des pratiques de Nicole Gruyer, danseuse-chorégraphe et plasticienne et de Bertrand Gruyer, photographe que cette interrogation tentera de trouver des ébauches de réponse. Vernissage le jeudi 4 février de 18h30 à 21h.",
+   "debut": "2027-01-30",
+   "fin": "2027-02-10",
+   "horaires": "Du samedi 30 janvier 2027 au mercredi 10 février 2027 : dimanche de 12h00 à 19h00 samedi de 13h00 à 20h00 lundi, mardi, mercredi, jeudi, vendredi de 16h00 à 20h00",
+   "lieu": "Galerie du Montparnasse",
+   "adresse": "55 rue de Montparnasse, 75014 Paris",
+   "lat": 48.842093,
+   "lon": 2.325682,
+   "thematiques": [
+    "Photographie",
+    "Art contemporain"
+   ],
+   "tarif": {
+    "type": "gratuit",
+    "detail": "Vernissage le Jeudi 4 Février de 18h30 à 21h.",
+    "prix_min": 0
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/11/26/huge-05da3478661c5746a351242ffe9ab655.jpg",
+   "lien": "https://www.paris.fr/evenements/exposition-matiere-du-mouvement-mouvement-de-la-matiere-128209",
+   "accessible": true,
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-21"
   },
   {
    "id": "qfap-124048",

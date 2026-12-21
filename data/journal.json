@@ -617,5 +617,16 @@
   "retirees": 14,
   "api_ok": true,
   "titres_ajoutes": []
+ },
+ {
+  "jour": "2026-12-21",
+  "total": 312,
+  "ajoutees": 2,
+  "retirees": 7,
+  "api_ok": true,
+  "titres_ajoutes": [
+   "Galerie du Haut Pavé : exposition d'Azul Andrea",
+   "Exposition : Matière du mouvement / Mouvement de la matière"
+  ]
  }
 ]
