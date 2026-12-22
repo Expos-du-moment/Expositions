@@ -628,5 +628,16 @@
    "Galerie du Haut Pavé : exposition d'Azul Andrea",
    "Exposition : Matière du mouvement / Mouvement de la matière"
   ]
+ },
+ {
+  "jour": "2026-12-22",
+  "total": 313,
+  "ajoutees": 2,
+  "retirees": 1,
+  "api_ok": true,
+  "titres_ajoutes": [
+   "En roue libre | Alexia Ghinwa Bezain",
+   "Living Stills — Une performance d’Olivier Saillard avec Axelle Doué"
+  ]
  }
 ]

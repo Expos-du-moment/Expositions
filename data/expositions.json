@@ -1,43 +1,20 @@
 {
- "genere": "2026-12-21T13:29:39+00:00",
- "jour": "2026-12-21",
+ "genere": "2026-12-22T12:56:46+00:00",
+ "jour": "2026-12-22",
  "api_ok": true,
- "total": 312,
+ "total": 313,
  "par_tarif": {
   "gratuit": 155,
   "gratuit_sous_condition": 11,
-  "payant": 146,
+  "payant": 147,
   "inconnu": 0
  },
  "nouvelles": [
-  "qfap-130013",
-  "qfap-128209"
+  "qfap-130093",
+  "qfap-130096"
  ],
  "avec_affluence": 64,
  "expositions": [
-  {
-   "id": "qfap-126878",
-   "titre": "Teenage Dream",
-   "resume": "Présentée du 16 octobre au 20 décembre à Quai de la Photo, l’exposition Teenage Dream rassemble une sélection de photographies anonymes exposées dans l’ensemble du centre d’art sous de multiples formats.",
-   "debut": "2026-10-16",
-   "fin": "2026-12-21",
-   "lieu": "Quai de la Photo",
-   "adresse": "9 port de la Gare, 75013 Paris",
-   "lat": 48.8348278119915,
-   "lon": 2.37705446370967,
-   "thematiques": [
-    "Photographie"
-   ],
-   "tarif": {
-    "type": "gratuit",
-    "prix_min": 0,
-    "billetterie": "https://quaidelaphoto.fr/evenement/exposition-teenage-dream/"
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/10/30/huge-38088363ba637cb0a0451972993e2223.jpg",
-   "lien": "https://www.paris.fr/evenements/teenage-dream-126878",
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-11-03"
-  },
   {
    "id": "qfap-123185",
    "titre": "Des photographies aux Archives : pour quoi faire ?",
@@ -120,7 +97,7 @@
    "resume": "Une exploration artistique et sensorielle du monde des sols par Anaïs Tondeur et ses invités.",
    "debut": "2026-11-25",
    "fin": "2026-12-23",
-   "horaires": "Le mardi 22 décembre 2026 de 11h00 à 19h00 Le lundi 21 décembre 2026 de 11h00 à 19h00 Du mercredi 25 novembre 2026 au mercredi 23 décembre 2026 : jeudi de 11h00 à 21h00 mercredi, jeudi, vendredi, samedi, dimanche de 11h00 à 19h00",
+   "horaires": "Le mardi 22 décembre 2026 de 11h00 à 19h00 Du mercredi 25 novembre 2026 au mercredi 23 décembre 2026 : jeudi de 11h00 à 21h00 mercredi, jeudi, vendredi, samedi, dimanche de 11h00 à 19h00",
    "lieu": "261 blvd Raspail - Ancienne fondation Cartier",
    "adresse": "261 boulevard Raspail, 75014 Paris",
    "lat": 48.8375880051579,
@@ -2569,6 +2546,31 @@
    "vu_le": "2026-12-04"
   },
   {
+   "id": "qfap-130096",
+   "titre": "Living Stills — Une performance d’Olivier Saillard avec Axelle Doué",
+   "resume": "À l’occasion du finissage de l'exposition «PENN & FASHION», la MEP invite Olivier Saillard et Axelle Doué pour une performance inédite autour du corps, de la pose et de l’image photographique.",
+   "debut": "2027-01-16",
+   "fin": "2027-01-16",
+   "horaires": "Le samedi 16 janvier 2027 de 18h00 à 20h00",
+   "lieu": "Maison Européenne de la Photographie",
+   "adresse": "5/7 rue de fourcy, 75004 Paris",
+   "lat": 48.85508,
+   "lon": 2.359244,
+   "thematiques": [
+    "Photographie"
+   ],
+   "tarif": {
+    "type": "payant",
+    "detail": "La performance est accessible sans réservation préalable, au tarif du billet d’entrée à la MEP. &nbsp;Les visiteurs sont invités à se présenter directement devant la salle de la performance, au 3e étage.&nbsp; L’accès se fait dans la limite des places disponibles et selon l’ordre d’arrivée. Galeries",
+    "billetterie": "https://www.mep-fr.org/event/living-stills-une-performance-dolivier-saillard-avec-axelle-doue/"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/21/huge-8c135b522471e633023f23140fd7c6ba.png",
+   "lien": "https://www.paris.fr/evenements/living-stills-une-performance-d-olivier-saillard-avec-axelle-doue-130096",
+   "accessible": true,
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-22"
+  },
+  {
    "id": "qfap-129211",
    "titre": "Livres d'artistes : atelier \"Carnets d'ombre\"",
    "resume": "La médiathèque Marguerite Duras possède une collection de 400 livres d’artistes qui s’articule autour de pièces uniques, de tirages limités et d’éditions rares.",
@@ -4375,6 +4377,31 @@
    "accessible": true,
    "source": "Que faire à Paris (Open Data Ville de Paris)",
    "vu_le": "2026-11-11"
+  },
+  {
+   "id": "qfap-130093",
+   "titre": "En roue libre | Alexia Ghinwa Bezain",
+   "resume": "La Cité internationale des arts présente l'installation « En roue libre » de Alexia Ghinwa Bezain, du 6 janvier au 7 février 2027 dans la Vitrine.",
+   "debut": "2027-01-06",
+   "fin": "2027-02-06",
+   "horaires": "Du mercredi 06 janvier 2027 au dimanche 07 février 2027 : lundi, mardi, mercredi, jeudi, vendredi, samedi de 10h00 à 19h00",
+   "lieu": "Cité internationale des arts",
+   "adresse": "18, rue de l’Hôtel de Ville, 75004 Paris",
+   "lat": 48.8539130188776,
+   "lon": 2.35720298362764,
+   "thematiques": [
+    "Art contemporain"
+   ],
+   "tarif": {
+    "type": "gratuit",
+    "prix_min": 0,
+    "billetterie": "https://www.citeinternationaledesarts.fr/evenements/en-roue-libre-alexia-ghinwa-bezain/"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/21/huge-bb155b04a7e6332bc6838af10a948a8d.jpg",
+   "lien": "https://www.paris.fr/evenements/en-roue-libre-alexia-ghinwa-bezain-130093",
+   "accessible": true,
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-22"
   },
   {
    "id": "qfap-127504",
