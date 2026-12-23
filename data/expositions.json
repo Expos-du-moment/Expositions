@@ -1,19 +1,21 @@
 {
- "genere": "2026-12-22T12:56:46+00:00",
- "jour": "2026-12-22",
+ "genere": "2026-12-23T12:38:55+00:00",
+ "jour": "2026-12-23",
  "api_ok": true,
- "total": 313,
+ "total": 317,
  "par_tarif": {
   "gratuit": 155,
   "gratuit_sous_condition": 11,
-  "payant": 147,
+  "payant": 151,
   "inconnu": 0
  },
  "nouvelles": [
-  "qfap-130093",
-  "qfap-130096"
+  "qfap-125427",
+  "qfap-125438",
+  "qfap-125426",
+  "qfap-125423"
  ],
- "avec_affluence": 64,
+ "avec_affluence": 68,
  "expositions": [
   {
    "id": "qfap-123185",
@@ -97,7 +99,7 @@
    "resume": "Une exploration artistique et sensorielle du monde des sols par Anaïs Tondeur et ses invités.",
    "debut": "2026-11-25",
    "fin": "2026-12-23",
-   "horaires": "Le mardi 22 décembre 2026 de 11h00 à 19h00 Du mercredi 25 novembre 2026 au mercredi 23 décembre 2026 : jeudi de 11h00 à 21h00 mercredi, jeudi, vendredi, samedi, dimanche de 11h00 à 19h00",
+   "horaires": "Du mercredi 25 novembre 2026 au mercredi 23 décembre 2026 : jeudi de 11h00 à 21h00 mercredi, jeudi, vendredi, samedi, dimanche de 11h00 à 19h00",
    "lieu": "261 blvd Raspail - Ancienne fondation Cartier",
    "adresse": "261 boulevard Raspail, 75014 Paris",
    "lat": 48.8375880051579,
@@ -311,40 +313,6 @@
    "vu_le": "2026-11-03"
   },
   {
-   "id": "qfap-125424",
-   "titre": "Ma toque d'atelier : atelier textile en famille autour de l'exposition « L’étoffe de l’artiste »",
-   "resume": "Après une découverte de l'exposition « L’étoffe de l’artiste », cousez à la main votre faluche d'artiste !",
-   "debut": "2026-10-25",
-   "fin": "2026-12-27",
-   "horaires": "Le dimanche 27 décembre 2026 de 10h30 à 12h30",
-   "lieu": "Musée Bourdelle",
-   "adresse": "18, rue Antoine Bourdelle, 75015 Paris",
-   "lat": 48.842975,
-   "lon": 2.318588,
-   "thematiques": [
-    "Jeunesse"
-   ],
-   "tarif": {
-    "type": "payant",
-    "detail": "Achetez vos billets sur la billetterie en ligne de Paris Musées",
-    "reservation": true,
-    "billetterie": "https://www.billetterie-parismusees.paris.fr/selection/timeslotpass?productId=10230047569004"
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/10/05/huge-62e265701be6d80925ca04cf77ba5741.jpeg",
-   "lien": "https://www.paris.fr/evenements/ma-toque-d-atelier-atelier-textile-en-famille-autour-de-l-exposition-l-etoffe-de-l-artiste-125424",
-   "accessible": true,
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-11-03",
-   "affluence": {
-    "visiteurs": 167414,
-    "annee": 2021,
-    "lieu": "musée Bourdelle",
-    "niveau": 0,
-    "score": 5.224,
-    "source": "Fréquentation des Musées de France (ministère de la Culture, data.gouv.fr)"
-   }
-  },
-  {
    "id": "qfap-124520",
    "titre": "Marché de Noël Notre Dame",
    "resume": "Marché de Noël traditionnel avec exposants et artisans français.",
@@ -393,74 +361,6 @@
    "accessible": true,
    "source": "Que faire à Paris (Open Data Ville de Paris)",
    "vu_le": "2026-11-03"
-  },
-  {
-   "id": "qfap-125419",
-   "titre": "Styliste en herbe : atelier textile en famille autour de l'exposition « L’étoffe de l’artiste »",
-   "resume": "Après une découverte de l'exposition temporaire « L’étoffe de l’artiste », réalisez la silhouette de votre artiste !",
-   "debut": "2026-10-11",
-   "fin": "2026-12-29",
-   "horaires": "Le mardi 29 décembre 2026 de 10h30 à 12h00 Le dimanche 27 décembre 2026 de 14h30 à 16h00 Le mardi 22 décembre 2026 de 10h30 à 12h00",
-   "lieu": "Musée Bourdelle",
-   "adresse": "18, rue Antoine Bourdelle, 75015 Paris",
-   "lat": 48.842975,
-   "lon": 2.318588,
-   "thematiques": [
-    "Jeunesse"
-   ],
-   "tarif": {
-    "type": "payant",
-    "detail": "Achetez vos billets sur la billetterie en ligne de Paris Musées",
-    "reservation": true,
-    "billetterie": "https://www.billetterie-parismusees.paris.fr/selection/timeslotpass?productId=10230047568999"
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/10/05/huge-2f93b4bcfff5be9284691315d5e3c834.jpeg",
-   "lien": "https://www.paris.fr/evenements/styliste-en-herbe-atelier-textile-en-famille-autour-de-l-exposition-l-etoffe-de-l-artiste-125419",
-   "accessible": true,
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-11-03",
-   "affluence": {
-    "visiteurs": 167414,
-    "annee": 2021,
-    "lieu": "musée Bourdelle",
-    "niveau": 0,
-    "score": 5.224,
-    "source": "Fréquentation des Musées de France (ministère de la Culture, data.gouv.fr)"
-   }
-  },
-  {
-   "id": "qfap-125421",
-   "titre": "Broderie simultanée : atelier textile en famille autour de l'exposition « L’étoffe de l’artiste »",
-   "resume": "Un atelier textile en famille, à la découverte de la technique du \"punch needle\"",
-   "debut": "2026-10-11",
-   "fin": "2026-12-30",
-   "horaires": "Le mercredi 30 décembre 2026 de 10h30 à 12h30 Le dimanche 27 décembre 2026 de 16h00 à 18h00 Le mercredi 23 décembre 2026 de 10h30 à 12h30",
-   "lieu": "Musée Bourdelle",
-   "adresse": "18, rue Antoine Bourdelle, 75015 Paris",
-   "lat": 48.842975,
-   "lon": 2.318588,
-   "thematiques": [
-    "Jeunesse"
-   ],
-   "tarif": {
-    "type": "payant",
-    "detail": "Achetez vos billets sur la billetterie en ligne de Paris Musées",
-    "reservation": true,
-    "billetterie": "https://www.billetterie-parismusees.paris.fr/selection/timeslotpass?productId=10230047569001"
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/10/05/huge-a9c3234f37cfa0c80edfd1761d64b5b4.jpeg",
-   "lien": "https://www.paris.fr/evenements/broderie-simultanee-atelier-textile-en-famille-autour-de-l-exposition-l-etoffe-de-l-artiste-125421",
-   "accessible": true,
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-11-03",
-   "affluence": {
-    "visiteurs": 167414,
-    "annee": 2021,
-    "lieu": "musée Bourdelle",
-    "niveau": 0,
-    "score": 5.224,
-    "source": "Fréquentation des Musées de France (ministère de la Culture, data.gouv.fr)"
-   }
   },
   {
    "id": "qfap-124102",
@@ -1558,6 +1458,40 @@
    "vu_le": "2026-11-03"
   },
   {
+   "id": "qfap-125426",
+   "titre": "Pull d'artiste : atelier textile autour de l'exposition « L’étoffe de l’artiste »",
+   "resume": "Après une découverte de l'exposition « L’étoffe de l’artiste », donnez une nouvelle vie à vos pulls !",
+   "debut": "2027-01-03",
+   "fin": "2027-01-03",
+   "horaires": "Le dimanche 03 janvier 2027 de 10h00 à 13h00",
+   "lieu": "Musée Bourdelle",
+   "adresse": "18, rue Antoine Bourdelle, 75015 Paris",
+   "lat": 48.842975,
+   "lon": 2.318588,
+   "thematiques": [
+    "Art contemporain"
+   ],
+   "tarif": {
+    "type": "payant",
+    "detail": "Achetez vos billets sur la billetterie en ligne de Paris Musées",
+    "reservation": true,
+    "billetterie": "https://www.billetterie-parismusees.paris.fr/selection/timeslotpass?productId=10230091348563"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/10/05/huge-51b38e1ac73eb57494619d93727a507d.jpg",
+   "lien": "https://www.paris.fr/evenements/pull-d-artiste-atelier-textile-autour-de-l-exposition-l-etoffe-de-l-artiste-125426",
+   "accessible": true,
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-23",
+   "affluence": {
+    "visiteurs": 167414,
+    "annee": 2021,
+    "lieu": "musée Bourdelle",
+    "niveau": 0,
+    "score": 5.224,
+    "source": "Fréquentation des Musées de France (ministère de la Culture, data.gouv.fr)"
+   }
+  },
+  {
    "id": "qfap-117738",
    "titre": "Stéphane Bordarier",
    "resume": "Depuis le milieu des années 1980, Stéphane Bordarier (né en 1953) développe une œuvre s’inscrivant dans cette mouvance historique qui voit la peinture devenir son propre sujet. Singulière dans le paysage de l’art contemporain, sa pratique, attentive à ce qu’il nomme la « qualité de surface », repose sur un équilibre entre contraintes imposées et liberté du geste.",
@@ -1858,6 +1792,40 @@
    "accessible": true,
    "source": "Que faire à Paris (Open Data Ville de Paris)",
    "vu_le": "2026-11-03"
+  },
+  {
+   "id": "qfap-125427",
+   "titre": "Blouses brodées : atelier textile autour de l'exposition « L’étoffe de l’artiste »",
+   "resume": "Après une découverte de l'exposition «L'étoffe de l'artiste», brodez des motifs sur votre chemise.",
+   "debut": "2027-01-09",
+   "fin": "2027-01-09",
+   "horaires": "Le samedi 09 janvier 2027 de 10h00 à 13h00",
+   "lieu": "Musée Bourdelle",
+   "adresse": "18, rue Antoine Bourdelle, 75015 Paris",
+   "lat": 48.842975,
+   "lon": 2.318588,
+   "thematiques": [
+    "Art contemporain"
+   ],
+   "tarif": {
+    "type": "payant",
+    "detail": "Achetez vos billets sur la billetterie en ligne de Paris Musées",
+    "reservation": true,
+    "billetterie": "https://www.billetterie-parismusees.paris.fr/selection/timeslotpass?productId=10230091348562"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/10/05/huge-85c242ad4fa0d8440d4ba7d585144514.jpeg",
+   "lien": "https://www.paris.fr/evenements/blouses-brodees-atelier-textile-autour-de-l-exposition-l-etoffe-de-l-artiste-125427",
+   "accessible": true,
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-23",
+   "affluence": {
+    "visiteurs": 167414,
+    "annee": 2021,
+    "lieu": "musée Bourdelle",
+    "niveau": 0,
+    "score": 5.224,
+    "source": "Fréquentation des Musées de France (ministère de la Culture, data.gouv.fr)"
+   }
   },
   {
    "id": "qfap-127133",
@@ -2270,6 +2238,41 @@
    "lien": "https://www.paris.fr/evenements/marion-delarue-pierre-plume-ciseaux-127307",
    "source": "Que faire à Paris (Open Data Ville de Paris)",
    "vu_le": "2026-11-10"
+  },
+  {
+   "id": "qfap-125423",
+   "titre": "Mon nécessaire à couture : atelier textile en famille autour de l'exposition « L’étoffe de l’artiste »",
+   "resume": "Un atelier textile pour coudre vos propres accessoires en famille.",
+   "debut": "2027-01-10",
+   "fin": "2027-01-10",
+   "horaires": "Le dimanche 10 janvier 2027 de 10h30 à 12h25",
+   "lieu": "Musée Bourdelle",
+   "adresse": "18, rue Antoine Bourdelle, 75015 Paris",
+   "lat": 48.842975,
+   "lon": 2.318588,
+   "thematiques": [
+    "Design, mode & arts déco",
+    "Jeunesse"
+   ],
+   "tarif": {
+    "type": "payant",
+    "detail": "Achetez vos billets sur la billetterie en ligne de Paris Musées",
+    "reservation": true,
+    "billetterie": "https://www.billetterie-parismusees.paris.fr/selection/timeslotpass?productId=10230091348565"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/10/05/huge-a736f5c1fba53c7853ba7fdd3be184b9.jpeg",
+   "lien": "https://www.paris.fr/evenements/mon-necessaire-a-couture-atelier-textile-en-famille-autour-de-l-exposition-l-etoffe-de-l-artiste-125423",
+   "accessible": true,
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-23",
+   "affluence": {
+    "visiteurs": 167414,
+    "annee": 2021,
+    "lieu": "musée Bourdelle",
+    "niveau": 0,
+    "score": 5.224,
+    "source": "Fréquentation des Musées de France (ministère de la Culture, data.gouv.fr)"
+   }
   },
   {
    "id": "qfap-116800",
@@ -2724,6 +2727,40 @@
    "vu_le": "2026-11-06"
   },
   {
+   "id": "qfap-125421",
+   "titre": "Broderie simultanée : atelier textile en famille autour de l'exposition « L’étoffe de l’artiste »",
+   "resume": "Un atelier textile en famille, à la découverte de la technique du \"punch needle\".",
+   "debut": "2026-12-23",
+   "fin": "2027-01-17",
+   "horaires": "Le dimanche 17 janvier 2027 de 16h00 à 18h00 Le dimanche 10 janvier 2027 de 16h00 à 18h00 Le dimanche 03 janvier 2027 de 16h00 à 18h00 Le mercredi 30 décembre 2026 de 10h30 à 12h30 Le dimanche 27 décembre 2026 de 16h00 à 18h00 Le mercredi 23 décembre 2026 de 10h30 à 12h30",
+   "lieu": "Musée Bourdelle",
+   "adresse": "18, rue Antoine Bourdelle, 75015 Paris",
+   "lat": 48.842975,
+   "lon": 2.318588,
+   "thematiques": [
+    "Jeunesse"
+   ],
+   "tarif": {
+    "type": "payant",
+    "detail": "Achetez vos billets sur la billetterie en ligne de Paris Musées",
+    "reservation": true,
+    "billetterie": "https://www.billetterie-parismusees.paris.fr/selection/timeslotpass?productId=10230091348564"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/10/05/huge-a9c3234f37cfa0c80edfd1761d64b5b4.jpeg",
+   "lien": "https://www.paris.fr/evenements/broderie-simultanee-atelier-textile-en-famille-autour-de-l-exposition-l-etoffe-de-l-artiste-125421",
+   "accessible": true,
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-11-03",
+   "affluence": {
+    "visiteurs": 167414,
+    "annee": 2021,
+    "lieu": "musée Bourdelle",
+    "niveau": 0,
+    "score": 5.224,
+    "source": "Fréquentation des Musées de France (ministère de la Culture, data.gouv.fr)"
+   }
+  },
+  {
    "id": "sel-grandpalais-cezanne-et-nous",
    "titre": "Cézanne et nous",
    "resume": "La filiation de Cézanne avec les artistes du XXe siècle, en coproduction avec le Centre Pompidou.",
@@ -2824,6 +2861,40 @@
    "vu_le": "2026-12-18"
   },
   {
+   "id": "qfap-125424",
+   "titre": "Ma toque d'atelier : atelier textile en famille autour de l'exposition « L’étoffe de l’artiste »",
+   "resume": "Après une découverte de l'exposition « L’étoffe de l’artiste », cousez à la main votre faluche d'artiste !",
+   "debut": "2026-12-27",
+   "fin": "2027-01-17",
+   "horaires": "Le dimanche 17 janvier 2027 de 10h30 à 12h30 Le dimanche 27 décembre 2026 de 10h30 à 12h30",
+   "lieu": "Musée Bourdelle",
+   "adresse": "18, rue Antoine Bourdelle, 75015 Paris",
+   "lat": 48.842975,
+   "lon": 2.318588,
+   "thematiques": [
+    "Jeunesse"
+   ],
+   "tarif": {
+    "type": "payant",
+    "detail": "Achetez vos billets sur la billetterie en ligne de Paris Musées",
+    "reservation": true,
+    "billetterie": "https://www.billetterie-parismusees.paris.fr/selection/timeslotpass?productId=10230091348567"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/10/05/huge-62e265701be6d80925ca04cf77ba5741.jpeg",
+   "lien": "https://www.paris.fr/evenements/ma-toque-d-atelier-atelier-textile-en-famille-autour-de-l-exposition-l-etoffe-de-l-artiste-125424",
+   "accessible": true,
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-11-03",
+   "affluence": {
+    "visiteurs": 167414,
+    "annee": 2021,
+    "lieu": "musée Bourdelle",
+    "niveau": 0,
+    "score": 5.224,
+    "source": "Fréquentation des Musées de France (ministère de la Culture, data.gouv.fr)"
+   }
+  },
+  {
    "id": "qfap-117999",
    "titre": "On a vu, on a aimé… l’expo « Penn & Fashion », à la MEP",
    "resume": "Jusqu’au 17 janvier 2027, la Maison européenne de la photographie présente « Penn & Fashion ». L’expo rend hommage à Irving Penn, qui a profondément marqué l’histoire de la photographie de mode, notamment avec sa collaboration emblématique avec le magazine « Vogue ».",
@@ -2883,6 +2954,40 @@
     "niveau": 2,
     "score": 6.104,
     "source": "Liste Wikipédia (Club Innovation Culture / ministère de la Culture)"
+   }
+  },
+  {
+   "id": "qfap-125419",
+   "titre": "Styliste en herbe : atelier textile en famille autour de l'exposition « L’étoffe de l’artiste »",
+   "resume": "Après une découverte de l'exposition temporaire « L’étoffe de l’artiste », réalisez la silhouette de votre artiste !",
+   "debut": "2026-12-22",
+   "fin": "2027-01-17",
+   "horaires": "Le dimanche 17 janvier 2027 de 10h30 à 12h00 Le dimanche 10 janvier 2027 de 10h30 à 12h00 Le dimanche 03 janvier 2027 de 10h30 à 12h00 Le mardi 29 décembre 2026 de 10h30 à 12h00 Le dimanche 27 décembre 2026 de 14h30 à 16h00",
+   "lieu": "Musée Bourdelle",
+   "adresse": "18, rue Antoine Bourdelle, 75015 Paris",
+   "lat": 48.842975,
+   "lon": 2.318588,
+   "thematiques": [
+    "Jeunesse"
+   ],
+   "tarif": {
+    "type": "payant",
+    "detail": "Achetez vos billets sur la billetterie en ligne de Paris Musées",
+    "reservation": true,
+    "billetterie": "https://www.billetterie-parismusees.paris.fr/selection/timeslotpass?productId=10230091348566"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/10/05/huge-2f93b4bcfff5be9284691315d5e3c834.jpeg",
+   "lien": "https://www.paris.fr/evenements/styliste-en-herbe-atelier-textile-en-famille-autour-de-l-exposition-l-etoffe-de-l-artiste-125419",
+   "accessible": true,
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-11-03",
+   "affluence": {
+    "visiteurs": 167414,
+    "annee": 2021,
+    "lieu": "musée Bourdelle",
+    "niveau": 0,
+    "score": 5.224,
+    "source": "Fréquentation des Musées de France (ministère de la Culture, data.gouv.fr)"
    }
   },
   {
@@ -3224,6 +3329,41 @@
     "lieu": "maison de Balzac",
     "niveau": 0,
     "score": 4.602,
+    "source": "Fréquentation des Musées de France (ministère de la Culture, data.gouv.fr)"
+   }
+  },
+  {
+   "id": "qfap-125438",
+   "titre": "À chacun son style - Atelier de modelage en famille, autour de l'exposition « L’étoffe de l’artiste »",
+   "resume": "Un atelier de modelage en famille autour de la nouvelle exposition temporaire du musée Bourdelle.",
+   "debut": "2027-01-06",
+   "fin": "2027-01-23",
+   "horaires": "Le samedi 23 janvier 2027 de 10h00 à 11h30 Le mercredi 06 janvier 2027 de 14h30 à 16h00",
+   "lieu": "Musée Bourdelle",
+   "adresse": "18, rue Antoine Bourdelle, 75015 Paris",
+   "lat": 48.842975,
+   "lon": 2.318588,
+   "thematiques": [
+    "Design, mode & arts déco",
+    "Jeunesse"
+   ],
+   "tarif": {
+    "type": "payant",
+    "detail": "Achetez vos billets sur la billetterie en ligne de Paris Musées",
+    "reservation": true,
+    "billetterie": "https://www.billetterie-parismusees.paris.fr/selection/timeslotpass?productId=10230091348568"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/10/05/huge-bf01d6c0afc455248ab5fad0e4fe4f11.jpg",
+   "lien": "https://www.paris.fr/evenements/a-chacun-son-style-atelier-de-modelage-en-famille-autour-de-l-exposition-l-etoffe-de-l-artiste-125438",
+   "accessible": true,
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-23",
+   "affluence": {
+    "visiteurs": 167414,
+    "annee": 2021,
+    "lieu": "musée Bourdelle",
+    "niveau": 0,
+    "score": 5.224,
     "source": "Fréquentation des Musées de France (ministère de la Culture, data.gouv.fr)"
    }
   },
