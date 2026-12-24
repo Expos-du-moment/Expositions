@@ -652,5 +652,13 @@
    "Pull d'artiste : atelier textile autour de l'exposition « L’étoffe de l’artiste »",
    "Mon nécessaire à couture : atelier textile en famille autour de l'exposition « L’étoffe de l’artiste »"
   ]
+ },
+ {
+  "jour": "2026-12-24",
+  "total": 311,
+  "ajoutees": 0,
+  "retirees": 6,
+  "api_ok": true,
+  "titres_ajoutes": []
  }
 ]

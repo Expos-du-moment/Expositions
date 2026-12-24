@@ -1,182 +1,17 @@
 {
- "genere": "2026-12-23T12:38:55+00:00",
- "jour": "2026-12-23",
+ "genere": "2026-12-24T12:46:13+00:00",
+ "jour": "2026-12-24",
  "api_ok": true,
- "total": 317,
+ "total": 311,
  "par_tarif": {
-  "gratuit": 155,
+  "gratuit": 150,
   "gratuit_sous_condition": 11,
-  "payant": 151,
+  "payant": 150,
   "inconnu": 0
  },
- "nouvelles": [
-  "qfap-125427",
-  "qfap-125438",
-  "qfap-125426",
-  "qfap-125423"
- ],
+ "nouvelles": [],
  "avec_affluence": 68,
  "expositions": [
-  {
-   "id": "qfap-123185",
-   "titre": "Des photographies aux Archives : pour quoi faire ?",
-   "resume": "Exposition gratuite présentée aux Archives de Paris dans le cadre du bicentenaire de la photographie",
-   "debut": "2026-09-17",
-   "fin": "2026-12-23",
-   "horaires": "Du jeudi 17 septembre 2026 au mercredi 23 décembre 2026 : mardi, mercredi, jeudi, vendredi de 13h30 à 17h30 lundi de 13h30 à 17h30",
-   "lieu": "Hall des Archives de Paris",
-   "adresse": "18 boulevard Sérurier, 75019 Paris",
-   "lat": 48.856578,
-   "lon": 2.351828,
-   "thematiques": [
-    "Photographie"
-   ],
-   "tarif": {
-    "type": "gratuit",
-    "prix_min": 0,
-    "billetterie": "https://archives.paris.fr/offres-culturelles/bicentenaire-de-la-photographie-2026-2027-aux-archvies-de-paris/des-photographies-aux-archives--pour-quoi-faire-"
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/09/04/huge-1ee51e45dedf509c40002aa20de36484.jpg",
-   "lien": "https://www.paris.fr/evenements/des-photographies-aux-archives-pour-quoi-faire-123185",
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-11-28"
-  },
-  {
-   "id": "qfap-127234",
-   "titre": "Exposition André Dauchez (1870-1948), du fleuve à l'océan",
-   "resume": "L'exposition « Du fleuve à l'océan » met en lumière le parcours d'André Dauchez, un paysagiste reconnu en France, particulièrement en Bretagne. Son œuvre révèle son attachement au Finistère et à Paris. Ce maître de la peinture était un artiste aux multiples facettes : graveur, illustrateur, photographe et navigateur. Il a su tracer son chemin au cœur d'une époque marquée par une modernité turbulen",
-   "debut": "2026-11-19",
-   "fin": "2026-12-23",
-   "horaires": "Du jeudi 19 novembre 2026 au mercredi 23 décembre 2026 : mardi, mercredi, jeudi, vendredi, samedi de 10h30 à 18h30",
-   "lieu": "galerie Les Montparnos",
-   "adresse": "5 rue Stanislas, 75006 Paris",
-   "lat": 48.843889017051,
-   "lon": 2.32846504185744,
-   "thematiques": [
-    "Photographie",
-    "Beaux-arts",
-    "Sciences & nature",
-    "Design, mode & arts déco"
-   ],
-   "tarif": {
-    "type": "gratuit",
-    "prix_min": 0
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/06/huge-ee014760e7bdfe764bbc5b0bc992b921.jpg",
-   "lien": "https://www.paris.fr/evenements/exposition-andre-dauchez-1870-1948-du-fleuve-a-l-ocean-127234",
-   "accessible": true,
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-11-07"
-  },
-  {
-   "id": "qfap-128356",
-   "titre": "Hokkaido à Paris : œuvres et collection d'hiver d'ARC+",
-   "resume": "Le collectif associatif ARC+ présente des œuvres et une collection d'hiver nées d'un voyage à Hokkaido, au nord du Japon.",
-   "debut": "2026-12-21",
-   "fin": "2026-12-23",
-   "horaires": "Du lundi 21 décembre 2026 au mercredi 23 décembre 2026 : lundi, mardi, mercredi, jeudi de 10h00 à 20h00",
-   "lieu": "118 Rue de Turenne",
-   "adresse": "118 Rue de Turenne, 75003 Paris",
-   "lat": 48.8634639879984,
-   "lon": 2.3647890250966,
-   "thematiques": [
-    "Art contemporain",
-    "Société & monde"
-   ],
-   "tarif": {
-    "type": "gratuit",
-    "prix_min": 0
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/26/huge-e39b1de1e830456e1e9c28178a1d8a87.jpg",
-   "lien": "https://www.paris.fr/evenements/hokkaido-a-paris-oeuvres-et-collection-d-hiver-d-arc-128356",
-   "accessible": true,
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-12-02"
-  },
-  {
-   "id": "qfap-127520",
-   "titre": "Là où le sol pousse",
-   "resume": "Une exploration artistique et sensorielle du monde des sols par Anaïs Tondeur et ses invités.",
-   "debut": "2026-11-25",
-   "fin": "2026-12-23",
-   "horaires": "Du mercredi 25 novembre 2026 au mercredi 23 décembre 2026 : jeudi de 11h00 à 21h00 mercredi, jeudi, vendredi, samedi, dimanche de 11h00 à 19h00",
-   "lieu": "261 blvd Raspail - Ancienne fondation Cartier",
-   "adresse": "261 boulevard Raspail, 75014 Paris",
-   "lat": 48.8375880051579,
-   "lon": 2.33152301159294,
-   "thematiques": [
-    "Photographie",
-    "Art contemporain",
-    "Société & monde"
-   ],
-   "tarif": {
-    "type": "payant",
-    "detail": "Tarifs Tarif normal : 9,50 € Tarif réduit : 5 euros Moins de 12 ans : Gratuit",
-    "prix_min": 5.0,
-    "reservation": true,
-    "billetterie": "https://www.billetweb.fr/la-ou-le-sol-pousse"
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/17/huge-aa2381c133c25a7ac6a017f05f54ce04.jpg",
-   "lien": "https://www.paris.fr/evenements/la-ou-le-sol-pousse-127520",
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-11-18"
-  },
-  {
-   "id": "qfap-126918",
-   "titre": "Un été sans fin — Exposition de Matthieu Bourgade",
-   "resume": "L’Atelier Severo présente « Un été sans fin », une exposition de peinture figurative de l'artiste peintre contemporain Matthieu Bourgade : des paysages peints en plein air, face au motif, ces deux dernières années.",
-   "debut": "2026-12-13",
-   "fin": "2026-12-23",
-   "horaires": "Du lundi 14 décembre 2026 au mercredi 23 décembre 2026 : lundi, mardi, mercredi, jeudi, vendredi, samedi, dimanche de 10h00 à 17h00",
-   "lieu": "Atelier Severo",
-   "adresse": "20 rue Severo, 75014 Paris",
-   "lat": 48.832593983427,
-   "lon": 2.32305100295835,
-   "thematiques": [
-    "Art contemporain",
-    "Beaux-arts",
-    "Sciences & nature",
-    "Architecture & ville"
-   ],
-   "tarif": {
-    "type": "gratuit",
-    "prix_min": 0,
-    "billetterie": "https://www.ateliersevero.com/"
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/02/huge-a0b895345a2441f3ee5557535955a0ce.jpg",
-   "lien": "https://www.paris.fr/evenements/un-ete-sans-fin-exposition-de-matthieu-bourgade-126918",
-   "accessible": true,
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-11-03"
-  },
-  {
-   "id": "qfap-112764",
-   "titre": "« LANCEL, Toujours », 150 ANS D'HISTOIRE À PORTÉ DE MAIN",
-   "resume": "« LANCEL, Toujours » - 150 ANS D'HISTOIRE À PORTÉ DE MAIN. Une exposition anniversaire, comme un voyage dans le temps.",
-   "debut": "2026-06-04",
-   "fin": "2026-12-23",
-   "horaires": "Du jeudi 04 juin 2026 au mercredi 23 décembre 2026 : lundi, mardi, mercredi, jeudi, vendredi, samedi, dimanche de 10h00 à 17h00",
-   "lieu": "LANCEL",
-   "adresse": "8, place de l'Opéra, 75009 Paris",
-   "lat": 48.8710550166997,
-   "lon": 2.33256898929019,
-   "thematiques": [
-    "Photographie",
-    "Histoire & patrimoine",
-    "Société & monde"
-   ],
-   "tarif": {
-    "type": "gratuit",
-    "prix_min": 0,
-    "reservation": true,
-    "billetterie": "https://lancel.com/fr/products/lancel-museum-visit"
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/05/29/huge-25ef782e6e7b9cc959d848e5c65af58d.jpg",
-   "lien": "https://www.paris.fr/evenements/lancel-toujours-150-ans-d-histoire-a-porte-de-main-une-exposition-anniversaire-comme-un-voyage-dans-le-temps-112764",
-   "accessible": true,
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-11-03"
-  },
   {
    "id": "qfap-125776",
    "titre": "Chris Lovasoa Kauffmann - Mammoth Steps",
@@ -258,7 +93,7 @@
    "resume": "Une visite guidée en famille, à la découverte de la nouvelle exposition temporaire du musée Bourdelle",
    "debut": "2026-10-14",
    "fin": "2026-12-24",
-   "horaires": "Le jeudi 24 décembre 2026 de 15h00 à 16h30 Le mercredi 23 décembre 2026 de 16h00 à 17h30",
+   "horaires": "Le jeudi 24 décembre 2026 de 15h00 à 16h30",
    "lieu": "Musée Bourdelle",
    "adresse": "18, rue Antoine Bourdelle, 75015 Paris",
    "lat": 48.842975,
@@ -2732,7 +2567,7 @@
    "resume": "Un atelier textile en famille, à la découverte de la technique du \"punch needle\".",
    "debut": "2026-12-23",
    "fin": "2027-01-17",
-   "horaires": "Le dimanche 17 janvier 2027 de 16h00 à 18h00 Le dimanche 10 janvier 2027 de 16h00 à 18h00 Le dimanche 03 janvier 2027 de 16h00 à 18h00 Le mercredi 30 décembre 2026 de 10h30 à 12h30 Le dimanche 27 décembre 2026 de 16h00 à 18h00 Le mercredi 23 décembre 2026 de 10h30 à 12h30",
+   "horaires": "Le dimanche 17 janvier 2027 de 16h00 à 18h00 Le dimanche 10 janvier 2027 de 16h00 à 18h00 Le dimanche 03 janvier 2027 de 16h00 à 18h00 Le mercredi 30 décembre 2026 de 10h30 à 12h30 Le dimanche 27 décembre 2026 de 16h00 à 18h00",
    "lieu": "Musée Bourdelle",
    "adresse": "18, rue Antoine Bourdelle, 75015 Paris",
    "lat": 48.842975,
