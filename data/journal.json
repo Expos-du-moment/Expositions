@@ -660,5 +660,14 @@
   "retirees": 6,
   "api_ok": true,
   "titres_ajoutes": []
+ },
+ {
+  "jour": "2026-12-25",
+  "total": 307,
+  "ajoutees": 0,
+  "retirees": 4,
+  "api_ok": false,
+  "erreur": "UnicodeDecodeError: 'utf-8' codec can't decode byte 0x8b in position 1: invalid start byte",
+  "titres_ajoutes": []
  }
 ]

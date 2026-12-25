@@ -1,128 +1,17 @@
 {
- "genere": "2026-12-24T12:46:13+00:00",
- "jour": "2026-12-24",
- "api_ok": true,
- "total": 311,
+ "genere": "2026-12-25T12:34:40+00:00",
+ "jour": "2026-12-25",
+ "api_ok": false,
+ "total": 307,
  "par_tarif": {
-  "gratuit": 150,
+  "gratuit": 147,
   "gratuit_sous_condition": 11,
-  "payant": 150,
+  "payant": 149,
   "inconnu": 0
  },
  "nouvelles": [],
- "avec_affluence": 68,
+ "avec_affluence": 67,
  "expositions": [
-  {
-   "id": "qfap-125776",
-   "titre": "Chris Lovasoa Kauffmann - Mammoth Steps",
-   "resume": "Le travail de Chris Lovasoa Kauffmann est une quête sur la transmission des savoirs et s’intéresse à la manière dont celui-ci se transforme selon sa diffusion, le contexte et la voix qui porte – ou se réapproprie – les récits.",
-   "debut": "2026-11-07",
-   "fin": "2026-12-24",
-   "horaires": "Du samedi 07 novembre 2026 au jeudi 24 décembre 2026 :",
-   "lieu": "Centre culturel suisse Paris",
-   "adresse": "32 rue des Francs-Bourgeois, 75003 Paris",
-   "lat": 48.8582709798861,
-   "lon": 2.35969903057426,
-   "thematiques": [
-    "Autres"
-   ],
-   "tarif": {
-    "type": "gratuit",
-    "prix_min": 0
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/10/09/huge-b620ddc4d9bb6abe3e154661062d9980.jpg",
-   "lien": "https://www.paris.fr/evenements/chris-lovasoa-kauffmann-mammoth-steps-125776",
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-11-03"
-  },
-  {
-   "id": "qfap-116280",
-   "titre": "Klodin Erb : première exposition personnelle en France",
-   "resume": "Explorant les émotions, les fantasmes et les grandes questions qui traversent nos existences, Klodin Erb présente sa première exposition personnelle en France. Nourrie par l’histoire de l’art, le théâtre, la mode ou la culture populaire, son oeuvre interroge nos désirs, nos inquiétudes et nos façons d’habiter le monde.",
-   "debut": "2026-09-19",
-   "fin": "2026-12-24",
-   "horaires": "Du samedi 19 septembre 2026 au jeudi 24 décembre 2026 : samedi, dimanche de 12h00 à 19h00 mardi, mercredi, jeudi, vendredi, dimanche de 14h00 à 19h00",
-   "lieu": "Centre culturel suisse Paris",
-   "adresse": "32 rue des Francs-Bourgeois, 75003 Paris",
-   "lat": 48.8582709798861,
-   "lon": 2.35969903057426,
-   "thematiques": [
-    "Art contemporain",
-    "Design, mode & arts déco",
-    "Société & monde"
-   ],
-   "tarif": {
-    "type": "gratuit",
-    "prix_min": 0,
-    "billetterie": "https://ccsparis.com/evenements/klodin-erb/"
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/07/15/huge-41172293ff748f95b818c775a96a189b.jpg",
-   "lien": "https://www.paris.fr/evenements/klodin-erb-premiere-exposition-personnelle-en-france-116280",
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-11-03"
-  },
-  {
-   "id": "qfap-126829",
-   "titre": "PM GALLERY - « Les Monstres tendres »",
-   "resume": "Du 5 novembre au 24 décembre 2026, PM GALLERY présente « Les Monstres tendres », une exposition collective réunissant Salvador Dalí, Max Ernst, Georges Spiro, Jean Marais, Niki de Saint Phalle, Catherine Gran et Ilya Fedotov-Fedorov. Entre surréalisme et création contemporaine, l’exposition explore la métamorphose, l’étrange et les frontières entre l’humain, l’animal et l’objet.",
-   "debut": "2026-11-06",
-   "fin": "2026-12-24",
-   "horaires": "Du vendredi 06 novembre 2026 au jeudi 24 décembre 2026 : mardi, mercredi, jeudi, vendredi, samedi de 12h00 à 19h00",
-   "lieu": "PM Gallery",
-   "adresse": "40, rue de seine, 75006 Paris",
-   "lat": 48.8550410134974,
-   "lon": 2.33669900444181,
-   "thematiques": [
-    "Art contemporain",
-    "Beaux-arts"
-   ],
-   "tarif": {
-    "type": "gratuit",
-    "prix_min": 0,
-    "billetterie": "https://pmgallery.fr/"
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/10/29/huge-5f443e86e12e3c549479dd2c8aef7a4b.jpg",
-   "lien": "https://www.paris.fr/evenements/pm-gallery-les-monstres-tendres-du-6-11-au-24-12-126829",
-   "accessible": true,
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-11-03"
-  },
-  {
-   "id": "qfap-125434",
-   "titre": "Silhouettes d'artistes : visites guidées de l'exposition « L’étoffe de l’artiste » en famille",
-   "resume": "Une visite guidée en famille, à la découverte de la nouvelle exposition temporaire du musée Bourdelle",
-   "debut": "2026-10-14",
-   "fin": "2026-12-24",
-   "horaires": "Le jeudi 24 décembre 2026 de 15h00 à 16h30",
-   "lieu": "Musée Bourdelle",
-   "adresse": "18, rue Antoine Bourdelle, 75015 Paris",
-   "lat": 48.842975,
-   "lon": 2.318588,
-   "thematiques": [
-    "Art contemporain",
-    "Jeunesse"
-   ],
-   "tarif": {
-    "type": "payant",
-    "detail": "Plein tarif : 7 € + billet de l'exposition Tarif réduit : 5 € + billet de l'exposition&nbsp;&nbsp;",
-    "prix_min": 5.0,
-    "reservation": true,
-    "billetterie": "https://www.billetterie-parismusees.paris.fr/selection/timeslotpass?productId=10229967371080"
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/10/05/huge-9d85269ff0c637768ed6c2e8d06bc731.jpg",
-   "lien": "https://www.paris.fr/evenements/silhouettes-d-artistes-visites-guidees-de-l-exposition-l-etoffe-de-l-artiste-en-famille-125434",
-   "accessible": true,
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-11-03",
-   "affluence": {
-    "visiteurs": 167414,
-    "annee": 2021,
-    "lieu": "musée Bourdelle",
-    "niveau": 0,
-    "score": 5.224,
-    "source": "Fréquentation des Musées de France (ministère de la Culture, data.gouv.fr)"
-   }
-  },
   {
    "id": "qfap-86111",
    "titre": "(Re)découvrez les musées de la Ville de Paris en famille !",
@@ -2617,8 +2506,6 @@
    },
    "lien": "https://www.grandpalais.fr/",
    "source": "Sélection manuelle",
-   "image": "https://cdn.paris.fr/qfapv4/2026/08/24/huge-8712ddf71774cfa8bb258d806081d969.jpg",
-   "horaires": "Du mercredi 23 septembre 2026 au dimanche 17 janvier 2027 : vendredi de 10h00 à 22h00 mardi, mercredi, jeudi, samedi, dimanche de 10h00 à 19h30",
    "vu_le": "2026-11-03"
   },
   {
@@ -3248,8 +3135,6 @@
    "a_verifier": true,
    "lien": "https://www.petitpalais.paris.fr/",
    "source": "Sélection manuelle",
-   "image": "https://cdn.paris.fr/qfapv4/2026/08/24/huge-11b9ea9a94d0166d2e65a1b99f8fb042.png",
-   "horaires": "Du mardi 15 septembre 2026 au dimanche 24 janvier 2027 : vendredi, samedi de 10h00 à 20h00 mardi, mercredi, jeudi, dimanche de 10h00 à 18h00",
    "vu_le": "2026-11-03",
    "affluence": {
     "visiteurs": 1459371,
@@ -3399,8 +3284,6 @@
    },
    "lien": "https://www.petitpalais.paris.fr/",
    "source": "Sélection manuelle",
-   "image": "https://cdn.paris.fr/qfapv4/2026/08/24/huge-684eac921ec901258807bb34d4c5e106.jpg",
-   "horaires": "Du mardi 20 octobre 2026 au dimanche 24 janvier 2027 : vendredi, samedi de 10h00 à 20h00 mardi, mercredi, jeudi, dimanche de 10h00 à 18h00",
    "vu_le": "2026-11-03",
    "affluence": {
     "visiteurs": 1459371,
@@ -3982,8 +3865,6 @@
    },
    "lien": "https://www.musee-orsay.fr/",
    "source": "Sélection manuelle",
-   "image": "https://cdn.paris.fr/qfapv4/2026/08/24/huge-0066fdb5b77c183fab979b53a0857b04.jpg",
-   "horaires": "Du mardi 06 octobre 2026 au dimanche 31 janvier 2027 : jeudi de 09h30 à 21h45 mardi, mercredi, vendredi, samedi, dimanche de 09h30 à 18h00",
    "vu_le": "2026-11-03",
    "affluence": {
     "visiteurs": 3751141,
@@ -4147,8 +4028,6 @@
    "a_verifier": true,
    "lien": "https://www.louvre.fr/",
    "source": "Sélection manuelle",
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/09/huge-6d28661d0d6504bf1d9581a471fd8430.png",
-   "horaires": "Du mercredi 07 octobre 2026 au lundi 25 janvier 2027 : mercredi, vendredi de 09h00 à 21h00 lundi, jeudi, samedi, dimanche de 09h00 à 18h00",
    "vu_le": "2026-11-03",
    "affluence": {
     "visiteurs": 9101874,
@@ -5283,8 +5162,6 @@
    },
    "lien": "https://www.musee-orsay.fr/",
    "source": "Sélection manuelle",
-   "image": "https://cdn.paris.fr/qfapv4/2026/08/24/huge-fad1c524e0d7feb4896cb9a36c60a19f.jpg",
-   "horaires": "Du mardi 20 octobre 2026 au dimanche 21 février 2027 : jeudi de 09h30 à 21h45 mardi, mercredi, vendredi, samedi, dimanche de 09h30 à 18h00",
    "vu_le": "2026-11-03",
    "affluence": {
     "visiteurs": 3751141,
@@ -5979,8 +5856,6 @@
    },
    "lien": "https://www.fondationlouisvuitton.fr/",
    "source": "Sélection manuelle",
-   "image": "https://cdn.paris.fr/qfapv4/2026/08/24/huge-91377d89642923086fd91eba71b6f3ff.png",
-   "horaires": "Du vendredi 09 octobre 2026 au lundi 08 mars 2027 : samedi, dimanche de 11h00 à 19h00 lundi, mercredi, jeudi, vendredi de 12h00 à 19h00",
    "vu_le": "2026-11-03",
    "affluence": {
     "visiteurs": 1208173,
@@ -6783,8 +6658,6 @@
    "a_verifier": true,
    "lien": "https://www.petitpalais.paris.fr/",
    "source": "Sélection manuelle",
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/10/huge-fc33a30be63c5e53a7cc5e429ad7c1be.png",
-   "horaires": "Du mardi 10 novembre 2026 au dimanche 25 avril 2027 : vendredi, samedi de 10h00 à 20h00 mardi, mercredi, jeudi, dimanche de 10h00 à 18h00",
    "vu_le": "2026-11-03",
    "affluence": {
     "visiteurs": 1459371,
