@@ -1,10 +1,10 @@
 {
- "genere": "2026-12-25T12:34:40+00:00",
- "jour": "2026-12-25",
+ "genere": "2026-12-26T11:54:32+00:00",
+ "jour": "2026-12-26",
  "api_ok": false,
- "total": 307,
+ "total": 306,
  "par_tarif": {
-  "gratuit": 147,
+  "gratuit": 146,
   "gratuit_sous_condition": 11,
   "payant": 149,
   "inconnu": 0
@@ -12,30 +12,6 @@
  "nouvelles": [],
  "avec_affluence": 67,
  "expositions": [
-  {
-   "id": "qfap-86111",
-   "titre": "(Re)découvrez les musées de la Ville de Paris en famille !",
-   "resume": "Rendez-vous chaque mois dans un des musées de la Ville de Paris pour un week-end festif et gratuit spécialement dédié au public familial.",
-   "debut": "2026-01-24",
-   "fin": "2026-12-25",
-   "horaires": "Du samedi 24 janvier 2026 au vendredi 25 décembre 2026 :",
-   "lat": 48.856578,
-   "lon": 2.351828,
-   "thematiques": [
-    "Architecture & ville",
-    "Jeunesse"
-   ],
-   "tarif": {
-    "type": "gratuit",
-    "detail": "Modalités de réservations détaillées en fonction des lieux.&nbsp;",
-    "prix_min": 0,
-    "reservation": true
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2025/12/01/huge-ae28802342fa5e76516f023c01128ec3.png",
-   "lien": "https://www.paris.fr/evenements/re-decouvrez-les-musees-de-la-ville-de-paris-en-famille-86111",
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-11-03"
-  },
   {
    "id": "qfap-124520",
    "titre": "Marché de Noël Notre Dame",

@@ -669,5 +669,14 @@
   "api_ok": false,
   "erreur": "UnicodeDecodeError: 'utf-8' codec can't decode byte 0x8b in position 1: invalid start byte",
   "titres_ajoutes": []
+ },
+ {
+  "jour": "2026-12-26",
+  "total": 306,
+  "ajoutees": 0,
+  "retirees": 1,
+  "api_ok": false,
+  "erreur": "UnicodeDecodeError: 'utf-8' codec can't decode byte 0x8b in position 1: invalid start byte",
+  "titres_ajoutes": []
  }
 ]
