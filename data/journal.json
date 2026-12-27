@@ -678,5 +678,16 @@
   "api_ok": false,
   "erreur": "UnicodeDecodeError: 'utf-8' codec can't decode byte 0x8b in position 1: invalid start byte",
   "titres_ajoutes": []
+ },
+ {
+  "jour": "2026-12-27",
+  "total": 307,
+  "ajoutees": 2,
+  "retirees": 1,
+  "api_ok": true,
+  "titres_ajoutes": [
+   "Exposition \"Les grandes traversées\"",
+   "Exposition \"Bonjour demain\" par les éditions \"On ne compte pas pour du beurre\""
+  ]
  }
 ]

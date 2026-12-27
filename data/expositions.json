@@ -1,15 +1,18 @@
 {
- "genere": "2026-12-26T11:54:32+00:00",
- "jour": "2026-12-26",
- "api_ok": false,
- "total": 306,
+ "genere": "2026-12-27T12:02:50+00:00",
+ "jour": "2026-12-27",
+ "api_ok": true,
+ "total": 307,
  "par_tarif": {
-  "gratuit": 146,
+  "gratuit": 147,
   "gratuit_sous_condition": 11,
   "payant": 149,
   "inconnu": 0
  },
- "nouvelles": [],
+ "nouvelles": [
+  "qfap-130275",
+  "qfap-130274"
+ ],
  "avec_affluence": 67,
  "expositions": [
   {
@@ -199,7 +202,7 @@
    "resume": "Quel meilleur endroit que le Musée en Herbe — lieu ludique, joyeux et intergénérationnel — pour célébrer les 30 ans de Pokémon ?",
    "debut": "2026-04-16",
    "fin": "2026-12-31",
-   "horaires": "Du jeudi 16 avril 2026 au jeudi 31 décembre 2026 : lundi, mardi, mercredi, jeudi, vendredi, samedi, dimanche de 10h00 à 19h00 Fermé le vendredi 25 décembre 2026",
+   "horaires": "Du jeudi 16 avril 2026 au jeudi 31 décembre 2026 : lundi, mardi, mercredi, jeudi, vendredi, samedi, dimanche de 10h00 à 19h00",
    "lieu": "Musée en herbe",
    "adresse": "23, rue de l'Arbre-Sec, 75001 Paris",
    "lat": 48.8600868774336,
@@ -240,31 +243,6 @@
    "lien": "https://www.paris.fr/evenements/andre-malraux-le-programme-a-l-occasion-du-cinquantenaire-de-sa-disparition-126437",
    "source": "Que faire à Paris (Open Data Ville de Paris)",
    "vu_le": "2026-11-03"
-  },
-  {
-   "id": "qfap-127173",
-   "titre": "Avec une légère intimité : Madeleine Malraux, pianiste",
-   "resume": "Une exposition à partir du livre éponyme de Céline Malraux. Visite commentée samedi 14 novembre à 14h30, sur inscription.",
-   "debut": "2026-10-01",
-   "fin": "2026-12-31",
-   "horaires": "Du jeudi 01 octobre 2026 au jeudi 31 décembre 2026 :",
-   "lieu": "Bibliothèque André Malraux",
-   "adresse": "112 rue de Rennes, 75006 Paris",
-   "lat": 48.847914,
-   "lon": 2.327471,
-   "thematiques": [
-    "Photographie"
-   ],
-   "tarif": {
-    "type": "gratuit",
-    "detail": "Entrée libre. 4 e étage.&nbsp; &nbsp;Visite commentée, sur inscription.&nbsp;",
-    "prix_min": 0
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/06/27/huge-f6e027218a41f5e54f1e4a1855feabf2.jpg",
-   "lien": "https://www.paris.fr/evenements/avec-une-legere-intimite-madeleine-malraux-pianiste-127173",
-   "accessible": true,
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-11-06"
   },
   {
    "id": "qfap-125521",
@@ -930,33 +908,6 @@
    }
   },
   {
-   "id": "qfap-124908",
-   "titre": "Kennedy Yanko. Ce qui nous rassemble",
-   "resume": "Artiste américaine de renom, Kennedy Yanko présente un ensemble inédit d’œuvres en regard des moulages de la Cité.",
-   "debut": "2026-10-16",
-   "fin": "2027-01-03",
-   "horaires": "Du vendredi 16 octobre 2026 au dimanche 03 janvier 2027 : jeudi de 11h00 à 21h00 lundi, mercredi, vendredi, samedi, dimanche de 11h00 à 19h00",
-   "lieu": "Cité de l'architecture et du patrimoine",
-   "adresse": "1, place du Trocadéro et du 11 Novembre, 75016 Paris",
-   "lat": 48.8629049988756,
-   "lon": 2.28834196100399,
-   "thematiques": [
-    "Art contemporain"
-   ],
-   "tarif": {
-    "type": "payant",
-    "detail": "De 0 à 13 euros.",
-    "prix_min": 13.0,
-    "reservation": true,
-    "billetterie": "https://billetterie.citedelarchitecture.fr/Exhibitions/Register?ID=88e54dde-aa8d-ed11-a2dd-b6a507c45f96"
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/12/huge-db36fafb47c3d649e83d3f85d1e8c23c.jpg",
-   "lien": "https://www.paris.fr/evenements/kennedy-yanco-124908",
-   "accessible": true,
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-12-04"
-  },
-  {
    "id": "qfap-127436",
    "titre": "Kennedy Yanko. Ce qui nous rassemble",
    "resume": "Dans le cadre du programme dédié au dialogue entre l’architecture et l'art contemporain, la Cité de l’architecture et du patrimoine invite Kennedy Yanko, artiste américaine de premier plan, à investir ses espaces. Elle y présente un ensemble inédit de sculptures conçu en résonance avec les moulages de la galerie Carlu, offrant un regard contemporain sur cet espace.",
@@ -984,6 +935,33 @@
    "lien": "https://www.paris.fr/evenements/kennedy-yanko-ce-qui-nous-rassemble-127436",
    "source": "Que faire à Paris (Open Data Ville de Paris)",
    "vu_le": "2026-11-13"
+  },
+  {
+   "id": "qfap-124908",
+   "titre": "Kennedy Yanko. Ce qui nous rassemble",
+   "resume": "Artiste américaine de renom, Kennedy Yanko présente un ensemble inédit d’œuvres en regard des moulages de la Cité.",
+   "debut": "2026-10-16",
+   "fin": "2027-01-03",
+   "horaires": "Du vendredi 16 octobre 2026 au dimanche 03 janvier 2027 : jeudi de 11h00 à 21h00 lundi, mercredi, vendredi, samedi, dimanche de 11h00 à 19h00",
+   "lieu": "Cité de l'architecture et du patrimoine",
+   "adresse": "1, place du Trocadéro et du 11 Novembre, 75016 Paris",
+   "lat": 48.8629049988756,
+   "lon": 2.28834196100399,
+   "thematiques": [
+    "Art contemporain"
+   ],
+   "tarif": {
+    "type": "payant",
+    "detail": "De 0 à 13 euros.",
+    "prix_min": 13.0,
+    "reservation": true,
+    "billetterie": "https://billetterie.citedelarchitecture.fr/Exhibitions/Register?ID=88e54dde-aa8d-ed11-a2dd-b6a507c45f96"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/11/12/huge-db36fafb47c3d649e83d3f85d1e8c23c.jpg",
+   "lien": "https://www.paris.fr/evenements/kennedy-yanco-124908",
+   "accessible": true,
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-04"
   },
   {
    "id": "qfap-113112",
@@ -2482,6 +2460,8 @@
    },
    "lien": "https://www.grandpalais.fr/",
    "source": "Sélection manuelle",
+   "image": "https://cdn.paris.fr/qfapv4/2026/08/24/huge-8712ddf71774cfa8bb258d806081d969.jpg",
+   "horaires": "Du mercredi 23 septembre 2026 au dimanche 17 janvier 2027 : vendredi de 10h00 à 22h00 mardi, mercredi, jeudi, samedi, dimanche de 10h00 à 19h30",
    "vu_le": "2026-11-03"
   },
   {
@@ -3111,6 +3091,8 @@
    "a_verifier": true,
    "lien": "https://www.petitpalais.paris.fr/",
    "source": "Sélection manuelle",
+   "image": "https://cdn.paris.fr/qfapv4/2026/08/24/huge-11b9ea9a94d0166d2e65a1b99f8fb042.png",
+   "horaires": "Du mardi 15 septembre 2026 au dimanche 24 janvier 2027 : vendredi, samedi de 10h00 à 20h00 mardi, mercredi, jeudi, dimanche de 10h00 à 18h00",
    "vu_le": "2026-11-03",
    "affluence": {
     "visiteurs": 1459371,
@@ -3260,6 +3242,8 @@
    },
    "lien": "https://www.petitpalais.paris.fr/",
    "source": "Sélection manuelle",
+   "image": "https://cdn.paris.fr/qfapv4/2026/08/24/huge-684eac921ec901258807bb34d4c5e106.jpg",
+   "horaires": "Du mardi 20 octobre 2026 au dimanche 24 janvier 2027 : vendredi, samedi de 10h00 à 20h00 mardi, mercredi, jeudi, dimanche de 10h00 à 18h00",
    "vu_le": "2026-11-03",
    "affluence": {
     "visiteurs": 1459371,
@@ -3551,6 +3535,31 @@
    "vu_le": "2026-12-17"
   },
   {
+   "id": "qfap-127173",
+   "titre": "Avec une légère intimité : Madeleine Malraux, pianiste",
+   "resume": "Prolongation de l'exposition à partir du livre éponyme de Céline Malraux.",
+   "debut": "2026-10-01",
+   "fin": "2027-01-30",
+   "horaires": "Du jeudi 01 octobre 2026 au samedi 30 janvier 2027 :",
+   "lieu": "Bibliothèque André Malraux",
+   "adresse": "112 rue de Rennes, 75006 Paris",
+   "lat": 48.847914,
+   "lon": 2.327471,
+   "thematiques": [
+    "Photographie"
+   ],
+   "tarif": {
+    "type": "gratuit",
+    "detail": "Entrée libre. 4 e étage.&nbsp;",
+    "prix_min": 0
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/06/27/huge-f6e027218a41f5e54f1e4a1855feabf2.jpg",
+   "lien": "https://www.paris.fr/evenements/avec-une-legere-intimite-madeleine-malraux-pianiste-127173",
+   "accessible": true,
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-11-06"
+  },
+  {
    "id": "qfap-129212",
    "titre": "Livres d'artistes : Atelier « Dessin au pochoir »",
    "resume": "La médiathèque Marguerite Duras possède une collection de 400 livres d’artistes qui s’articule autour de pièces uniques, de tirages limités et d’éditions rares.",
@@ -3746,7 +3755,7 @@
    "resume": "« L’été m’évoque une multitude de moments simples mais précieux mêlés à des souvenirs d’enfance : mon grand-père, à bord de son petit voilier, m’apprenant le nom des nuages, les parfums mêlés de résine et d’iode, la lumière filtrant à travers les pins, les reflets dansant à la surface de l’eau. »",
    "debut": "2026-11-27",
    "fin": "2027-01-31",
-   "horaires": "Du vendredi 27 novembre 2026 au dimanche 31 janvier 2027 : dimanche de 11h00 à 19h30 lundi, mardi, jeudi, vendredi, samedi de 10h30 à 19h30 Fermé le vendredi 01 janvier 2027 Fermé le vendredi 25 décembre 2026",
+   "horaires": "Du vendredi 27 novembre 2026 au dimanche 31 janvier 2027 : dimanche de 11h00 à 19h30 lundi, mardi, jeudi, vendredi, samedi de 10h30 à 19h30 Fermé le vendredi 01 janvier 2027",
    "lieu": "Artazart",
    "adresse": "83 quai de Valmy, 75010 Paris",
    "lat": 48.8726920023899,
@@ -3841,6 +3850,8 @@
    },
    "lien": "https://www.musee-orsay.fr/",
    "source": "Sélection manuelle",
+   "image": "https://cdn.paris.fr/qfapv4/2026/08/24/huge-0066fdb5b77c183fab979b53a0857b04.jpg",
+   "horaires": "Du mardi 06 octobre 2026 au dimanche 31 janvier 2027 : jeudi de 09h30 à 21h45 mardi, mercredi, vendredi, samedi, dimanche de 09h30 à 18h00",
    "vu_le": "2026-11-03",
    "affluence": {
     "visiteurs": 3751141,
@@ -4004,6 +4015,8 @@
    "a_verifier": true,
    "lien": "https://www.louvre.fr/",
    "source": "Sélection manuelle",
+   "image": "https://cdn.paris.fr/qfapv4/2026/11/09/huge-6d28661d0d6504bf1d9581a471fd8430.png",
+   "horaires": "Du mercredi 07 octobre 2026 au lundi 25 janvier 2027 : mercredi, vendredi de 09h00 à 21h00 lundi, jeudi, samedi, dimanche de 09h00 à 18h00",
    "vu_le": "2026-11-03",
    "affluence": {
     "visiteurs": 9101874,
@@ -4161,6 +4174,29 @@
    "accessible": true,
    "source": "Que faire à Paris (Open Data Ville de Paris)",
    "vu_le": "2026-12-03"
+  },
+  {
+   "id": "qfap-130275",
+   "titre": "Exposition \"Les grandes traversées\"",
+   "resume": "Présentation du travail architectural de Tinhinane Chenene, développé à partir du projet du site partagé par la médiathèque et la Maison des Réfugiés.",
+   "debut": "2027-01-07",
+   "fin": "2027-02-04",
+   "horaires": "Du jeudi 07 janvier 2027 au jeudi 04 février 2027 :",
+   "lieu": "Médiathèque James Baldwin",
+   "adresse": "10 Bis rue Henri Ribière, 75019 Paris",
+   "lat": 48.876568,
+   "lon": 2.395622,
+   "thematiques": [
+    "Jeunesse"
+   ],
+   "tarif": {
+    "type": "gratuit",
+    "prix_min": 0
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/26/huge-44e4b2ba1b39c773c7ed7545ec7e961c.jpg",
+   "lien": "https://www.paris.fr/evenements/exposition-les-grandes-traversees-130275",
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-27"
   },
   {
    "id": "qfap-128648",
@@ -4433,32 +4469,6 @@
    }
   },
   {
-   "id": "qfap-128209",
-   "titre": "Exposition : Matière du mouvement / Mouvement de la matière",
-   "resume": "Le mouvement produit des formes, celles ci peuvent elles à leur tour susciter mouvement, perception et transformation ? C'est à travers un dialogue des pratiques de Nicole Gruyer, danseuse-chorégraphe et plasticienne et de Bertrand Gruyer, photographe que cette interrogation tentera de trouver des ébauches de réponse. Vernissage le jeudi 4 février de 18h30 à 21h.",
-   "debut": "2027-01-30",
-   "fin": "2027-02-10",
-   "horaires": "Du samedi 30 janvier 2027 au mercredi 10 février 2027 : dimanche de 12h00 à 19h00 samedi de 13h00 à 20h00 lundi, mardi, mercredi, jeudi, vendredi de 16h00 à 20h00",
-   "lieu": "Galerie du Montparnasse",
-   "adresse": "55 rue de Montparnasse, 75014 Paris",
-   "lat": 48.842093,
-   "lon": 2.325682,
-   "thematiques": [
-    "Photographie",
-    "Art contemporain"
-   ],
-   "tarif": {
-    "type": "gratuit",
-    "detail": "Vernissage le Jeudi 4 Février de 18h30 à 21h.",
-    "prix_min": 0
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/26/huge-05da3478661c5746a351242ffe9ab655.jpg",
-   "lien": "https://www.paris.fr/evenements/exposition-matiere-du-mouvement-mouvement-de-la-matiere-128209",
-   "accessible": true,
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-12-21"
-  },
-  {
    "id": "qfap-124048",
    "titre": "RENVERSER LA TABLE avec Victoire Tuaillon – Comment désarmer ceux qui veulent la guerre ?",
    "resume": "Face à tous les malheurs du monde, le découragement nous guette. Vers quelles formes d’engagement et de militantisme faut-il se tourner si on veut agir pour un monde meilleur ? Est-il possible de militer sans violence et de lutter sans sectarisme ? A son micro, Victoire Tuaillon invite militant·es et chercheureuses à s’exprimer sans jargon ni tabous pour des enregistrements en public de son podcas",
@@ -4685,33 +4695,6 @@
    }
   },
   {
-   "id": "qfap-117961",
-   "titre": "Remportez des billets pour l'expo « Un vestiaire à soi. Féminités dissidentes au XIXe siècle »",
-   "resume": "Cet automne, le Palais Galliera présente l’exposition « Un vestiaire à soi. Féminités dissidentes au 19e siècle » et met en lumière un phénomène encore largement méconnu : l’appropriation, par les femmes du 19e siècle, des codes vestimentaires masculins de leur temps.",
-   "debut": "2026-09-26",
-   "fin": "2027-02-14",
-   "horaires": "Du samedi 26 septembre 2026 au dimanche 14 février 2027 : vendredi de 10h00 à 21h00 mardi, mercredi, jeudi, samedi, dimanche de 10h00 à 18h00",
-   "lieu": "Palais Galliera - musée de la Mode de Paris",
-   "adresse": "10 avenue Pierre 1er de Serbie, 75016 Paris",
-   "lat": 48.865964,
-   "lon": 2.296443,
-   "thematiques": [
-    "Histoire & patrimoine"
-   ],
-   "tarif": {
-    "type": "payant",
-    "detail": "De 0 à 14 euros.",
-    "prix_min": 14.0,
-    "reservation": true,
-    "billetterie": "https://www.palaisgalliera.paris.fr/expositions/un-vestiaire-soi-feminites-dissidentes-au-19e-siecle"
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/08/24/huge-9f45228083f26c55bb0086929745c331.jpg",
-   "lien": "https://www.paris.fr/evenements/un-vestiaire-a-soi-feminites-dissidentes-au-19e-siecle-117961",
-   "accessible": true,
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-11-03"
-  },
-  {
    "id": "qfap-117953",
    "titre": "Toi et ta bande. Exposition collective",
    "resume": "L’exposition « Toi et ta bande » rassemble des pratiques d’artistes et de collectifs situé·es sur des territoires variés – campagne, haute montagne, insularité – et dont le point commun est de choisir d’être à l’écart des centres urbains.",
@@ -4796,6 +4779,33 @@
     "score": 3.913,
     "source": "Fréquentation des Musées de France (ministère de la Culture, data.gouv.fr)"
    }
+  },
+  {
+   "id": "qfap-117961",
+   "titre": "« Un vestiaire à soi. Féminités dissidentes au XIXe siècle »",
+   "resume": "Cet automne, le Palais Galliera présente l’exposition « Un vestiaire à soi. Féminités dissidentes au 19e siècle » et met en lumière un phénomène encore largement méconnu : l’appropriation, par les femmes du 19e siècle, des codes vestimentaires masculins de leur temps.",
+   "debut": "2026-09-26",
+   "fin": "2027-02-14",
+   "horaires": "Du samedi 26 septembre 2026 au dimanche 14 février 2027 : vendredi de 10h00 à 21h00 mardi, mercredi, jeudi, samedi, dimanche de 10h00 à 18h00",
+   "lieu": "Palais Galliera - musée de la Mode de Paris",
+   "adresse": "10 avenue Pierre 1er de Serbie, 75016 Paris",
+   "lat": 48.865964,
+   "lon": 2.296443,
+   "thematiques": [
+    "Histoire & patrimoine"
+   ],
+   "tarif": {
+    "type": "payant",
+    "detail": "De 0 à 14 euros.",
+    "prix_min": 14.0,
+    "reservation": true,
+    "billetterie": "https://www.palaisgalliera.paris.fr/expositions/un-vestiaire-soi-feminites-dissidentes-au-19e-siecle"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/08/24/huge-9f45228083f26c55bb0086929745c331.jpg",
+   "lien": "https://www.paris.fr/evenements/un-vestiaire-a-soi-feminites-dissidentes-au-19e-siecle-117961",
+   "accessible": true,
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-11-03"
   },
   {
    "id": "qfap-116717",
@@ -5138,6 +5148,8 @@
    },
    "lien": "https://www.musee-orsay.fr/",
    "source": "Sélection manuelle",
+   "image": "https://cdn.paris.fr/qfapv4/2026/08/24/huge-fad1c524e0d7feb4896cb9a36c60a19f.jpg",
+   "horaires": "Du mardi 20 octobre 2026 au dimanche 21 février 2027 : jeudi de 09h30 à 21h45 mardi, mercredi, vendredi, samedi, dimanche de 09h30 à 18h00",
    "vu_le": "2026-11-03",
    "affluence": {
     "visiteurs": 3751141,
@@ -5314,6 +5326,29 @@
    "lien": "https://www.paris.fr/evenements/l-universite-paris-cite-devoile-l-exposition-la-couleur-de-nos-metiers-a-travers-l-objectif-du-photographe-pascal-maitre-123864",
    "source": "Que faire à Paris (Open Data Ville de Paris)",
    "vu_le": "2026-11-03"
+  },
+  {
+   "id": "qfap-130274",
+   "titre": "Exposition \"Bonjour demain\" par les éditions \"On ne compte pas pour du beurre\"",
+   "resume": "Cette exposition réunit les univers artistiques de Clémence Monnet et Élodie Maulucci à travers des œuvres issues des albums On n’est pas petits et Bonjour poésies, publiés aux éditions On ne compte pas pour du beurre.",
+   "debut": "2027-01-15",
+   "fin": "2027-02-27",
+   "horaires": "Du vendredi 15 janvier 2027 au samedi 27 février 2027 :",
+   "lieu": "Médiathèque James Baldwin",
+   "adresse": "10 Bis rue Henri Ribière, 75019 Paris",
+   "lat": 48.876568,
+   "lon": 2.395622,
+   "thematiques": [
+    "Jeunesse"
+   ],
+   "tarif": {
+    "type": "gratuit",
+    "prix_min": 0
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/26/huge-5c888cc650c8df367e4accba4784481a.jpg",
+   "lien": "https://www.paris.fr/evenements/exposition-bonjour-demain-par-les-editions-on-ne-compte-pas-pour-du-beurre-130274",
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-27"
   },
   {
    "id": "qfap-128255",
@@ -5832,6 +5867,8 @@
    },
    "lien": "https://www.fondationlouisvuitton.fr/",
    "source": "Sélection manuelle",
+   "image": "https://cdn.paris.fr/qfapv4/2026/08/24/huge-91377d89642923086fd91eba71b6f3ff.png",
+   "horaires": "Du vendredi 09 octobre 2026 au lundi 08 mars 2027 : samedi, dimanche de 11h00 à 19h00 lundi, mercredi, jeudi, vendredi de 12h00 à 19h00",
    "vu_le": "2026-11-03",
    "affluence": {
     "visiteurs": 1208173,
@@ -5934,7 +5971,7 @@
    "resume": "Le Grand Palais présente cet hiver une exposition inédite en Europe de Mika Ninagawa, figure majeure des arts visuels japonais. À travers photographies, vidéos et installations, son univers se déploie à grande échelle, invitant le regard à franchir les seuils d’un monde intensément sensible.",
    "debut": "2026-12-16",
    "fin": "2027-03-20",
-   "horaires": "Du mercredi 16 décembre 2026 au dimanche 21 mars 2027 : vendredi de 10h00 à 22h00 mardi, mercredi, jeudi, samedi de 10h00 à 19h30 Fermé le vendredi 25 décembre 2026",
+   "horaires": "Du mercredi 16 décembre 2026 au dimanche 21 mars 2027 : vendredi de 10h00 à 22h00 mardi, mercredi, jeudi, samedi de 10h00 à 19h30",
    "lieu": "Grand Palais",
    "adresse": "Avenue Winston Churchill, 75008 Paris",
    "lat": 48.8659118578112,
@@ -6634,6 +6671,8 @@
    "a_verifier": true,
    "lien": "https://www.petitpalais.paris.fr/",
    "source": "Sélection manuelle",
+   "image": "https://cdn.paris.fr/qfapv4/2026/11/10/huge-fc33a30be63c5e53a7cc5e429ad7c1be.png",
+   "horaires": "Du mardi 10 novembre 2026 au dimanche 25 avril 2027 : vendredi, samedi de 10h00 à 20h00 mardi, mercredi, jeudi, dimanche de 10h00 à 18h00",
    "vu_le": "2026-11-03",
    "affluence": {
     "visiteurs": 1459371,
