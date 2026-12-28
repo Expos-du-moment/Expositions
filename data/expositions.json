@@ -1,70 +1,20 @@
 {
- "genere": "2026-12-27T12:02:50+00:00",
- "jour": "2026-12-27",
+ "genere": "2026-12-28T14:48:16+00:00",
+ "jour": "2026-12-28",
  "api_ok": true,
  "total": 307,
  "par_tarif": {
-  "gratuit": 147,
+  "gratuit": 146,
   "gratuit_sous_condition": 11,
-  "payant": 149,
+  "payant": 150,
   "inconnu": 0
  },
  "nouvelles": [
-  "qfap-130275",
-  "qfap-130274"
+  "qfap-130282",
+  "qfap-128209"
  ],
  "avec_affluence": 67,
  "expositions": [
-  {
-   "id": "qfap-124520",
-   "titre": "Marché de Noël Notre Dame",
-   "resume": "Marché de Noël traditionnel avec exposants et artisans français.",
-   "debut": "2026-11-26",
-   "fin": "2026-12-27",
-   "horaires": "Du jeudi 26 novembre 2026 au dimanche 27 décembre 2026 : vendredi, samedi de 10h00 à 21h00 lundi, mardi, mercredi, jeudi, dimanche de 10h00 à 20h00",
-   "lieu": "Square René Viviani",
-   "adresse": "2 rue du Fouarre, 75005 Paris",
-   "lat": 48.8518410124126,
-   "lon": 2.34770603587279,
-   "thematiques": [
-    "Autres"
-   ],
-   "tarif": {
-    "type": "gratuit",
-    "prix_min": 0
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/09/21/huge-cf86740db8790a32ac3c23a3dcf10fe5.jpeg",
-   "lien": "https://www.paris.fr/evenements/marche-de-noel-notre-dame-124520",
-   "accessible": true,
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-11-03"
-  },
-  {
-   "id": "qfap-123252",
-   "titre": "Quinzaine de l'accessibilité et de l'inclusion : exposition \"ce corps qui échappe\" de Hélène Mastrandréas",
-   "resume": "L'exposition « Ce corps qui échappe » présente une série photographique qui montre le handicap invisible.",
-   "debut": "2026-09-16",
-   "fin": "2026-12-27",
-   "horaires": "Du mercredi 16 septembre 2026 au dimanche 27 décembre 2026 : lundi, mardi, mercredi, jeudi, vendredi, samedi, dimanche de 00h00 à 23h59",
-   "lieu": "Mairie de Paris Centre",
-   "adresse": "2 rue Eugene Spuller, 75003 Paris",
-   "lat": 48.863896,
-   "lon": 2.361744,
-   "thematiques": [
-    "Photographie",
-    "Art contemporain"
-   ],
-   "tarif": {
-    "type": "gratuit",
-    "detail": "7J/7 24H/24",
-    "prix_min": 0
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/09/07/huge-982546b83f722a2682ae0fedf7e2bf4c.jpg",
-   "lien": "https://www.paris.fr/evenements/quinzaine-de-l-accessibilite-et-de-l-inclusion-exposition-ce-corps-qui-echappe-de-helene-mastrandreas-123252",
-   "accessible": true,
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-11-03"
-  },
   {
    "id": "qfap-124102",
    "titre": "Expo Photos : La fièvre du samedi soir à la MDPH de Paris",
@@ -2410,7 +2360,7 @@
    "resume": "Un atelier textile en famille, à la découverte de la technique du \"punch needle\".",
    "debut": "2026-12-23",
    "fin": "2027-01-17",
-   "horaires": "Le dimanche 17 janvier 2027 de 16h00 à 18h00 Le dimanche 10 janvier 2027 de 16h00 à 18h00 Le dimanche 03 janvier 2027 de 16h00 à 18h00 Le mercredi 30 décembre 2026 de 10h30 à 12h30 Le dimanche 27 décembre 2026 de 16h00 à 18h00",
+   "horaires": "Le dimanche 17 janvier 2027 de 16h00 à 18h00 Le dimanche 10 janvier 2027 de 16h00 à 18h00 Le dimanche 03 janvier 2027 de 16h00 à 18h00 Le mercredi 30 décembre 2026 de 10h30 à 12h30",
    "lieu": "Musée Bourdelle",
    "adresse": "18, rue Antoine Bourdelle, 75015 Paris",
    "lat": 48.842975,
@@ -2544,7 +2494,7 @@
    "resume": "Après une découverte de l'exposition « L’étoffe de l’artiste », cousez à la main votre faluche d'artiste !",
    "debut": "2026-12-27",
    "fin": "2027-01-17",
-   "horaires": "Le dimanche 17 janvier 2027 de 10h30 à 12h30 Le dimanche 27 décembre 2026 de 10h30 à 12h30",
+   "horaires": "Le dimanche 17 janvier 2027 de 10h30 à 12h30",
    "lieu": "Musée Bourdelle",
    "adresse": "18, rue Antoine Bourdelle, 75015 Paris",
    "lat": 48.842975,
@@ -2640,7 +2590,7 @@
    "resume": "Après une découverte de l'exposition temporaire « L’étoffe de l’artiste », réalisez la silhouette de votre artiste !",
    "debut": "2026-12-22",
    "fin": "2027-01-17",
-   "horaires": "Le dimanche 17 janvier 2027 de 10h30 à 12h00 Le dimanche 10 janvier 2027 de 10h30 à 12h00 Le dimanche 03 janvier 2027 de 10h30 à 12h00 Le mardi 29 décembre 2026 de 10h30 à 12h00 Le dimanche 27 décembre 2026 de 14h30 à 16h00",
+   "horaires": "Le dimanche 17 janvier 2027 de 10h30 à 12h00 Le dimanche 10 janvier 2027 de 10h30 à 12h00 Le dimanche 03 janvier 2027 de 10h30 à 12h00 Le mardi 29 décembre 2026 de 10h30 à 12h00",
    "lieu": "Musée Bourdelle",
    "adresse": "18, rue Antoine Bourdelle, 75015 Paris",
    "lat": 48.842975,
@@ -4467,6 +4417,32 @@
     "score": 5.324,
     "source": "Fréquentation des Musées de France (ministère de la Culture, data.gouv.fr)"
    }
+  },
+  {
+   "id": "qfap-128209",
+   "titre": "Exposition : Matière du mouvement / Mouvement de la matière",
+   "resume": "Professeure de danse, chorégraphe, plasticienne, Nicole Gruyer, diplômée de l’Ecole Nationale Supérieure d’Art de Bourges, travaille sur un système de notation de danse inclusif. Comme la musique, la danse se lit, la danse s’écrit.",
+   "debut": "2027-01-30",
+   "fin": "2027-02-10",
+   "horaires": "Du samedi 30 janvier 2027 au mercredi 10 février 2027 : dimanche de 12h00 à 19h00 samedi de 13h00 à 20h00 lundi, mardi, mercredi, jeudi, vendredi de 16h00 à 20h00",
+   "lieu": "Galerie du Montparnasse",
+   "adresse": "55 rue de Montparnasse, 75014 Paris",
+   "lat": 48.842093,
+   "lon": 2.325682,
+   "thematiques": [
+    "Photographie",
+    "Art contemporain"
+   ],
+   "tarif": {
+    "type": "gratuit",
+    "detail": "Vernissage le Jeudi 4 Février de 18h30 à 21h.",
+    "prix_min": 0
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/11/26/huge-05da3478661c5746a351242ffe9ab655.jpg",
+   "lien": "https://www.paris.fr/evenements/exposition-matiere-du-mouvement-mouvement-de-la-matiere-128209",
+   "accessible": true,
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-28"
   },
   {
    "id": "qfap-124048",
@@ -8319,6 +8295,30 @@
     "score": 5.089,
     "source": "Fréquentation des Musées de France (ministère de la Culture, data.gouv.fr)"
    }
+  },
+  {
+   "id": "qfap-130282",
+   "titre": "Diana. Le pouvoir de l’image",
+   "resume": "Trente ans après sa disparition, le musée des Arts décoratifs rend hommage à Diana, princesse de Galles (1961-1997), à travers une exposition présentée pour la première fois en France.",
+   "debut": "2027-06-30",
+   "fin": "2028-01-02",
+   "horaires": "Du mercredi 30 juin 2027 au dimanche 02 janvier 2028 : jeudi, vendredi de 11h00 à 21h00 mardi, mercredi, samedi, dimanche de 11h00 à 18h00",
+   "lieu": "Musée des Arts décoratifs",
+   "adresse": "107, rue de Rivoli, 75001 Paris",
+   "lat": 48.8632139977362,
+   "lon": 2.33331598450118,
+   "thematiques": [
+    "Design, mode & arts déco"
+   ],
+   "tarif": {
+    "type": "payant",
+    "reservation": true,
+    "billetterie": "https://madparis.fr/diana-le-pouvoir-de-l-image"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/28/huge-0e552990c14039d77f137fd31425f50c.jpg",
+   "lien": "https://www.paris.fr/evenements/diana-le-pouvoir-de-l-image-130282",
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-28"
   },
   {
    "id": "qfap-114711",

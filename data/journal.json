@@ -689,5 +689,16 @@
    "Exposition \"Les grandes traversées\"",
    "Exposition \"Bonjour demain\" par les éditions \"On ne compte pas pour du beurre\""
   ]
+ },
+ {
+  "jour": "2026-12-28",
+  "total": 307,
+  "ajoutees": 2,
+  "retirees": 2,
+  "api_ok": true,
+  "titres_ajoutes": [
+   "Diana. Le pouvoir de l’image",
+   "Exposition : Matière du mouvement / Mouvement de la matière"
+  ]
  }
 ]
