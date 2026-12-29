@@ -1,19 +1,27 @@
 {
- "genere": "2026-12-28T14:48:16+00:00",
- "jour": "2026-12-28",
+ "genere": "2026-12-29T13:55:45+00:00",
+ "jour": "2026-12-29",
  "api_ok": true,
- "total": 307,
+ "total": 317,
  "par_tarif": {
   "gratuit": 146,
   "gratuit_sous_condition": 11,
-  "payant": 150,
+  "payant": 160,
   "inconnu": 0
  },
  "nouvelles": [
-  "qfap-130282",
-  "qfap-128209"
+  "qfap-130237",
+  "qfap-130336",
+  "qfap-130291",
+  "qfap-130332",
+  "qfap-130334",
+  "qfap-130330",
+  "qfap-130331",
+  "qfap-130337",
+  "qfap-130335",
+  "qfap-130333"
  ],
- "avec_affluence": 67,
+ "avec_affluence": 71,
  "expositions": [
   {
    "id": "qfap-124102",
@@ -858,6 +866,33 @@
    }
   },
   {
+   "id": "qfap-124908",
+   "titre": "Kennedy Yanko. Ce qui nous rassemble",
+   "resume": "Artiste américaine de renom, Kennedy Yanko présente un ensemble inédit d’œuvres en regard des moulages de la Cité.",
+   "debut": "2026-10-16",
+   "fin": "2027-01-03",
+   "horaires": "Du vendredi 16 octobre 2026 au dimanche 03 janvier 2027 : jeudi de 11h00 à 21h00 lundi, mercredi, vendredi, samedi, dimanche de 11h00 à 19h00",
+   "lieu": "Cité de l'architecture et du patrimoine",
+   "adresse": "1, place du Trocadéro et du 11 Novembre, 75016 Paris",
+   "lat": 48.8629049988756,
+   "lon": 2.28834196100399,
+   "thematiques": [
+    "Art contemporain"
+   ],
+   "tarif": {
+    "type": "payant",
+    "detail": "De 0 à 13 euros.",
+    "prix_min": 13.0,
+    "reservation": true,
+    "billetterie": "https://billetterie.citedelarchitecture.fr/Exhibitions/Register?ID=88e54dde-aa8d-ed11-a2dd-b6a507c45f96"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/11/12/huge-db36fafb47c3d649e83d3f85d1e8c23c.jpg",
+   "lien": "https://www.paris.fr/evenements/kennedy-yanco-124908",
+   "accessible": true,
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-04"
+  },
+  {
    "id": "qfap-127436",
    "titre": "Kennedy Yanko. Ce qui nous rassemble",
    "resume": "Dans le cadre du programme dédié au dialogue entre l’architecture et l'art contemporain, la Cité de l’architecture et du patrimoine invite Kennedy Yanko, artiste américaine de premier plan, à investir ses espaces. Elle y présente un ensemble inédit de sculptures conçu en résonance avec les moulages de la galerie Carlu, offrant un regard contemporain sur cet espace.",
@@ -885,33 +920,6 @@
    "lien": "https://www.paris.fr/evenements/kennedy-yanko-ce-qui-nous-rassemble-127436",
    "source": "Que faire à Paris (Open Data Ville de Paris)",
    "vu_le": "2026-11-13"
-  },
-  {
-   "id": "qfap-124908",
-   "titre": "Kennedy Yanko. Ce qui nous rassemble",
-   "resume": "Artiste américaine de renom, Kennedy Yanko présente un ensemble inédit d’œuvres en regard des moulages de la Cité.",
-   "debut": "2026-10-16",
-   "fin": "2027-01-03",
-   "horaires": "Du vendredi 16 octobre 2026 au dimanche 03 janvier 2027 : jeudi de 11h00 à 21h00 lundi, mercredi, vendredi, samedi, dimanche de 11h00 à 19h00",
-   "lieu": "Cité de l'architecture et du patrimoine",
-   "adresse": "1, place du Trocadéro et du 11 Novembre, 75016 Paris",
-   "lat": 48.8629049988756,
-   "lon": 2.28834196100399,
-   "thematiques": [
-    "Art contemporain"
-   ],
-   "tarif": {
-    "type": "payant",
-    "detail": "De 0 à 13 euros.",
-    "prix_min": 13.0,
-    "reservation": true,
-    "billetterie": "https://billetterie.citedelarchitecture.fr/Exhibitions/Register?ID=88e54dde-aa8d-ed11-a2dd-b6a507c45f96"
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/12/huge-db36fafb47c3d649e83d3f85d1e8c23c.jpg",
-   "lien": "https://www.paris.fr/evenements/kennedy-yanco-124908",
-   "accessible": true,
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-12-04"
   },
   {
    "id": "qfap-113112",
@@ -2790,6 +2798,33 @@
    "accessible": true,
    "source": "Que faire à Paris (Open Data Ville de Paris)",
    "vu_le": "2026-12-16"
+  },
+  {
+   "id": "qfap-130237",
+   "titre": "Cernuschi et sa passion pour l'Asie",
+   "resume": "Retraçez la constitution de la fabuleuse collection de plus de 5 000 pièces d'Henri Cernuschi, au fil de ses voyages en Asie. Passionnant !",
+   "debut": "2027-01-22",
+   "fin": "2027-01-22",
+   "horaires": "Le vendredi 22 janvier 2027 de 14h15 à 16h15",
+   "lieu": "Musée Cernuschi",
+   "adresse": "7 avenue Velasquez, 75008 Paris",
+   "lat": 48.8796380017324,
+   "lon": 2.31245602588749,
+   "thematiques": [
+    "Société & monde"
+   ],
+   "tarif": {
+    "type": "payant",
+    "detail": "Budget de l'activité : 22€",
+    "prix_min": 22.0,
+    "reservation": true,
+    "billetterie": "https://agedordefrance.fr/event/visite-guidee-cernuschi-et-sa-passion-pour-lasie/"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/23/huge-9833cd0c80edee91de67385f7ece1787.jpg",
+   "lien": "https://www.paris.fr/evenements/cernuschi-et-sa-passion-pour-l-asie-130237",
+   "accessible": true,
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-29"
   },
   {
    "id": "qfap-129767",
@@ -5539,7 +5574,7 @@
    "resume": "Dans le cadre du Mois du livre et de la petite enfance dans le 19ème",
    "debut": "2027-01-08",
    "fin": "2027-02-28",
-   "horaires": "Du vendredi 08 janvier 2027 au dimanche 28 février 2027 : Le samedi 16 janvier 2027 de 12h00 à 13h00",
+   "horaires": "Du vendredi 08 janvier 2027 au dimanche 28 février 2027 : Le samedi 16 janvier 2027 de 11h45 à 13h00",
    "lieu": "Bibliothèque Jacqueline Dreyfus-Weill",
    "adresse": "6 rue Fessart, 75019 Paris",
    "lat": 48.876269,
@@ -7046,6 +7081,38 @@
    "vu_le": "2026-11-03"
   },
   {
+   "id": "qfap-130291",
+   "titre": "Exposition « Juliette Courbet - Hériter, transmettre »",
+   "resume": "À l’occasion du 150e anniversaire de la mort en exil de Gustave Courbet (1819-1877), le Petit Palais et le musée départemental Gustave Courbet d'Ornans s’associent pour rendre hommage à une personnalité essentielle à la reconnaissance de son œuvre, sa sœur Juliette Courbet (1831-1915).",
+   "debut": "2027-02-23",
+   "fin": "2027-06-06",
+   "horaires": "Du mardi 23 février 2027 au dimanche 06 juin 2027 :",
+   "lieu": "Petit Palais - Musée des beaux-arts de la Ville de Paris",
+   "adresse": "2 avenue Winston-Churchill, 75008 Paris",
+   "lat": 48.866246,
+   "lon": 2.313855,
+   "thematiques": [
+    "Beaux-arts"
+   ],
+   "tarif": {
+    "type": "payant",
+    "reservation": true
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/28/huge-2c9fdcba96fb0b1c4504e299a1779f2f.jpg",
+   "lien": "https://www.paris.fr/evenements/exposition-juliette-courbet-heriter-transmettre-130291",
+   "accessible": true,
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-29",
+   "affluence": {
+    "visiteurs": 1459371,
+    "annee": 2024,
+    "lieu": "Petit Palais",
+    "niveau": 2,
+    "score": 6.164,
+    "source": "Liste Wikipédia (Club Innovation Culture / ministère de la Culture)"
+   }
+  },
+  {
    "id": "qfap-128734",
    "titre": "Chefs-d'œuvre en résonance avec le Centre Pompidou",
    "resume": "À l’occasion des vingt ans de la Cité de l’architecture et du patrimoine, et des cinquante ans du Centre Pompidou, des chefs d’œuvre du Musée national d’art moderne investissent les collections permanentes de la Cité. Une opportunité exceptionnelle d’explorer les liens qui unissent l’art, l’architecture et le patrimoine.",
@@ -7260,6 +7327,39 @@
    "vu_le": "2026-12-04"
   },
   {
+   "id": "qfap-130334",
+   "titre": "Archéologie de la Seconde Guerre mondiale",
+   "resume": "Il existe encore aujourd’hui une multitude de traces de la Seconde Guerre mondiale dans notre environnement, des plus imposantes, comme les bunkers, aux plus ténues, comme les marques sur les murs, les éclats enfouis.",
+   "debut": "2027-02-24",
+   "fin": "2027-07-11",
+   "horaires": "Du mercredi 24 février 2027 au dimanche 11 juillet 2027 : mardi, mercredi, jeudi, vendredi, samedi, dimanche de 10h00 à 18h00",
+   "lieu": "Musée de la Libération de Paris - Musée du général Leclerc - Musée Jean Moulin",
+   "adresse": "4 avenue du colonel Henri Rol-Tanguy, 75014 Paris",
+   "lat": 48.834006,
+   "lon": 2.331883,
+   "thematiques": [
+    "Histoire & patrimoine",
+    "Sciences & nature"
+   ],
+   "tarif": {
+    "type": "payant",
+    "reservation": true,
+    "billetterie": "https://www.parismusees.paris.fr/fr/exposition/archeologie-de-la-seconde-guerre-mondiale"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/29/huge-68c44fc5a0a2facd7fb236fd8c829168.jpg",
+   "lien": "https://www.paris.fr/evenements/archeologie-de-la-seconde-guerre-mondiale-130334",
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-29",
+   "affluence": {
+    "visiteurs": 80833,
+    "annee": 2018,
+    "lieu": "musée de la Libération de Paris - musée du général Leclerc - musée Jean Moulin",
+    "niveau": 0,
+    "score": 4.908,
+    "source": "Fréquentation des Musées de France (ministère de la Culture, data.gouv.fr)"
+   }
+  },
+  {
    "id": "qfap-117989",
    "titre": "Billie Holiday. Légende noire",
    "resume": "Icône à la voix inimitable, Billie Holiday a bouleversé le jazz et marqué l’histoire par la puissance artistique et politique de son chant. La Philharmonie lui consacre une rétrospective vibrante, jalonnée d’œuvres d’art et de documents rares qui célèbrent son génie, sa liberté et l’actualité brûlante de son héritage.",
@@ -7374,6 +7474,32 @@
    }
   },
   {
+   "id": "qfap-130337",
+   "titre": "Lucy McKenzie. La mode rêvée",
+   "resume": "En 2027, le Palais Galliera célèbre les 50 ans de son inauguration, alors musée de la mode et du costume. À cette occasion, l’artiste écossaise Lucy McKenzie est invitée à s’inspirer de son histoire et de ses collections en lien avec la conservation du musée.",
+   "debut": "2027-04-24",
+   "fin": "2027-07-18",
+   "horaires": "Du samedi 24 avril 2027 au dimanche 18 juillet 2027 : vendredi de 10h00 à 21h00 mardi, mercredi, jeudi, samedi, dimanche de 10h00 à 18h00",
+   "lieu": "Palais Galliera - musée de la Mode de Paris",
+   "adresse": "10 avenue Pierre 1er de Serbie, 75016 Paris",
+   "lat": 48.865964,
+   "lon": 2.296443,
+   "thematiques": [
+    "Histoire & patrimoine",
+    "Design, mode & arts déco"
+   ],
+   "tarif": {
+    "type": "payant",
+    "reservation": true,
+    "billetterie": "https://www.parismusees.paris.fr/fr/exposition/lucy-mckenzie"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/29/huge-16541c6619d32c2a8cfd115569c8e69f.jpg",
+   "lien": "https://www.paris.fr/evenements/lucy-mckenzie-la-mode-revee-130337",
+   "accessible": true,
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-29"
+  },
+  {
    "id": "qfap-123862",
    "titre": "Exposition : \"Semons nos resistances\"",
    "resume": "À l’heure où les crises se multiplient, où les récits dominants verrouillent nos horizons et où les ressources vitales de la Terre s’épuisent, il est urgent de se rassembler pour construire des modèles de vie plus justes et plus durables. C’est cette nécessité immédiate, politique et collective qu’explorent les quinze artistes présentés au sein de l’exposition Semons nos résistances.",
@@ -7448,6 +7574,32 @@
    "lien": "https://www.paris.fr/evenements/semons-nos-resistances-117992",
    "source": "Que faire à Paris (Open Data Ville de Paris)",
    "vu_le": "2026-11-03"
+  },
+  {
+   "id": "qfap-130332",
+   "titre": "Donation Mennour",
+   "resume": "Le Musée d’Art Moderne de Paris présente une exposition à partir d’une sélection d’œuvres issues de la donation 2026 de la galerie Mennour. Ensemble exceptionnel de 218 œuvres réunissant plus de 70 artistes, cette donation témoigne de la richesse et de la diversité de la ligne défendue par Kamel Mennour depuis la création de sa galerie en 1999, ainsi que de la singularité de son regard.",
+   "debut": "2027-03-26",
+   "fin": "2027-07-25",
+   "horaires": "Du vendredi 26 mars 2027 au dimanche 25 juillet 2027 : jeudi de 10h00 à 21h30 mardi, mercredi, vendredi, samedi, dimanche de 10h00 à 18h00",
+   "lieu": "Musée d'Art Moderne de Paris",
+   "adresse": "11, avenue du Président Wilson, 75016 Paris",
+   "lat": 48.864641,
+   "lon": 2.297008,
+   "thematiques": [
+    "Art contemporain",
+    "Design, mode & arts déco"
+   ],
+   "tarif": {
+    "type": "payant",
+    "reservation": true,
+    "billetterie": "https://www.mam.paris.fr/"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/29/huge-f21044b8ba3e349b9736f19e61f37be8.jpg",
+   "lien": "https://www.paris.fr/evenements/donation-mennour-130332",
+   "accessible": true,
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-29"
   },
   {
    "id": "qfap-127370",
@@ -7665,6 +7817,93 @@
    }
   },
   {
+   "id": "qfap-130331",
+   "titre": "Józef Czapski",
+   "resume": "Le Musée d’Art Moderne de Paris accueille la première monographie française consacrée au grand peintre et écrivain polonais Józef Czapski (1896-1993).",
+   "debut": "2027-03-26",
+   "fin": "2027-08-15",
+   "horaires": "Du vendredi 26 mars 2027 au dimanche 15 août 2027 : jeudi de 10h00 à 21h30 mardi, mercredi, vendredi, samedi, dimanche de 10h00 à 18h00",
+   "lieu": "Musée d'Art Moderne de Paris",
+   "adresse": "11, avenue du Président Wilson, 75016 Paris",
+   "lat": 48.864641,
+   "lon": 2.297008,
+   "thematiques": [
+    "Beaux-arts",
+    "Design, mode & arts déco"
+   ],
+   "tarif": {
+    "type": "payant",
+    "reservation": true,
+    "billetterie": "https://www.mam.paris.fr/"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/29/huge-cd65d3e58009e88d61cd3f9f9e958ff6.jpg",
+   "lien": "https://www.paris.fr/evenements/jozef-czapski-130331",
+   "accessible": true,
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-29"
+  },
+  {
+   "id": "qfap-130330",
+   "titre": "Leonor Fini",
+   "resume": "Le Musée d’Art Moderne de Paris et la Schirn Kunsthalle de Francfort s’associent pour organiser une importante exposition consacrée à l’œuvre de Leonor Fini (1907-1996).",
+   "debut": "2027-03-26",
+   "fin": "2027-08-15",
+   "horaires": "Du vendredi 26 mars 2027 au dimanche 15 août 2027 : jeudi de 10h00 à 21h30 mardi, mercredi, vendredi, samedi, dimanche de 10h00 à 18h00",
+   "lieu": "Musée d'Art Moderne de Paris",
+   "adresse": "11, avenue du Président Wilson, 75016 Paris",
+   "lat": 48.864641,
+   "lon": 2.297008,
+   "thematiques": [
+    "Photographie",
+    "Beaux-arts",
+    "Design, mode & arts déco"
+   ],
+   "tarif": {
+    "type": "payant",
+    "reservation": true,
+    "billetterie": "https://www.mam.paris.fr/"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/29/huge-7216b28859313f5df197dc0bc383c0ef.png",
+   "lien": "https://www.paris.fr/evenements/leonor-fini-130330",
+   "accessible": true,
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-29"
+  },
+  {
+   "id": "qfap-130336",
+   "titre": "Paris, au naturel. Une histoire environnementale",
+   "resume": "À l’heure où les villes se réinventent pour faire face aux défis environnementaux et sociétaux, le musée Carnavalet – Histoire de Paris organise une exposition consacrée à l’histoire environnementale de Paris.",
+   "debut": "2027-04-02",
+   "fin": "2027-08-22",
+   "horaires": "Du vendredi 02 avril 2027 au dimanche 22 août 2027 : mardi, mercredi, jeudi, vendredi, samedi, dimanche de 10h00 à 18h00",
+   "lieu": "Musée Carnavalet - Histoire de Paris",
+   "adresse": "23, rue Madame de Sévigné, 75003 Paris",
+   "lat": 48.856981,
+   "lon": 2.36279,
+   "thematiques": [
+    "Histoire & patrimoine",
+    "Sciences & nature",
+    "Architecture & ville"
+   ],
+   "tarif": {
+    "type": "payant",
+    "reservation": true,
+    "billetterie": "https://www.parismusees.paris.fr/fr/exposition/paris-au-naturel"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/29/huge-f03167acb0e6db5db101512f8e037745.jpg",
+   "lien": "https://www.paris.fr/evenements/paris-au-naturel-une-histoire-environnementale-130336",
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-29",
+   "affluence": {
+    "visiteurs": 8187,
+    "annee": 2016,
+    "lieu": "musée Carnavalet - histoire de Paris",
+    "niveau": 0,
+    "score": 3.913,
+    "source": "Fréquentation des Musées de France (ministère de la Culture, data.gouv.fr)"
+   }
+  },
+  {
    "id": "qfap-127312",
    "titre": "Rêver l’Antiquité. Une odyssée du décor depuis 1850",
    "resume": "Du 24 mars au 22 août 2027, le musée des Arts décoratifs présente la première exposition dédiée à l’influence de l’Antiquité sur les arts décoratifs, la mode et le design des années 1850 à nos jours.",
@@ -7823,6 +8062,43 @@
    "accessible": true,
    "source": "Que faire à Paris (Open Data Ville de Paris)",
    "vu_le": "2026-11-11"
+  },
+  {
+   "id": "qfap-130335",
+   "titre": "Le Temps de l'audace",
+   "resume": "Le Petit Palais invite à une redécouverte exceptionnelle de ses collections d’art moderne à travers une exposition qui réunit les grands noms ayant révolutionné la création artistique entre la fin du 19ᵉ siècle et le début du 20ᵉ siècle. Cezanne, Gauguin, Rodin, Cassatt, Monet, Bonnard, Vuillard, Maillol, Matisse, Derain, Braque, Picasso… Le parcours met en lumière l’émergence de ces artistes indé",
+   "debut": "2027-03-31",
+   "fin": "2027-09-12",
+   "horaires": "Du mercredi 31 mars 2027 au dimanche 12 septembre 2027 : vendredi, samedi de 10h00 à 20h00 mardi, mercredi, jeudi, dimanche de 10h00 à 18h00",
+   "lieu": "Petit Palais - Musée des beaux-arts de la Ville de Paris",
+   "adresse": "2 avenue Winston-Churchill, 75008 Paris",
+   "lat": 48.866246,
+   "lon": 2.313855,
+   "thematiques": [
+    "Beaux-arts",
+    "Histoire & patrimoine",
+    "Design, mode & arts déco"
+   ],
+   "tarif": {
+    "type": "payant",
+    "detail": "De 0 à 14 euros.",
+    "prix_min": 14.0,
+    "reservation": true,
+    "billetterie": "https://www.petitpalais.paris.fr/decouvrir-la-programmation/expositions/le-temps-de-laudace"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/29/huge-dc4b8542241347b3e361d8c32b61692a.jpg",
+   "lien": "https://www.paris.fr/evenements/le-temps-de-l-audace-130335",
+   "accessible": true,
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-29",
+   "affluence": {
+    "visiteurs": 1459371,
+    "annee": 2024,
+    "lieu": "Petit Palais",
+    "niveau": 2,
+    "score": 6.164,
+    "source": "Liste Wikipédia (Club Innovation Culture / ministère de la Culture)"
+   }
   },
   {
    "id": "qfap-129891",
@@ -8045,6 +8321,33 @@
    "accessible": true,
    "source": "Que faire à Paris (Open Data Ville de Paris)",
    "vu_le": "2026-12-04"
+  },
+  {
+   "id": "qfap-130333",
+   "titre": "Habiter les profondeurs du temps. Dialogues entre art contemporain et archéologie",
+   "resume": "Première exposition d’art contemporain organisée dans la Crypte archéologique de l’île de la Cité, Habiter les profondeurs du temps, invite le visiteur à redécouvrir ce lieu historique ainsi que les vestiges archéologiques qui y sont présentés. Dans cette perspective, Jérôme Sans, commissaire de l’exposition, a choisi des œuvres qui questionnent les ruines et le temps qui passe.",
+   "debut": "2027-02-05",
+   "fin": "2027-10-31",
+   "horaires": "Du vendredi 05 février 2027 au dimanche 31 octobre 2027 : mardi, mercredi, jeudi, vendredi, samedi, dimanche de 10h00 à 18h00",
+   "lieu": "Crypte archéologique de l'île de la Cité",
+   "adresse": "Place Jean-Paul II, 75004 Paris",
+   "lat": 48.853625,
+   "lon": 2.348751,
+   "thematiques": [
+    "Art contemporain",
+    "Histoire & patrimoine"
+   ],
+   "tarif": {
+    "type": "payant",
+    "detail": "De 0 à 11 euros.",
+    "prix_min": 11.0,
+    "reservation": true,
+    "billetterie": "https://www.parismusees.paris.fr/fr/exposition/habiter-les-profondeurs-du-temps"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/29/huge-32e76a8351c6d616b22a6112baa7af39.jpg",
+   "lien": "https://www.paris.fr/evenements/habiter-les-profondeurs-du-temps-dialogues-entre-art-contemporain-et-archeologie-130333",
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-29"
   },
   {
    "id": "qfap-128747",
