@@ -1,27 +1,45 @@
 {
- "genere": "2026-12-29T13:55:45+00:00",
- "jour": "2026-12-29",
+ "genere": "2026-12-30T13:07:24+00:00",
+ "jour": "2026-12-30",
  "api_ok": true,
- "total": 317,
+ "total": 344,
  "par_tarif": {
-  "gratuit": 146,
+  "gratuit": 152,
   "gratuit_sous_condition": 11,
-  "payant": 160,
+  "payant": 181,
   "inconnu": 0
  },
  "nouvelles": [
-  "qfap-130237",
-  "qfap-130336",
-  "qfap-130291",
-  "qfap-130332",
-  "qfap-130334",
-  "qfap-130330",
-  "qfap-130331",
-  "qfap-130337",
-  "qfap-130335",
-  "qfap-130333"
+  "qfap-130357",
+  "qfap-130356",
+  "qfap-130342",
+  "qfap-130352",
+  "qfap-130373",
+  "qfap-130359",
+  "qfap-130376",
+  "qfap-130363",
+  "qfap-130362",
+  "qfap-130358",
+  "qfap-130339",
+  "qfap-130364",
+  "qfap-130360",
+  "qfap-130375",
+  "qfap-130345",
+  "qfap-130377",
+  "qfap-130338",
+  "qfap-130346",
+  "qfap-130344",
+  "qfap-130367",
+  "qfap-130349",
+  "qfap-130347",
+  "qfap-130350",
+  "qfap-130351",
+  "qfap-130361",
+  "qfap-130343",
+  "qfap-130370",
+  "qfap-130374"
  ],
- "avec_affluence": 71,
+ "avec_affluence": 82,
  "expositions": [
   {
    "id": "qfap-124102",
@@ -866,33 +884,6 @@
    }
   },
   {
-   "id": "qfap-124908",
-   "titre": "Kennedy Yanko. Ce qui nous rassemble",
-   "resume": "Artiste américaine de renom, Kennedy Yanko présente un ensemble inédit d’œuvres en regard des moulages de la Cité.",
-   "debut": "2026-10-16",
-   "fin": "2027-01-03",
-   "horaires": "Du vendredi 16 octobre 2026 au dimanche 03 janvier 2027 : jeudi de 11h00 à 21h00 lundi, mercredi, vendredi, samedi, dimanche de 11h00 à 19h00",
-   "lieu": "Cité de l'architecture et du patrimoine",
-   "adresse": "1, place du Trocadéro et du 11 Novembre, 75016 Paris",
-   "lat": 48.8629049988756,
-   "lon": 2.28834196100399,
-   "thematiques": [
-    "Art contemporain"
-   ],
-   "tarif": {
-    "type": "payant",
-    "detail": "De 0 à 13 euros.",
-    "prix_min": 13.0,
-    "reservation": true,
-    "billetterie": "https://billetterie.citedelarchitecture.fr/Exhibitions/Register?ID=88e54dde-aa8d-ed11-a2dd-b6a507c45f96"
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/12/huge-db36fafb47c3d649e83d3f85d1e8c23c.jpg",
-   "lien": "https://www.paris.fr/evenements/kennedy-yanco-124908",
-   "accessible": true,
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-12-04"
-  },
-  {
    "id": "qfap-127436",
    "titre": "Kennedy Yanko. Ce qui nous rassemble",
    "resume": "Dans le cadre du programme dédié au dialogue entre l’architecture et l'art contemporain, la Cité de l’architecture et du patrimoine invite Kennedy Yanko, artiste américaine de premier plan, à investir ses espaces. Elle y présente un ensemble inédit de sculptures conçu en résonance avec les moulages de la galerie Carlu, offrant un regard contemporain sur cet espace.",
@@ -920,6 +911,33 @@
    "lien": "https://www.paris.fr/evenements/kennedy-yanko-ce-qui-nous-rassemble-127436",
    "source": "Que faire à Paris (Open Data Ville de Paris)",
    "vu_le": "2026-11-13"
+  },
+  {
+   "id": "qfap-124908",
+   "titre": "Kennedy Yanko. Ce qui nous rassemble",
+   "resume": "Artiste américaine de renom, Kennedy Yanko présente un ensemble inédit d’œuvres en regard des moulages de la Cité.",
+   "debut": "2026-10-16",
+   "fin": "2027-01-03",
+   "horaires": "Du vendredi 16 octobre 2026 au dimanche 03 janvier 2027 : jeudi de 11h00 à 21h00 lundi, mercredi, vendredi, samedi, dimanche de 11h00 à 19h00",
+   "lieu": "Cité de l'architecture et du patrimoine",
+   "adresse": "1, place du Trocadéro et du 11 Novembre, 75016 Paris",
+   "lat": 48.8629049988756,
+   "lon": 2.28834196100399,
+   "thematiques": [
+    "Art contemporain"
+   ],
+   "tarif": {
+    "type": "payant",
+    "detail": "De 0 à 13 euros.",
+    "prix_min": 13.0,
+    "reservation": true,
+    "billetterie": "https://billetterie.citedelarchitecture.fr/Exhibitions/Register?ID=88e54dde-aa8d-ed11-a2dd-b6a507c45f96"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/11/12/huge-db36fafb47c3d649e83d3f85d1e8c23c.jpg",
+   "lien": "https://www.paris.fr/evenements/kennedy-yanco-124908",
+   "accessible": true,
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-04"
   },
   {
    "id": "qfap-113112",
@@ -2185,31 +2203,6 @@
    "vu_le": "2026-12-04"
   },
   {
-   "id": "qfap-130096",
-   "titre": "Living Stills — Une performance d’Olivier Saillard avec Axelle Doué",
-   "resume": "À l’occasion du finissage de l'exposition «PENN & FASHION», la MEP invite Olivier Saillard et Axelle Doué pour une performance inédite autour du corps, de la pose et de l’image photographique.",
-   "debut": "2027-01-16",
-   "fin": "2027-01-16",
-   "horaires": "Le samedi 16 janvier 2027 de 18h00 à 20h00",
-   "lieu": "Maison Européenne de la Photographie",
-   "adresse": "5/7 rue de fourcy, 75004 Paris",
-   "lat": 48.85508,
-   "lon": 2.359244,
-   "thematiques": [
-    "Photographie"
-   ],
-   "tarif": {
-    "type": "payant",
-    "detail": "La performance est accessible sans réservation préalable, au tarif du billet d’entrée à la MEP. &nbsp;Les visiteurs sont invités à se présenter directement devant la salle de la performance, au 3e étage.&nbsp; L’accès se fait dans la limite des places disponibles et selon l’ordre d’arrivée. Galeries",
-    "billetterie": "https://www.mep-fr.org/event/living-stills-une-performance-dolivier-saillard-avec-axelle-doue/"
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/12/21/huge-8c135b522471e633023f23140fd7c6ba.png",
-   "lien": "https://www.paris.fr/evenements/living-stills-une-performance-d-olivier-saillard-avec-axelle-doue-130096",
-   "accessible": true,
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-12-22"
-  },
-  {
    "id": "qfap-129211",
    "titre": "Livres d'artistes : atelier \"Carnets d'ombre\"",
    "resume": "La médiathèque Marguerite Duras possède une collection de 400 livres d’artistes qui s’articule autour de pièces uniques, de tirages limités et d’éditions rares.",
@@ -2598,7 +2591,7 @@
    "resume": "Après une découverte de l'exposition temporaire « L’étoffe de l’artiste », réalisez la silhouette de votre artiste !",
    "debut": "2026-12-22",
    "fin": "2027-01-17",
-   "horaires": "Le dimanche 17 janvier 2027 de 10h30 à 12h00 Le dimanche 10 janvier 2027 de 10h30 à 12h00 Le dimanche 03 janvier 2027 de 10h30 à 12h00 Le mardi 29 décembre 2026 de 10h30 à 12h00",
+   "horaires": "Le dimanche 17 janvier 2027 de 10h30 à 12h00 Le dimanche 10 janvier 2027 de 10h30 à 12h00 Le dimanche 03 janvier 2027 de 10h30 à 12h00",
    "lieu": "Musée Bourdelle",
    "adresse": "18, rue Antoine Bourdelle, 75015 Paris",
    "lat": 48.842975,
@@ -4454,6 +4447,31 @@
    }
   },
   {
+   "id": "qfap-130359",
+   "titre": "DAL DARI. La Lune et les Jambes",
+   "resume": "Une invitation spectaculaire à l’artiste coréenne Seulgi Lee.",
+   "debut": "2026-06-06",
+   "fin": "2027-02-08",
+   "horaires": "Du samedi 06 juin 2026 au lundi 08 février 2027 : lundi, mercredi, jeudi, vendredi, samedi, dimanche de 10h00 à 18h00",
+   "lieu": "Musée Guimet",
+   "adresse": "6, place d'Iéna, 75016 Paris",
+   "lat": 48.8650189986755,
+   "lon": 2.29370202044663,
+   "thematiques": [
+    "Art contemporain"
+   ],
+   "tarif": {
+    "type": "gratuit",
+    "prix_min": 0,
+    "billetterie": "https://www.guimet.fr/fr/expositions/dal-dari-la-lune-et-les-jambes"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/29/huge-cc0f1248b6cce337d4404cdd9c3aeadb.jpg",
+   "lien": "https://www.paris.fr/evenements/dal-dari-la-lune-et-les-jambes-130359",
+   "accessible": true,
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-30"
+  },
+  {
    "id": "qfap-128209",
    "titre": "Exposition : Matière du mouvement / Mouvement de la matière",
    "resume": "Professeure de danse, chorégraphe, plasticienne, Nicole Gruyer, diplômée de l’Ecole Nationale Supérieure d’Art de Bourges, travaille sur un système de notation de danse inclusif. Comme la musique, la danse se lit, la danse s’écrit.",
@@ -4984,6 +5002,30 @@
    "accessible": true,
    "source": "Que faire à Paris (Open Data Ville de Paris)",
    "vu_le": "2026-12-16"
+  },
+  {
+   "id": "qfap-130356",
+   "titre": "Jardins imaginaires",
+   "resume": "À travers une sélection d’œuvres en papier découpé kirigami et brodé, Karen Watanabe invite à parcourir plusieurs territoires inspirés par la nature.",
+   "debut": "2027-01-26",
+   "fin": "2027-02-20",
+   "horaires": "Du mardi 26 janvier 2027 au samedi 20 février 2027 : mardi, mercredi, jeudi, vendredi, samedi de 11h00 à 19h00",
+   "lieu": "Maison de la culture du Japon à Paris",
+   "adresse": "101 bis, quai Jacques Chirac, 75015 Paris",
+   "lat": 48.856578,
+   "lon": 2.351828,
+   "thematiques": [
+    "Sciences & nature"
+   ],
+   "tarif": {
+    "type": "gratuit",
+    "prix_min": 0,
+    "billetterie": "https://www.mcjp.fr/fr/la-mcjp/actualites/jardins-imaginaires"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/29/huge-d2cf9990ac37a2c87bc0404f3de30aea.jpg",
+   "lien": "https://www.paris.fr/evenements/jardins-imaginaires-130356",
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-30"
   },
   {
    "id": "qfap-127551",
@@ -5716,6 +5758,33 @@
    }
   },
   {
+   "id": "qfap-130358",
+   "titre": "Trésors de Sanxingdui et Jinsha. Une fascinante civilisation chinoise",
+   "resume": "Masques imposants, bronzes monumentaux, jades d’une finesse remarquable : Guimet invite à l’exploration inédite des sites archéologiques trois fois millénaires de deux hauts lieux de la Chine ancienne dans la province du Sichuan.",
+   "debut": "2026-12-23",
+   "fin": "2027-03-01",
+   "horaires": "Du mercredi 23 décembre 2026 au lundi 01 mars 2027 : lundi, mercredi, jeudi, vendredi, samedi, dimanche de 10h00 à 18h00",
+   "lieu": "Musée Guimet",
+   "adresse": "6, place d'Iéna, 75016 Paris",
+   "lat": 48.8650189986755,
+   "lon": 2.29370202044663,
+   "thematiques": [
+    "Histoire & patrimoine"
+   ],
+   "tarif": {
+    "type": "payant",
+    "detail": "De 0 à 15 euros.",
+    "prix_min": 15.0,
+    "reservation": true,
+    "billetterie": "https://www.guimet.fr/fr/expositions/tresors-de-sanxingdui-et-jinsha"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/29/huge-c701a70e838de03fdc7ab6629b2c3eab.jpg",
+   "lien": "https://www.paris.fr/evenements/tresors-de-sanxingdui-et-jinsha-une-fascinante-civilisation-chinoise-130358",
+   "accessible": true,
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-30"
+  },
+  {
    "id": "qfap-112028",
    "titre": "EXPOSITION LA MODE AU MOYEN AGE",
    "resume": "L'exposition La mode au Moyen Âge offre un voyage dans l’univers vestimentaire médiéval, où les tailleurs rivalisent d'ingéniosité pour mettre en valeur la silhouette et la richesse du propriétaire. Ce sont là les prémices des phénomènes de mode tels que nous les connaissons aujourd'hui !",
@@ -5889,6 +5958,33 @@
     "score": 6.082,
     "source": "Liste Wikipédia (Club Innovation Culture)"
    }
+  },
+  {
+   "id": "qfap-130350",
+   "titre": "Mille & Une Orchidées 2027",
+   "resume": "Cet hiver, la 13e édition de Mille & Une Orchidées, le rendez-vous incontournable des Grandes Serres du Jardin des Plantes fait se rencontrer la beauté des fleurs et l’histoire des sciences. Une exposition florale d'exception où les herbiers historiques et contemporains du Muséum national d’Histoire naturelle se mêlent aux orchidées.",
+   "debut": "2027-02-04",
+   "fin": "2027-03-08",
+   "horaires": "Du lundi 01 mars 2027 au lundi 08 mars 2027 : lundi, mercredi, jeudi, vendredi, samedi, dimanche de 10h00 à 18h00 Du jeudi 04 février 2027 au dimanche 28 février 2027 : lundi, mercredi, jeudi, vendredi, samedi, dimanche de 10h00 à 17h00",
+   "lieu": "Grandes Serres du Jardin des Plantes",
+   "adresse": "57 rue Cuvier, 75005 Paris",
+   "lat": 48.8443449925838,
+   "lon": 2.35623302979221,
+   "thematiques": [
+    "Art contemporain",
+    "Sciences & nature"
+   ],
+   "tarif": {
+    "type": "payant",
+    "detail": "De 7 à 9 euros.",
+    "prix_min": 9.0,
+    "reservation": true,
+    "billetterie": "https://www.jardindesplantesdeparis.fr/fr/mille-une-orchidees"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/29/huge-9932cc2ed70d341ab20ad464f29bdccb.jpg",
+   "lien": "https://www.paris.fr/evenements/mille-une-orchidees-2027-130350",
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-30"
   },
   {
    "id": "qfap-123086",
@@ -6377,6 +6473,30 @@
    "vu_le": "2026-11-03"
   },
   {
+   "id": "qfap-130344",
+   "titre": "Les bains japonais, par Françoise Huguier",
+   "resume": "Présentée du 8 janvier au 4 avril à Quai de la Photo, l’exposition Les Bains japonais de Françoise Huguier rassemble une sélection de photographies réalisées au Japon, exposées sur les deux étages du centre d’art en accès gratuit.",
+   "debut": "2027-01-08",
+   "fin": "2027-04-05",
+   "horaires": "Du vendredi 08 janvier 2027 au dimanche 04 avril 2027 : mercredi, jeudi, vendredi, samedi, dimanche de 12h00 à 02h00",
+   "lieu": "Quai de la Photo",
+   "adresse": "9 port de la Gare, 75013 Paris",
+   "lat": 48.8348278119915,
+   "lon": 2.37705446370967,
+   "thematiques": [
+    "Photographie"
+   ],
+   "tarif": {
+    "type": "gratuit",
+    "prix_min": 0,
+    "billetterie": "https://quaidelaphoto.fr/evenement/exposition-les-bains-japonais-francoise-huguier/"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/29/huge-98dfccb4c18a982fbfee75e7f681156e.png",
+   "lien": "https://www.paris.fr/evenements/les-bains-japonais-par-francoise-huguier-130344",
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-30"
+  },
+  {
    "id": "qfap-118174",
    "titre": "De la vigne au verre. Le vin chez Balzac.",
    "resume": "Omniprésent dans la société du XIXème siècle, le vin s’impose comme un motif récurrent dans l’œuvre de Balzac : il raconte une époque, révèle les ambitions sociales et accompagne les plaisirs comme les excès. L’exposition « De la vigne au verre. « Le vin chez Balzac », présentée par la Maison de Balzac, met en lumière cette présence foisonnante du vin dans l’univers balzacien.",
@@ -6410,6 +6530,35 @@
     "score": 4.602,
     "source": "Fréquentation des Musées de France (ministère de la Culture, data.gouv.fr)"
    }
+  },
+  {
+   "id": "qfap-130347",
+   "titre": "Jours meilleurs. Biennale Habiter le monde - art, architecture et société",
+   "resume": "À travers des récits et des formes, Jours meilleurs explore les usages, défis et imaginaires qui façonnent nos relations aux lieux, aux autres et aux environnements, tout en ouvrant des perspectives d’invention collective.",
+   "debut": "2027-01-30",
+   "fin": "2027-04-11",
+   "horaires": "Du samedi 30 janvier 2027 au dimanche 11 avril 2027 : mercredi, jeudi, vendredi, samedi, dimanche de 14h00 à 19h00",
+   "lieu": "Le CENTQUATRE - PARIS",
+   "adresse": "5 rue Curial, 75019 Paris",
+   "lat": 48.889983,
+   "lon": 2.371506,
+   "thematiques": [
+    "Sciences & nature",
+    "Architecture & ville",
+    "Société & monde"
+   ],
+   "tarif": {
+    "type": "payant",
+    "detail": "De 5 à 10 euros.",
+    "prix_min": 10.0,
+    "reservation": true,
+    "billetterie": "https://www.104.fr/fr/programmation/saison-2026-2027/exposition/jours-meilleurs"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/29/huge-5791322e028b8073fea4831986bafa7a.jpg",
+   "lien": "https://www.paris.fr/evenements/jours-meilleurs-biennale-habiter-le-monde-art-architecture-et-societe-130347",
+   "accessible": true,
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-30"
   },
   {
    "id": "qfap-126343",
@@ -6661,6 +6810,58 @@
    "vu_le": "2026-12-18"
   },
   {
+   "id": "qfap-130360",
+   "titre": "L’Œil et la dent",
+   "resume": "Un commissariat de Laëtitia Badaut Haussmann. Avec les œuvres de Monika Baer, Tracey Emin, Daiga Grantina, Anthea Hamilton avec Atabey fka Carlos Maria Romero et Lewis Ronald, Christine Herzer, Yanyan Li, Lou Rappeneau, Jessi Reaves, Antoine Trapp, Bob Smith et Laëtitia Badaut Haussmann",
+   "debut": "2027-02-23",
+   "fin": "2027-04-24",
+   "horaires": "Du mardi 23 février 2027 au samedi 24 avril 2027 : mercredi de 11h00 à 21h00 mardi, jeudi, vendredi, samedi de 11h00 à 19h00",
+   "lieu": "Fondation Pernod Ricard",
+   "adresse": "1, cour Paul Ricard, 75008 Paris",
+   "lat": 48.8774170069385,
+   "lon": 2.32655799124694,
+   "thematiques": [
+    "Art contemporain"
+   ],
+   "tarif": {
+    "type": "gratuit",
+    "prix_min": 0,
+    "billetterie": "https://www.fondation-pernod-ricard.com/fr/expo/loeil-et-la-dent"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/29/huge-489a0f46d0d488f7d8be2514006f91ea.jpg",
+   "lien": "https://www.paris.fr/evenements/l-oeil-et-la-dent-130360",
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-30"
+  },
+  {
+   "id": "qfap-130343",
+   "titre": "MELISSA SHOOK — Daily Self-Portraits 1972-1973",
+   "resume": "La MEP présente, dans le nouvel espace de la Galerie 1, Melissa Shook — Daily Self- Portraits 1972-1973 : la première exposition monographique institutionnelle en Europe de cette artiste américaine. Une occasion rare de découvrir cette œuvre pionnière de la photographie féministe, traversée par les questions de mémoire, d’absence et de construction de soi.",
+   "debut": "2027-02-03",
+   "fin": "2027-04-24",
+   "horaires": "Du mercredi 03 février 2027 au samedi 24 avril 2027 : mercredi, vendredi de 11h00 à 21h00 jeudi de 11h00 à 22h00 samedi, dimanche de 10h00 à 18h00",
+   "lieu": "Maison Européenne de la Photographie",
+   "adresse": "5/7 rue de fourcy, 75004 Paris",
+   "lat": 48.85508,
+   "lon": 2.359244,
+   "thematiques": [
+    "Photographie",
+    "Histoire & patrimoine",
+    "Sciences & nature",
+    "Société & monde"
+   ],
+   "tarif": {
+    "type": "payant",
+    "reservation": true,
+    "billetterie": "https://www.mep-fr.org/event/melissa-shook-daily-self-portraits-1972-1973/"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/29/huge-c7640c9e32cdd0364061a8458ef401ce.jpg",
+   "lien": "https://www.paris.fr/evenements/melissa-shook-daily-self-portraits-1972-1973-130343",
+   "accessible": true,
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-30"
+  },
+  {
    "id": "sel-petitpalais-bruxelles-1900",
    "titre": "Bruxelles 1900",
    "resume": "Bruxelles, capitale de l'Art nouveau et des avant-gardes autour de 1900.",
@@ -6721,6 +6922,32 @@
    "lien": "https://www.paris.fr/evenements/hassan-hajjaj-acid-arab-my-rock-stars-117980",
    "source": "Que faire à Paris (Open Data Ville de Paris)",
    "vu_le": "2026-11-03"
+  },
+  {
+   "id": "qfap-130342",
+   "titre": "ISHIUCHI MIYAKO — Textures du temps",
+   "resume": "La MEP présente la première grande rétrospective française d’Ishiuchi Miyako (1947, Kiryū, Japon), artiste majeure et l’une des premières femmes photographes japonaises à s’imposer sur la scène artistique nationale et internationale. Réunissant plus de deux cents œuvres, l’exposition déploie, à travers une dizaine de séries, les cinq décennies de son parcours, depuis ses débuts au milieu des année",
+   "debut": "2027-02-03",
+   "fin": "2027-04-25",
+   "horaires": "Du mercredi 03 février 2027 au dimanche 25 avril 2027 : mercredi, vendredi de 11h00 à 21h00 jeudi de 11h00 à 22h00 samedi, dimanche de 10h00 à 20h00",
+   "lieu": "Maison Européenne de la Photographie",
+   "adresse": "5/7 rue de fourcy, 75004 Paris",
+   "lat": 48.85508,
+   "lon": 2.359244,
+   "thematiques": [
+    "Photographie",
+    "Beaux-arts"
+   ],
+   "tarif": {
+    "type": "payant",
+    "reservation": true,
+    "billetterie": "https://www.mep-fr.org/event/ishiuchi-miyako-textures-du-temps/"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/29/huge-3fcb4f53a6a2e1b93e826134dc7dff30.jpg",
+   "lien": "https://www.paris.fr/evenements/ishiuchi-miyako-textures-du-temps-130342",
+   "accessible": true,
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-30"
   },
   {
    "id": "qfap-128052",
@@ -6940,6 +7167,42 @@
    "vu_le": "2026-11-03"
   },
   {
+   "id": "qfap-130362",
+   "titre": "Bacon face à Picasso",
+   "resume": "un parcours au sein de sa collection permanente. Il mettra en dialogue 12 œuvres de Francis Bacon avec celles de Pablo Picasso, grâce aux prestigieux prêts de la Tate Modern de Londres et de la MB Art Collection de Monaco ainsi qu’au partenariat exceptionnel de la Hugh Lane Gallery de Dublin. Ce parcours, déployé dans l’accrochage des collections permanentes est présenté en parallèle de l’expositi",
+   "debut": "2027-01-12",
+   "fin": "2027-05-16",
+   "horaires": "Du mardi 12 janvier 2027 au dimanche 16 mai 2027 : mardi, mercredi, jeudi, vendredi, samedi, dimanche de 09h30 à 18h00",
+   "lieu": "Musée national Picasso-Paris",
+   "adresse": "5, rue de Thorigny, 75003 Paris",
+   "lat": 48.8596039958576,
+   "lon": 2.36251702642184,
+   "thematiques": [
+    "Beaux-arts",
+    "Design, mode & arts déco",
+    "Société & monde"
+   ],
+   "tarif": {
+    "type": "payant",
+    "detail": "De 0 à 16 euros.",
+    "prix_min": 16.0,
+    "reservation": true,
+    "billetterie": "https://www.museepicassoparis.fr/fr/agenda/bacon-face-a-picasso-2/"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/29/huge-76e894233d61f491663e7356f97e14d3.png",
+   "lien": "https://www.paris.fr/evenements/bacon-face-a-picasso-130362",
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-30",
+   "affluence": {
+    "visiteurs": 210818,
+    "annee": 0,
+    "lieu": "musée Picasso",
+    "niveau": 1,
+    "score": 5.324,
+    "source": "Fréquentation des Musées de France (ministère de la Culture, data.gouv.fr)"
+   }
+  },
+  {
    "id": "qfap-105920",
    "titre": "Les secrets de l'Alhambra nasride",
    "resume": "Joyau de l’art islamique, unique complexe palatial musulman conservé en Occident, l’Alhambra est l’un des monuments les plus visités au monde. C'est l'Alhambra telle que bâtie par les sultans nasrides – bien différente de la forteresse actuelle – que l’exposition met en lumière, en dévoilant et en décryptant certains de ses secrets à l’apogée de sa splendeur, sous le règne du sultan Muhammad V, au",
@@ -7141,6 +7404,92 @@
    "vu_le": "2026-12-04"
   },
   {
+   "id": "qfap-130367",
+   "titre": "Folies d'Espagne",
+   "resume": "Apparues à la fin du Moyen Âge, les Folies d'Espagne traversent les siècles et les genres musicaux. C'est ce thème musical que la programmation du musée (exposition, concerts et dispositif pédagogique) vous propose de découvrir et de reconnaître.",
+   "debut": "2027-02-23",
+   "fin": "2027-06-20",
+   "horaires": "Du mardi 23 février 2027 au dimanche 20 juin 2027 : mardi, mercredi, jeudi, vendredi, samedi, dimanche de 09h30 à 18h00",
+   "lieu": "Musée de Cluny - Musée national du Moyen Âge",
+   "adresse": "28, rue du Sommerard, 75005 Paris",
+   "lat": 48.8505250117045,
+   "lon": 2.34322699827291,
+   "thematiques": [
+    "Histoire & patrimoine"
+   ],
+   "tarif": {
+    "type": "payant",
+    "detail": "De 12 à 14 euros.",
+    "prix_min": 14.0,
+    "reservation": true,
+    "billetterie": "https://www.musee-moyenage.fr/en-ce-moment/folies-despagne"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/29/huge-e032630de41640897344aff0eac049b9.jpg",
+   "lien": "https://www.paris.fr/evenements/folies-d-espagne-130367",
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-30"
+  },
+  {
+   "id": "qfap-130346",
+   "titre": "Aïnous. Une voix du Japon",
+   "resume": "Population autochtone d’Asie du Nord-Est, les Aïnous sont historiquement associés à un vaste territoire qui s’étend du Japon à la Russie, correspondant à la partie nord de Honshū, aux îles de Hokkaidō, Sakhaline et de la chaîne des Kouriles, jusqu’à la pointe méridionale de la péninsule du Kamchatka.",
+   "debut": "2027-01-26",
+   "fin": "2027-06-27",
+   "horaires": "Du mardi 26 janvier 2027 au dimanche 27 juin 2027 : jeudi de 10h30 à 22h00 mardi, mercredi, vendredi, samedi, dimanche de 10h30 à 19h00",
+   "lieu": "Musée du quai Branly - Jacques Chirac",
+   "adresse": "37, quai Jacques Chirac, 75007 Paris",
+   "lat": 48.861512805187,
+   "lon": 2.29765788979325,
+   "thematiques": [
+    "Autres"
+   ],
+   "tarif": {
+    "type": "payant",
+    "detail": "De 0 à 14 euros.",
+    "prix_min": 14.0,
+    "reservation": true,
+    "billetterie": "https://www.quaibranly.fr/fr/expositions/ainous?_gl=1*hbzqre*_up*MQ..*_ga*MjA5NzI0MjEzOC4xNzk4NTU1MjQy*_ga_BJLK306S4B*czE3OTg1NTUyNDEkbzEkZzAkdDE3OTg1NTUyNDEkajYwJGwwJGgw"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/29/huge-2ed2ec4dfaab59c15b894e62eecf6789.jpg",
+   "lien": "https://www.paris.fr/evenements/ainous-une-voix-du-japon-130346",
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-30",
+   "affluence": {
+    "visiteurs": 1270000,
+    "annee": 2024,
+    "lieu": "Musée du quai Branly – Jacques Chirac",
+    "niveau": 2,
+    "score": 6.104,
+    "source": "Liste Wikipédia (Club Innovation Culture / ministère de la Culture)"
+   }
+  },
+  {
+   "id": "qfap-130351",
+   "titre": "En construction, une exposition à jouer",
+   "resume": "« En construction », exposition « à jouer » pour le jeune public propose une traversée de l'histoire de l'Atelier des enfants du Centre Pompidou à travers un ensemble de jeux de construction et des rééditions d'ateliers réalisés en collaboration avec des artistes.",
+   "debut": "2027-02-25",
+   "fin": "2027-06-28",
+   "horaires": "Du jeudi 25 février 2027 au lundi 28 juin 2027 : lundi, mercredi, jeudi, vendredi, samedi, dimanche de 11h00 à 19h00",
+   "lieu": "Maison Pompidou",
+   "adresse": "50, rue Rambuteau, 75003 Paris",
+   "lat": 48.8615920156527,
+   "lon": 2.35224500408034,
+   "thematiques": [
+    "Histoire & patrimoine",
+    "Jeunesse"
+   ],
+   "tarif": {
+    "type": "gratuit",
+    "detail": "Entrée libre, dans la limite des places disponibles.",
+    "prix_min": 0,
+    "billetterie": "https://www.centrepompidou.fr/fr/programme/agenda/evenement/4VNhYRB"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/29/huge-8ac4845f9c28794212ad82e10e49f3d4.jpg",
+   "lien": "https://www.paris.fr/evenements/en-construction-une-exposition-a-jouer-130351",
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-30"
+  },
+  {
    "id": "qfap-123949",
    "titre": "L’expo 4 pattes – Semons nos résistances",
    "resume": "Le MAIF Social Club invite l’équipe de La Cité des bébés (Cité des Sciences) sur un temps dédié aux 0-23 mois et leurs accompagnateurs.",
@@ -7165,6 +7514,32 @@
    "lien": "https://www.paris.fr/evenements/l-expo-4-pattes-semons-nos-resistances-123949",
    "source": "Que faire à Paris (Open Data Ville de Paris)",
    "vu_le": "2026-11-03"
+  },
+  {
+   "id": "qfap-130352",
+   "titre": "Albert Camus. Empêcher que le monde se défasse",
+   "resume": "La Bibliothèque nationale de France consacre une grande exposition à Albert Camus (1913-1960) pour célébrer l’entrée à la BnF de ses archives, récemment acquises par l’État, mais aussi le soixante-dixième anniversaire de l’obtention du prix Nobel de littérature par l’auteur de L’Étranger et de La Peste.",
+   "debut": "2027-04-01",
+   "fin": "2027-07-04",
+   "horaires": "Du jeudi 01 avril 2027 au dimanche 04 juillet 2027 : mercredi, jeudi, vendredi, samedi, dimanche de 10h00 à 18h00 mardi de 10h00 à 20h00",
+   "lieu": "BnF Richelieu – Galerie Mansart - galerie Pigott",
+   "adresse": "5, rue Vivienne, 75002 Paris",
+   "lat": 48.8670219801678,
+   "lon": 2.33890897703307,
+   "thematiques": [
+    "Société & monde"
+   ],
+   "tarif": {
+    "type": "payant",
+    "detail": "De 0 à 15 euros.",
+    "prix_min": 15.0,
+    "reservation": true,
+    "billetterie": "https://www.bnf.fr/fr/agenda/albert-camus"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/29/huge-bcc76c7b957428f512bec75ab657c53d.jpg",
+   "lien": "https://www.paris.fr/evenements/albert-camus-empecher-que-le-monde-se-defasse-130352",
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-30"
   },
   {
    "id": "qfap-127309",
@@ -7435,6 +7810,31 @@
    "accessible": true,
    "source": "Que faire à Paris (Open Data Ville de Paris)",
    "vu_le": "2026-11-03"
+  },
+  {
+   "id": "qfap-130361",
+   "titre": "Exposition personnelle de Sarah Benslimane",
+   "resume": "Le travail de Sarah Benslimane reflète la surabondance d’informations, d’images, d’histoires et de styles désormais accessibles simultanément et instantanément. Ses peintures sculpturales jouent avec les attentes du spectateur face au réel et semblent proposer les indices d’un puzzle devenu hors de contrôle.",
+   "debut": "2027-05-14",
+   "fin": "2027-07-17",
+   "horaires": "Du vendredi 14 mai 2027 au samedi 17 juillet 2027 : mercredi de 11h00 à 21h00 mardi, jeudi, vendredi, samedi de 11h00 à 19h00",
+   "lieu": "Fondation Pernod Ricard",
+   "adresse": "1, cour Paul Ricard, 75008 Paris",
+   "lat": 48.8774170069385,
+   "lon": 2.32655799124694,
+   "thematiques": [
+    "Art contemporain",
+    "Beaux-arts"
+   ],
+   "tarif": {
+    "type": "gratuit",
+    "prix_min": 0,
+    "billetterie": "https://www.fondation-pernod-ricard.com/fr/expo/exposition-personnelle-de-sarah-benslimane"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/29/huge-b7fe048f9cfb175f15cd053ca0bc2a3c.jpg",
+   "lien": "https://www.paris.fr/evenements/exposition-personnelle-de-sarah-benslimane-130361",
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-30"
   },
   {
    "id": "qfap-127368",
@@ -7783,6 +8183,35 @@
    "vu_le": "2026-11-03"
   },
   {
+   "id": "qfap-130357",
+   "titre": "Marcel Duchamp. Portrait possible",
+   "resume": "Le Centre Pompidou et le Grand Palais présentent une grande rétrospective consacrée à Marcel Duchamp. Grâce à des prêts exceptionnels du MoMA et du Philadelphia Museum of Art, l’exposition retrace le parcours de cet artiste singulier et explore les multiples facettes d’une œuvre qui a profondément transformé l’art des 20e et 21e siècles.",
+   "debut": "2027-03-23",
+   "fin": "2027-08-01",
+   "horaires": "Du mardi 23 mars 2027 au dimanche 01 août 2027 : vendredi de 09h30 à 22h30 mardi, mercredi, jeudi, samedi, dimanche de 09h30 à 20h00",
+   "lieu": "Grand Palais",
+   "adresse": "Avenue Winston Churchill, 75008 Paris",
+   "lat": 48.8659118578112,
+   "lon": 2.31382085611823,
+   "thematiques": [
+    "Art contemporain",
+    "Beaux-arts",
+    "Histoire & patrimoine"
+   ],
+   "tarif": {
+    "type": "payant",
+    "detail": "De 0 à 19 euros.",
+    "prix_min": 19.0,
+    "reservation": true,
+    "billetterie": "https://www.grandpalais.fr/fr/programme/marcel-duchamp"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/29/huge-09a9490afefda5ca4f2e7b3e9889ea9d.png",
+   "lien": "https://www.paris.fr/evenements/marcel-duchamp-130357",
+   "accessible": true,
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-30"
+  },
+  {
    "id": "qfap-127322",
    "titre": "1927, le temps retrouvé",
    "resume": "À l’origine de l’idée de cette exposition ? Une fermeture. Celle du Centre Pompidou. Une envie s’impose alors : qu’imaginer ensemble pour présenter une partie de ses collections pendant les travaux ? La réponse ne sera ni une rétrospective, ni un par-cours thématique, mais une idée beaucoup plus tranchée : se concentrer sur une seule année, 1927. Une année qui coïncide avec le centenaire du musée ",
@@ -7814,6 +8243,40 @@
     "niveau": 2,
     "score": 6.079,
     "source": "Liste Wikipédia ; Orsay + Orangerie = 4 949 835 (communiqué officiel)"
+   }
+  },
+  {
+   "id": "qfap-130338",
+   "titre": "Transcontinentales. Un siècle de photographies entre l’Europe et l’Asie",
+   "resume": "Pour la première fois, le musée Cernuschi présente au public sa collection de photographies.",
+   "debut": "2027-05-14",
+   "fin": "2027-08-08",
+   "horaires": "Du vendredi 14 mai 2027 au dimanche 08 août 2027 : mardi, mercredi, jeudi, vendredi, samedi, dimanche de 10h00 à 18h00",
+   "lieu": "Musée Cernuschi - Musée des arts de l'Asie de la Ville de Paris",
+   "adresse": "7 avenue Velasquez, 75008 Paris",
+   "lat": 48.879638,
+   "lon": 2.312456,
+   "thematiques": [
+    "Photographie",
+    "Histoire & patrimoine",
+    "Sciences & nature"
+   ],
+   "tarif": {
+    "type": "payant",
+    "reservation": true,
+    "billetterie": "https://www.parismusees.paris.fr/fr/exposition/transcontinentales"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/29/huge-1d5cf2b6120f4e1eff4c3e03455660e9.jpg",
+   "lien": "https://www.paris.fr/evenements/transcontinentales-un-siecle-de-photographies-entre-l-europe-et-l-asie-130338",
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-30",
+   "affluence": {
+    "visiteurs": 93885,
+    "annee": 2019,
+    "lieu": "musée Cernuschi, musée des arts de l'Asie de la ville de Paris",
+    "niveau": 0,
+    "score": 4.973,
+    "source": "Fréquentation des Musées de France (ministère de la Culture, data.gouv.fr)"
    }
   },
   {
@@ -7868,6 +8331,41 @@
    "accessible": true,
    "source": "Que faire à Paris (Open Data Ville de Paris)",
    "vu_le": "2026-12-29"
+  },
+  {
+   "id": "qfap-130373",
+   "titre": "Christine Safa",
+   "resume": "Au printemps 2027, l’artiste française d’origine libanaise Christine Safa est l’invitée des programmes contemporains pour une exposition en dialogue avec les œuvres symbolistes d’Odilon Redon, dans les deux salles du parcours consacrées à son travail au sein de la galerie Françoise Cachin.",
+   "debut": "2027-04-27",
+   "fin": "2027-08-22",
+   "horaires": "Du mardi 27 avril 2027 au dimanche 22 août 2027 : jeudi de 09h30 à 21h45 mardi, mercredi, vendredi, samedi, dimanche de 09h30 à 18h00",
+   "lieu": "Musée d'Orsay",
+   "adresse": "Esplanade Valéry Giscard d'Estaing, 75007 Paris",
+   "lat": 48.8603522858312,
+   "lon": 2.32675478488623,
+   "thematiques": [
+    "Art contemporain",
+    "Beaux-arts"
+   ],
+   "tarif": {
+    "type": "payant",
+    "detail": "De 0 à 16 euros.",
+    "prix_min": 16.0,
+    "reservation": true,
+    "billetterie": "https://www.musee-orsay.fr/fr/programme/agenda/expositions/christine-safa"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/29/huge-7e2e748914accd75e36f56262da8b978.jpg",
+   "lien": "https://www.paris.fr/evenements/christine-safa-130373",
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-30",
+   "affluence": {
+    "visiteurs": 3751141,
+    "annee": 2024,
+    "lieu": "Musée d'Orsay",
+    "niveau": 3,
+    "score": 6.574,
+    "source": "Liste Wikipédia « most-visited museums in France » ; Orsay + Orangerie = 4 949 835 (communiqué officiel)"
+   }
   },
   {
    "id": "qfap-130336",
@@ -7930,6 +8428,41 @@
    "vu_le": "2026-11-10"
   },
   {
+   "id": "qfap-130345",
+   "titre": "Le Sentiment du Monde. Carte blanche au Centre Pompidou",
+   "resume": "Le musée du quai Branly – Jacques Chirac a confié au Centre Pompidou le soin de sélectionner diverses oeuvres de sa collection pour ponctuer le parcours permanent de résonances artistiques permettant un dialogue entre les deux collections.",
+   "debut": "2027-01-19",
+   "fin": "2027-08-26",
+   "horaires": "Du mardi 19 janvier 2027 au jeudi 26 août 2027 : jeudi de 10h30 à 22h00 mardi, mercredi, vendredi, samedi, dimanche de 10h30 à 19h00",
+   "lieu": "Musée du quai Branly - Jacques Chirac",
+   "adresse": "37, quai Jacques Chirac, 75007 Paris",
+   "lat": 48.861512805187,
+   "lon": 2.29765788979325,
+   "thematiques": [
+    "Art contemporain",
+    "Société & monde"
+   ],
+   "tarif": {
+    "type": "payant",
+    "detail": "De 0 à 14 euros.",
+    "prix_min": 14.0,
+    "reservation": true,
+    "billetterie": "https://www.quaibranly.fr/fr/expositions/le-sentiment-du-monde?_gl=1*x7qimf*_up*MQ..*_ga*MTc3MDQzNzMwNi4xNzk4NTU0OTI1*_ga_BJLK306S4B*czE3OTg1NTQ5MjUkbzEkZzAkdDE3OTg1NTQ5MjUkajYwJGwwJGgw"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/29/huge-5e5c5036a652dcb1ebe567b0e5cf81e3.jpg",
+   "lien": "https://www.paris.fr/evenements/le-sentiment-du-monde-carte-blanche-au-centre-pompidou-130345",
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-30",
+   "affluence": {
+    "visiteurs": 1270000,
+    "annee": 2024,
+    "lieu": "Musée du quai Branly – Jacques Chirac",
+    "niveau": 2,
+    "score": 6.104,
+    "source": "Liste Wikipédia (Club Innovation Culture / ministère de la Culture)"
+   }
+  },
+  {
    "id": "qfap-124252",
    "titre": "Esprit critique à la Cité des sciences et de l'industrie : venez vous tester",
    "resume": "Sous le déluge d’images, informations, incitations qui nous assaille de toutes parts, comment se forger un jugement éclairé ? Affûtez votre esprit critique à la Cité des sciences et de l’industrie ! Cette exposition temporaire ludique, à la trame narrative décalée, invite à explorer nos mécanismes cognitifs et les phénomènes sociaux qui orientent nos choix. Comment ? En se soumettant à quelques te",
@@ -7954,6 +8487,42 @@
    "lien": "https://www.paris.fr/evenements/esprit-critique-a-la-cite-des-sciences-et-de-l-industrie-venez-vous-tester-124252",
    "source": "Que faire à Paris (Open Data Ville de Paris)",
    "vu_le": "2026-11-03"
+  },
+  {
+   "id": "qfap-130363",
+   "titre": "Harlem renaissance – modernités noires",
+   "resume": "Considérée comme l’un des premiers mouvements d’avant-garde américains, la Harlem Renaissance s’est caractérisée par une intense effervescence culturelle et intellectuelle noire américaine qui a animé le quartier éponyme de Harlem de New York et d’autres centres industriels du nord des Etats-Unis, de la fin des années 1910 à 1940. En 1900 encore, 9 afro-américains sur 10 labouraient les champs des",
+   "debut": "2027-03-31",
+   "fin": "2027-08-29",
+   "horaires": "Du mercredi 31 mars 2027 au dimanche 29 août 2027 : mardi, mercredi, jeudi, vendredi, samedi, dimanche de 09h30 à 18h00",
+   "lieu": "Musée national Picasso-Paris",
+   "adresse": "5, rue de Thorigny, 75003 Paris",
+   "lat": 48.8596039958576,
+   "lon": 2.36251702642184,
+   "thematiques": [
+    "Beaux-arts",
+    "Design, mode & arts déco",
+    "Architecture & ville"
+   ],
+   "tarif": {
+    "type": "payant",
+    "detail": "De 0 à 16 euros.",
+    "prix_min": 16.0,
+    "reservation": true,
+    "billetterie": "https://www.museepicassoparis.fr/fr/agenda/harlem-renaissance-modernites-noires/"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/29/huge-837a75207bb519fa394619d13a61e2b9.jpg",
+   "lien": "https://www.paris.fr/evenements/harlem-renaissance-modernites-noires-130363",
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-30",
+   "affluence": {
+    "visiteurs": 210818,
+    "annee": 0,
+    "lieu": "musée Picasso",
+    "niveau": 1,
+    "score": 5.324,
+    "source": "Fréquentation des Musées de France (ministère de la Culture, data.gouv.fr)"
+   }
   },
   {
    "id": "qfap-127324",
@@ -8007,6 +8576,31 @@
    "lien": "https://www.paris.fr/evenements/transparence-la-premiere-exposition-du-palais-des-enfants-92017",
    "source": "Que faire à Paris (Open Data Ville de Paris)",
    "vu_le": "2026-11-03"
+  },
+  {
+   "id": "qfap-130364",
+   "titre": "Trésors",
+   "resume": "Avec l'exposition « Trésors », la Monnaie de Paris explore un thème universel qui ne cesse de nourrir notre imaginaire collectif.",
+   "debut": "2027-04-02",
+   "fin": "2027-09-04",
+   "horaires": "Du vendredi 02 avril 2027 au dimanche 05 septembre 2027 : mercredi de 11h00 à 21h00 mardi, jeudi, vendredi, samedi de 11h00 à 18h00",
+   "lieu": "Monnaie de Paris",
+   "adresse": "11, quai de Conti, 75006 Paris",
+   "lat": 48.8567460183318,
+   "lon": 2.3391999967113,
+   "thematiques": [
+    "Autres"
+   ],
+   "tarif": {
+    "type": "payant",
+    "detail": "Ouverture de la billetterie à venir Les réservations pour les groupes sont ouvertes !&nbsp; Écrivez-nous à l'adresse : reservations-groupes@monnaiedeparis.fr",
+    "reservation": true,
+    "billetterie": "https://www.monnaiedeparis.fr/fr/le-lieu-culturel/expositions/exposition-tresors"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/29/huge-6179435e23869375498bb037fc9a2103.jpg",
+   "lien": "https://www.paris.fr/evenements/tresors-130364",
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-30"
   },
   {
    "id": "qfap-128743",
@@ -8191,6 +8785,41 @@
    "vu_le": "2026-11-10"
   },
   {
+   "id": "qfap-130377",
+   "titre": "Le mystère Fabiola",
+   "resume": "Présentée au Salon de 1885, la Fabiola de Jean-Jacques Henner est aujourd’hui disparue. Sa trace se perd à la fin du XIXe siècle, tandis que de nombreuses copies témoignent de sa célébrité. L’exposition retrace l’histoire de l’œuvre à partir des archives, photographies et documents conservés au musée, tout en présentant les recherches menées pour tenter de la retrouver.",
+   "debut": "2027-02-03",
+   "fin": "2027-09-20",
+   "horaires": "Du mercredi 03 février 2027 au lundi 20 septembre 2027 : lundi, mercredi, jeudi, vendredi, samedi, dimanche de 11h00 à 18h00",
+   "lieu": "Musée national Jean-Jacques Henner",
+   "adresse": "43, avenue de Villiers, 75017 Paris",
+   "lat": 48.8830410125121,
+   "lon": 2.30771103049989,
+   "thematiques": [
+    "Photographie",
+    "Histoire & patrimoine"
+   ],
+   "tarif": {
+    "type": "payant",
+    "detail": "De 0 à 8 euros.",
+    "prix_min": 8.0,
+    "reservation": true,
+    "billetterie": "https://musee-henner.fr/agenda/evenement/le-mystere-fabiola"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/29/huge-664ab56f47947dc4645f9cbc155fe777.jpg",
+   "lien": "https://www.paris.fr/evenements/le-mystere-fabiola-130377",
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-30",
+   "affluence": {
+    "visiteurs": 16510,
+    "annee": 0,
+    "lieu": "musée Jean-Jacques Henner",
+    "niveau": 0,
+    "score": 4.218,
+    "source": "Fréquentation des Musées de France (ministère de la Culture, data.gouv.fr)"
+   }
+  },
+  {
    "id": "qfap-123182",
    "titre": "Bicentenaire de la photographie 2026-2027 aux Archives de Paris",
    "resume": "Découvrez deux nouvelles expositions proposées par les Archives de Paris",
@@ -8348,6 +8977,39 @@
    "lien": "https://www.paris.fr/evenements/habiter-les-profondeurs-du-temps-dialogues-entre-art-contemporain-et-archeologie-130333",
    "source": "Que faire à Paris (Open Data Ville de Paris)",
    "vu_le": "2026-12-29"
+  },
+  {
+   "id": "qfap-130339",
+   "titre": "FLORE. Les amitiés romantiques",
+   "resume": "Que reste-t-il aujourd’hui du romantisme dans l’art ? Cette question traverse le travail de la photographe FLORE depuis de nombreuses années.",
+   "debut": "2027-05-22",
+   "fin": "2027-11-21",
+   "horaires": "Du samedi 22 mai 2027 au dimanche 21 novembre 2027 : mardi, mercredi, jeudi, vendredi, samedi, dimanche de 10h00 à 18h00",
+   "lieu": "Musée de la Vie romantique, Hôtel Scheffer-Renan",
+   "adresse": "16 rue Chaptal, 75009 Paris",
+   "lat": 48.880901,
+   "lon": 2.333289,
+   "thematiques": [
+    "Photographie"
+   ],
+   "tarif": {
+    "type": "payant",
+    "reservation": true,
+    "billetterie": "https://www.parismusees.paris.fr/fr/exposition/flore"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/29/huge-89a703866a6e38ea1a19b6b5c6abee48.jpg",
+   "lien": "https://www.paris.fr/evenements/flore-les-amities-romantiques-130339",
+   "accessible": true,
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-30",
+   "affluence": {
+    "visiteurs": 75193,
+    "annee": 0,
+    "lieu": "musée de la vie romantique",
+    "niveau": 0,
+    "score": 4.876,
+    "source": "Fréquentation des Musées de France (ministère de la Culture, data.gouv.fr)"
+   }
   },
   {
    "id": "qfap-128747",
@@ -8657,6 +9319,34 @@
    }
   },
   {
+   "id": "qfap-130349",
+   "titre": "Claude Ponti, Les enfants d’abord",
+   "resume": "Embarquez les enfants d’abord et toute la famille dans le monde pétillant de Claude Ponti, auteur de littérature jeunesse et illustrateur ! Cette nouvelle exposition à la croisée de l’art et de la science crée un dialogue entre son œuvre et les recherches menées au Musée de l’Homme autour de l’enfance, du vivant et du langage.",
+   "debut": "2027-02-03",
+   "fin": "2028-01-03",
+   "horaires": "Du mercredi 03 février 2027 au lundi 03 janvier 2028 : lundi, mercredi, jeudi, vendredi, samedi, dimanche de 11h00 à 19h00",
+   "lieu": "Musée de l'Homme",
+   "adresse": "17, place du Trocadéro, 75016 Paris",
+   "lat": 48.8627138288854,
+   "lon": 2.28248596074702,
+   "thematiques": [
+    "Sciences & nature",
+    "Société & monde",
+    "Jeunesse"
+   ],
+   "tarif": {
+    "type": "payant",
+    "detail": "De 12 à 15 euros.",
+    "prix_min": 15.0,
+    "reservation": true,
+    "billetterie": "https://www.museedelhomme.fr/fr/exposition/claude-ponti-les-enfants-d-abord"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/29/huge-a838e0110f7c5577c5183d52c7d7a5a0.jpg",
+   "lien": "https://www.paris.fr/evenements/claude-ponti-les-enfants-d-abord-130349",
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-30"
+  },
+  {
    "id": "qfap-117292",
    "titre": "« Sur les traces des dinosaures » à la Grande Galerie de l'Évolution",
    "resume": "Prêts pour un voyage de 140 millions d’années sur les traces des dinosaures du Crétacé ? Suivez le quotidien des paléontologues sur un chantier de fouilles, et apprenez-en plus sur les formidables découvertes du célèbre site paléontologique d'Angeac-Charente !",
@@ -8709,6 +9399,138 @@
    "accessible": true,
    "source": "Que faire à Paris (Open Data Ville de Paris)",
    "vu_le": "2026-11-07"
+  },
+  {
+   "id": "qfap-130375",
+   "titre": "Un autre Art nouveau. D'Amsterdam à Java",
+   "resume": "À la fin du XIXe, la scène artistique aux Pays-Bas s'articule à la fois autour de dynamiques locales, nourries par l'histoire du pays et la construction de son identité propre, et de la réception d'évolutions internationales, comme le symbolisme dans les années 1880. Peu montrée en tant que telle en France, elle se révèle néanmoins d'une grande richesse, participant pleinement au mouvement europée",
+   "debut": "2027-09-28",
+   "fin": "2028-01-09",
+   "horaires": "Du mardi 28 septembre 2027 au dimanche 09 janvier 2028 : jeudi de 09h30 à 21h45 mardi, mercredi, vendredi, samedi, dimanche de 09h30 à 18h00",
+   "lieu": "Musée d'Orsay",
+   "adresse": "Esplanade Valéry Giscard d'Estaing, 75007 Paris",
+   "lat": 48.8603522858312,
+   "lon": 2.32675478488623,
+   "thematiques": [
+    "Beaux-arts",
+    "Histoire & patrimoine",
+    "Design, mode & arts déco",
+    "Architecture & ville"
+   ],
+   "tarif": {
+    "type": "payant",
+    "detail": "De 0 à 16 euros.",
+    "prix_min": 16.0,
+    "reservation": true,
+    "billetterie": "https://www.musee-orsay.fr/fr/programme/agenda/expositions/un-autre-art-nouveau-damsterdam-java"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/29/huge-b66d81bb383568925e4081013fb24974.jpg",
+   "lien": "https://www.paris.fr/evenements/un-autre-art-nouveau-d-amsterdam-a-java-130375",
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-30",
+   "affluence": {
+    "visiteurs": 3751141,
+    "annee": 2024,
+    "lieu": "Musée d'Orsay",
+    "niveau": 3,
+    "score": 6.574,
+    "source": "Liste Wikipédia « most-visited museums in France » ; Orsay + Orangerie = 4 949 835 (communiqué officiel)"
+   }
+  },
+  {
+   "id": "qfap-130374",
+   "titre": "Isaac de Camondo. Le don du siècle. Portrait d'un collectionneur oublié",
+   "resume": "Le musée d’Orsay consacre pour la première fois une exposition à Isaac de Camondo (1850(ou 1851)-1911), figure singulière de la Belle Époque, collectionneur passionné, mécène et exceptionnel donateur. Banquier, compositeur et esthète visionnaire, ce comte italien d’origine juive, né à Constantinople, a légué à l’État français plus de 800 œuvres, aujourd’hui parmi les chefs-d’œuvre des collections ",
+   "debut": "2027-09-21",
+   "fin": "2028-01-16",
+   "horaires": "Du mardi 21 septembre 2027 au dimanche 16 janvier 2028 : jeudi de 09h30 à 21h45 mardi, mercredi, vendredi, samedi, dimanche de 09h30 à 18h00",
+   "lieu": "Musée d'Orsay",
+   "adresse": "Esplanade Valéry Giscard d'Estaing, 75007 Paris",
+   "lat": 48.8603522858312,
+   "lon": 2.32675478488623,
+   "thematiques": [
+    "Beaux-arts",
+    "Histoire & patrimoine"
+   ],
+   "tarif": {
+    "type": "payant",
+    "detail": "De 0 à 16 euros.",
+    "prix_min": 16.0,
+    "reservation": true,
+    "billetterie": "https://www.musee-orsay.fr/fr/programme/agenda/expositions/isaac-de-camondo-le-don-du-siecle"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/29/huge-424cfd98502b440de4a04a6e32a6c00b.jpg",
+   "lien": "https://www.paris.fr/evenements/isaac-de-camondo-le-don-du-siecle-portrait-d-un-collectionneur-oublie-130374",
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-30",
+   "affluence": {
+    "visiteurs": 3751141,
+    "annee": 2024,
+    "lieu": "Musée d'Orsay",
+    "niveau": 3,
+    "score": 6.574,
+    "source": "Liste Wikipédia « most-visited museums in France » ; Orsay + Orangerie = 4 949 835 (communiqué officiel)"
+   }
+  },
+  {
+   "id": "qfap-130376",
+   "titre": "Edmund De Waal. Retours",
+   "resume": "L’artiste britannique multidisciplinaire, potier et écrivain Edmund de Waal a été invité par le musée d’Orsay à intervenir dans les collections à l’automne 2027 à l’occasion d’une exposition dans laquelle dialogueront ses œuvres et les MNR dont le musée d’Orsay a la garde.",
+   "debut": "2027-10-19",
+   "fin": "2028-02-13",
+   "horaires": "Du mardi 19 octobre 2027 au dimanche 13 février 2028 : jeudi de 09h30 à 21h45 mardi, mercredi, vendredi, samedi, dimanche de 09h30 à 18h00",
+   "lieu": "Musée d'Orsay",
+   "adresse": "Esplanade Valéry Giscard d'Estaing, 75007 Paris",
+   "lat": 48.8603522858312,
+   "lon": 2.32675478488623,
+   "thematiques": [
+    "Autres"
+   ],
+   "tarif": {
+    "type": "payant",
+    "detail": "De 0 à 16 euros.",
+    "prix_min": 16.0,
+    "reservation": true,
+    "billetterie": "https://www.musee-orsay.fr/fr/programme/agenda/expositions/edmund-de-waal-retours"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/29/huge-980484b90b7388d7d1813c9804ec1e9d.jpg",
+   "lien": "https://www.paris.fr/evenements/edmund-de-waal-retours-130376",
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-30",
+   "affluence": {
+    "visiteurs": 3751141,
+    "annee": 2024,
+    "lieu": "Musée d'Orsay",
+    "niveau": 3,
+    "score": 6.574,
+    "source": "Liste Wikipédia « most-visited museums in France » ; Orsay + Orangerie = 4 949 835 (communiqué officiel)"
+   }
+  },
+  {
+   "id": "qfap-130370",
+   "titre": "Bill Viola",
+   "resume": "Dans le frigidarium des thermes de Lutèce, le travail de l'artiste contemporain Bill Viola entre en résonance avec l’histoire du lieu et l’héritage médiéval, autour de la symbolique de l’eau.",
+   "debut": "2027-10-19",
+   "fin": "2028-03-12",
+   "horaires": "Du mardi 19 octobre 2027 au dimanche 12 mars 2028 : mardi, mercredi, jeudi, vendredi, samedi, dimanche de 09h30 à 18h00",
+   "lieu": "Musée de Cluny - Musée national du Moyen Âge",
+   "adresse": "28, rue du Sommerard, 75005 Paris",
+   "lat": 48.8505250117045,
+   "lon": 2.34322699827291,
+   "thematiques": [
+    "Art contemporain"
+   ],
+   "tarif": {
+    "type": "payant",
+    "detail": "De 12 à 14 euros.",
+    "prix_min": 14.0,
+    "reservation": true,
+    "billetterie": "https://www.musee-moyenage.fr/en-ce-moment/exposition-bill-viola-au-musee-de-cluny"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/29/huge-af6eceaa91738d241cce3c68b957fc6a.jpg",
+   "lien": "https://www.paris.fr/evenements/bill-viola-130370",
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-30"
   },
   {
    "id": "qfap-118014",
