@@ -756,5 +756,16 @@
    "Bill Viola",
    "Isaac de Camondo. Le don du siècle. Portrait d'un collectionneur oublié"
   ]
+ },
+ {
+  "jour": "2026-12-31",
+  "total": 341,
+  "ajoutees": 2,
+  "retirees": 5,
+  "api_ok": true,
+  "titres_ajoutes": [
+   "Seuils : exposition de Magdalena Pereyra",
+   "Living Stills — Une performance d’Olivier Saillard avec Axelle Doué"
+  ]
  }
 ]

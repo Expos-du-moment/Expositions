@@ -1,152 +1,20 @@
 {
- "genere": "2026-12-30T13:07:24+00:00",
- "jour": "2026-12-30",
+ "genere": "2026-12-31T13:27:03+00:00",
+ "jour": "2026-12-31",
  "api_ok": true,
- "total": 344,
+ "total": 341,
  "par_tarif": {
-  "gratuit": 152,
+  "gratuit": 149,
   "gratuit_sous_condition": 11,
   "payant": 181,
   "inconnu": 0
  },
  "nouvelles": [
-  "qfap-130357",
-  "qfap-130356",
-  "qfap-130342",
-  "qfap-130352",
-  "qfap-130373",
-  "qfap-130359",
-  "qfap-130376",
-  "qfap-130363",
-  "qfap-130362",
-  "qfap-130358",
-  "qfap-130339",
-  "qfap-130364",
-  "qfap-130360",
-  "qfap-130375",
-  "qfap-130345",
-  "qfap-130377",
-  "qfap-130338",
-  "qfap-130346",
-  "qfap-130344",
-  "qfap-130367",
-  "qfap-130349",
-  "qfap-130347",
-  "qfap-130350",
-  "qfap-130351",
-  "qfap-130361",
-  "qfap-130343",
-  "qfap-130370",
-  "qfap-130374"
+  "qfap-130390",
+  "qfap-130096"
  ],
- "avec_affluence": 82,
+ "avec_affluence": 81,
  "expositions": [
-  {
-   "id": "qfap-124102",
-   "titre": "Expo Photos : La fièvre du samedi soir à la MDPH de Paris",
-   "resume": "Et si la fête était aussi un espace de liberté et de rencontres pour les jeunes adultes handicapés ? Jusqu’à fin octobre, les photographies de Patricia Lecomte s'exposent sur les murs de la MDPH de Paris pour témoigner de l’énergie et de la convivialité des soirées organisées par l’association HandinamiK.",
-   "debut": "2026-09-01",
-   "fin": "2026-12-30",
-   "horaires": "Du mardi 01 septembre 2026 au jeudi 31 décembre 2026 : lundi, mardi, mercredi, vendredi de 13h00 à 16h00 lundi, mardi, mercredi, vendredi de 09h00 à 12h00",
-   "lieu": "MDPH",
-   "adresse": "69 rue de la Victoire, 75009 Paris",
-   "lat": 48.8751810085379,
-   "lon": 2.33337298144278,
-   "thematiques": [
-    "Photographie",
-    "Sciences & nature"
-   ],
-   "tarif": {
-    "type": "gratuit",
-    "prix_min": 0
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/09/18/huge-d5eef8583b9c4bb91a93a622306acc10.jpg",
-   "lien": "https://www.paris.fr/evenements/expo-photos-la-fievre-du-samedi-soir-a-la-mdph-de-paris-124102",
-   "accessible": true,
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-11-03"
-  },
-  {
-   "id": "qfap-99418",
-   "titre": "Exposition : Les comédiennes des passerelles",
-   "resume": "Le Comité d’histoire de la Ville de Paris et la mairie du 10e arrondissement mettent à l’honneur les neuf célèbres femmes qui ont récemment donné leurs noms aux passerelles du canal Saint-Martin. Venez à leur rencontre !",
-   "debut": "2025-10-28",
-   "fin": "2026-12-30",
-   "horaires": "Du mardi 28 octobre 2025 au mercredi 30 décembre 2026 :",
-   "lieu": "Canal Saint-Martin",
-   "adresse": "Quai de Valmy au niveau de la rue de Lancry, 75010 Paris",
-   "lat": 48.8724341950853,
-   "lon": 2.36408006707754,
-   "thematiques": [
-    "Architecture & ville"
-   ],
-   "tarif": {
-    "type": "gratuit",
-    "prix_min": 0
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2025/10/16/huge-3ce8e8437a5e1b73b95afea107e0b17d.jpg",
-   "lien": "https://www.paris.fr/evenements/exposition-les-comediennes-des-passerelles-99418",
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-11-03"
-  },
-  {
-   "id": "qfap-126879",
-   "titre": "Pierre et Gilles. Rose pour toi, rose pour moi",
-   "resume": "Pierre et Gilles célèbrent 50 ans de collaboration artistique avec « rose pour toi, rose pour moi », une exposition d’une vingtaine de portraits réalisés ces deux dernières années. À cette occasion paraît Pierre et Gilles : 50 ans de création, une importante monographie retraçant cinq décennies de travail et publiée aux éditions INSIGHT.",
-   "debut": "2026-11-07",
-   "fin": "2026-12-30",
-   "horaires": "Du samedi 07 novembre 2026 au mercredi 30 décembre 2026 : mardi, mercredi, jeudi, vendredi, samedi de 10h00 à 19h00",
-   "lieu": "Galerie Templon Beaubourg",
-   "adresse": "30, rue Beaubourg, 75003 Paris",
-   "lat": 48.8620339934072,
-   "lon": 2.35407603082902,
-   "thematiques": [
-    "Photographie"
-   ],
-   "tarif": {
-    "type": "gratuit",
-    "prix_min": 0,
-    "billetterie": "https://www.templon.com/fr/expositions/rose-pour-toi-rose-pour-moi/?works"
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/10/30/huge-444b626c59a27c325c3797fe3fc6b0c7.jpg",
-   "lien": "https://www.paris.fr/evenements/pierre-et-gilles-rose-pour-toi-rose-pour-moi-126879",
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-11-03"
-  },
-  {
-   "id": "qfap-126043",
-   "titre": "Vacances de Noel 2026 - ateliers en famille",
-   "resume": "Profitez des vacances pour découvrir en famille l'étonnante collection de maquettes \"cachée\" au cœur des Invalides !",
-   "debut": "2026-12-19",
-   "fin": "2026-12-30",
-   "horaires": "Du samedi 19 décembre 2026 au jeudi 31 décembre 2026 : mercredi, samedi de 11h00 à 12h30",
-   "lieu": "Musée des Plans-Reliefs",
-   "adresse": "129 rue de Grenelle, 75007 Paris",
-   "lat": 48.8564987513427,
-   "lon": 2.31322268999505,
-   "thematiques": [
-    "Jeunesse"
-   ],
-   "tarif": {
-    "type": "payant",
-    "detail": "Réservation par formulaire sur le site internet du musée",
-    "reservation": true,
-    "billetterie": "https://museedesplansreliefs.fr/les-vacances-de-noel-en-famille"
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/09/huge-e3889aa1706fd19e2e08068546aef966.jpg",
-   "lien": "https://www.paris.fr/evenements/vacances-de-la-toussaint-2026-ateliers-en-famille-126043",
-   "accessible": true,
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-11-11",
-   "affluence": {
-    "visiteurs": 96314,
-    "annee": 0,
-    "lieu": "musée des Plans-Reliefs",
-    "niveau": 0,
-    "score": 4.984,
-    "source": "Fréquentation des Musées de France (ministère de la Culture, data.gouv.fr)"
-   }
-  },
   {
    "id": "qfap-117593",
    "titre": "\"Bon appétit les animaux !\" un album des éditions du Ricochet",
@@ -269,31 +137,6 @@
    },
    "image": "https://cdn.paris.fr/qfapv4/2026/11/25/huge-f6db5efc4d7a006cc01d196d29e8d02d.jpg",
    "lien": "https://www.paris.fr/evenements/exposition-vanecha-roudbaraki-128314",
-   "accessible": true,
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-11-27"
-  },
-  {
-   "id": "qfap-128304",
-   "titre": "Exposition des illustrations du conte «six et léo, une amitié incorrigible»",
-   "resume": "Venez découvrir un conte créé et illustré par les résidents de l'EHPAD Grenelle !",
-   "debut": "2026-11-03",
-   "fin": "2026-12-31",
-   "horaires": "Du mardi 03 novembre 2026 au jeudi 31 décembre 2026 : lundi, mardi, mercredi, jeudi, vendredi, samedi, dimanche de 11h00 à 18h00",
-   "lieu": "Ehpad Grenelle",
-   "adresse": "57 Rue Violet, 75015 Paris",
-   "lat": 48.8524758377758,
-   "lon": 2.29215672394133,
-   "thematiques": [
-    "Street art & BD",
-    "Jeunesse"
-   ],
-   "tarif": {
-    "type": "gratuit",
-    "prix_min": 0
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/25/huge-c97fd76c11168db40faa66962d2d329c.png",
-   "lien": "https://www.paris.fr/evenements/exposition-des-illustrations-du-conte-six-et-leo-une-amitie-incorrigible-128304",
    "accessible": true,
    "source": "Que faire à Paris (Open Data Ville de Paris)",
    "vu_le": "2026-11-27"
@@ -884,6 +727,33 @@
    }
   },
   {
+   "id": "qfap-124908",
+   "titre": "Kennedy Yanko. Ce qui nous rassemble",
+   "resume": "Artiste américaine de renom, Kennedy Yanko présente un ensemble inédit d’œuvres en regard des moulages de la Cité.",
+   "debut": "2026-10-16",
+   "fin": "2027-01-03",
+   "horaires": "Du vendredi 16 octobre 2026 au dimanche 03 janvier 2027 : jeudi de 11h00 à 21h00 lundi, mercredi, vendredi, samedi, dimanche de 11h00 à 19h00",
+   "lieu": "Cité de l'architecture et du patrimoine",
+   "adresse": "1, place du Trocadéro et du 11 Novembre, 75016 Paris",
+   "lat": 48.8629049988756,
+   "lon": 2.28834196100399,
+   "thematiques": [
+    "Art contemporain"
+   ],
+   "tarif": {
+    "type": "payant",
+    "detail": "De 0 à 13 euros.",
+    "prix_min": 13.0,
+    "reservation": true,
+    "billetterie": "https://billetterie.citedelarchitecture.fr/Exhibitions/Register?ID=88e54dde-aa8d-ed11-a2dd-b6a507c45f96"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/11/12/huge-db36fafb47c3d649e83d3f85d1e8c23c.jpg",
+   "lien": "https://www.paris.fr/evenements/kennedy-yanco-124908",
+   "accessible": true,
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-04"
+  },
+  {
    "id": "qfap-127436",
    "titre": "Kennedy Yanko. Ce qui nous rassemble",
    "resume": "Dans le cadre du programme dédié au dialogue entre l’architecture et l'art contemporain, la Cité de l’architecture et du patrimoine invite Kennedy Yanko, artiste américaine de premier plan, à investir ses espaces. Elle y présente un ensemble inédit de sculptures conçu en résonance avec les moulages de la galerie Carlu, offrant un regard contemporain sur cet espace.",
@@ -911,33 +781,6 @@
    "lien": "https://www.paris.fr/evenements/kennedy-yanko-ce-qui-nous-rassemble-127436",
    "source": "Que faire à Paris (Open Data Ville de Paris)",
    "vu_le": "2026-11-13"
-  },
-  {
-   "id": "qfap-124908",
-   "titre": "Kennedy Yanko. Ce qui nous rassemble",
-   "resume": "Artiste américaine de renom, Kennedy Yanko présente un ensemble inédit d’œuvres en regard des moulages de la Cité.",
-   "debut": "2026-10-16",
-   "fin": "2027-01-03",
-   "horaires": "Du vendredi 16 octobre 2026 au dimanche 03 janvier 2027 : jeudi de 11h00 à 21h00 lundi, mercredi, vendredi, samedi, dimanche de 11h00 à 19h00",
-   "lieu": "Cité de l'architecture et du patrimoine",
-   "adresse": "1, place du Trocadéro et du 11 Novembre, 75016 Paris",
-   "lat": 48.8629049988756,
-   "lon": 2.28834196100399,
-   "thematiques": [
-    "Art contemporain"
-   ],
-   "tarif": {
-    "type": "payant",
-    "detail": "De 0 à 13 euros.",
-    "prix_min": 13.0,
-    "reservation": true,
-    "billetterie": "https://billetterie.citedelarchitecture.fr/Exhibitions/Register?ID=88e54dde-aa8d-ed11-a2dd-b6a507c45f96"
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/12/huge-db36fafb47c3d649e83d3f85d1e8c23c.jpg",
-   "lien": "https://www.paris.fr/evenements/kennedy-yanco-124908",
-   "accessible": true,
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-12-04"
   },
   {
    "id": "qfap-113112",
@@ -2203,6 +2046,31 @@
    "vu_le": "2026-12-04"
   },
   {
+   "id": "qfap-130096",
+   "titre": "Living Stills — Une performance d’Olivier Saillard avec Axelle Doué",
+   "resume": "À l’occasion du finissage de l'exposition «PENN & FASHION», la MEP invite Olivier Saillard et Axelle Doué pour une performance inédite autour du corps, de la pose et de l’image photographique.",
+   "debut": "2027-01-16",
+   "fin": "2027-01-16",
+   "horaires": "Le samedi 16 janvier 2027 de 18h00 à 20h00",
+   "lieu": "Maison Européenne de la Photographie",
+   "adresse": "5/7 rue de fourcy, 75004 Paris",
+   "lat": 48.85508,
+   "lon": 2.359244,
+   "thematiques": [
+    "Photographie"
+   ],
+   "tarif": {
+    "type": "payant",
+    "detail": "La performance est accessible sans réservation préalable, au tarif du billet d’entrée à la MEP. &nbsp;Les visiteurs sont invités à se présenter directement devant la salle de la performance, au 3e étage.&nbsp; L’accès se fait dans la limite des places disponibles et selon l’ordre d’arrivée. Galeries",
+    "billetterie": "https://www.mep-fr.org/event/living-stills-une-performance-dolivier-saillard-avec-axelle-doue/"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/30/huge-8b9b33d8eaad39f9b1703f0aaf16bb24.jpg",
+   "lien": "https://www.paris.fr/evenements/living-stills-une-performance-d-olivier-saillard-avec-axelle-doue-130096",
+   "accessible": true,
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-31"
+  },
+  {
    "id": "qfap-129211",
    "titre": "Livres d'artistes : atelier \"Carnets d'ombre\"",
    "resume": "La médiathèque Marguerite Duras possède une collection de 400 livres d’artistes qui s’articule autour de pièces uniques, de tirages limités et d’éditions rares.",
@@ -2309,7 +2177,7 @@
    "resume": "Les 30 décembre, 9 et 16 janvier, profitez de nocturnes exceptionnelles pour parcourir autrement l'exposition « Remember Me ».",
    "debut": "2026-12-30",
    "fin": "2027-01-16",
-   "horaires": "Le samedi 16 janvier 2027 de 19h00 à 23h00 Le samedi 09 janvier 2027 de 19h00 à 23h00 Le mercredi 30 décembre 2026 de 19h00 à 23h00",
+   "horaires": "Le samedi 16 janvier 2027 de 19h00 à 23h00 Le samedi 09 janvier 2027 de 19h00 à 23h00",
    "lieu": "Bourse de commerce - Pinault Collection",
    "adresse": "2, rue de Viarmes, 75001 Paris",
    "lat": 48.8629459863822,
@@ -2361,7 +2229,7 @@
    "resume": "Un atelier textile en famille, à la découverte de la technique du \"punch needle\".",
    "debut": "2026-12-23",
    "fin": "2027-01-17",
-   "horaires": "Le dimanche 17 janvier 2027 de 16h00 à 18h00 Le dimanche 10 janvier 2027 de 16h00 à 18h00 Le dimanche 03 janvier 2027 de 16h00 à 18h00 Le mercredi 30 décembre 2026 de 10h30 à 12h30",
+   "horaires": "Le dimanche 17 janvier 2027 de 16h00 à 18h00 Le dimanche 10 janvier 2027 de 16h00 à 18h00 Le dimanche 03 janvier 2027 de 16h00 à 18h00",
    "lieu": "Musée Bourdelle",
    "adresse": "18, rue Antoine Bourdelle, 75015 Paris",
    "lat": 48.842975,
@@ -4472,32 +4340,6 @@
    "vu_le": "2026-12-30"
   },
   {
-   "id": "qfap-128209",
-   "titre": "Exposition : Matière du mouvement / Mouvement de la matière",
-   "resume": "Professeure de danse, chorégraphe, plasticienne, Nicole Gruyer, diplômée de l’Ecole Nationale Supérieure d’Art de Bourges, travaille sur un système de notation de danse inclusif. Comme la musique, la danse se lit, la danse s’écrit.",
-   "debut": "2027-01-30",
-   "fin": "2027-02-10",
-   "horaires": "Du samedi 30 janvier 2027 au mercredi 10 février 2027 : dimanche de 12h00 à 19h00 samedi de 13h00 à 20h00 lundi, mardi, mercredi, jeudi, vendredi de 16h00 à 20h00",
-   "lieu": "Galerie du Montparnasse",
-   "adresse": "55 rue de Montparnasse, 75014 Paris",
-   "lat": 48.842093,
-   "lon": 2.325682,
-   "thematiques": [
-    "Photographie",
-    "Art contemporain"
-   ],
-   "tarif": {
-    "type": "gratuit",
-    "detail": "Vernissage le Jeudi 4 Février de 18h30 à 21h.",
-    "prix_min": 0
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/26/huge-05da3478661c5746a351242ffe9ab655.jpg",
-   "lien": "https://www.paris.fr/evenements/exposition-matiere-du-mouvement-mouvement-de-la-matiere-128209",
-   "accessible": true,
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-12-28"
-  },
-  {
    "id": "qfap-124048",
    "titre": "RENVERSER LA TABLE avec Victoire Tuaillon – Comment désarmer ceux qui veulent la guerre ?",
    "resume": "Face à tous les malheurs du monde, le découragement nous guette. Vers quelles formes d’engagement et de militantisme faut-il se tourner si on veut agir pour un monde meilleur ? Est-il possible de militer sans violence et de lutter sans sectarisme ? A son micro, Victoire Tuaillon invite militant·es et chercheureuses à s’exprimer sans jargon ni tabous pour des enregistrements en public de son podcas",
@@ -5550,6 +5392,31 @@
    "vu_le": "2026-12-05"
   },
   {
+   "id": "qfap-130390",
+   "titre": "Seuils : exposition de Magdalena Pereyra",
+   "resume": "Magdalena Pereyra explore dans ses photographies les frontières entre espace public et espace intime : portes, fenêtres, vitrines, toits, bancs… autant de seuils où se croisent présences, absences, passages et reflets.",
+   "debut": "2027-01-05",
+   "fin": "2027-02-27",
+   "horaires": "Du mardi 05 janvier 2027 au samedi 27 février 2027 : mardi, mercredi, jeudi, vendredi, samedi de 13h00 à 18h00",
+   "lieu": "Bibliothèque Louise Walser-Gaillard",
+   "adresse": "26, rue Chaptal, 75009 Paris",
+   "lat": 48.881097,
+   "lon": 2.332299,
+   "thematiques": [
+    "Photographie",
+    "Sciences & nature"
+   ],
+   "tarif": {
+    "type": "gratuit",
+    "prix_min": 0
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/30/huge-8dc366a8a46f13113dde1753d9749ada.jpg",
+   "lien": "https://www.paris.fr/evenements/seuils-exposition-de-magdalena-pereyra-130390",
+   "accessible": true,
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-31"
+  },
+  {
    "id": "qfap-126898",
    "titre": "Trương Minh Quý | The See of Sadness",
    "resume": "À travers installations, objets trouvés et images en mouvement, Trương Minh Quý dévoile sa première exposition personnelle à la Galerie Bao.",
@@ -5634,6 +5501,31 @@
    "lien": "https://www.paris.fr/evenements/exposition-clemence-pollet-et-ses-petits-mondes-128692",
    "source": "Que faire à Paris (Open Data Ville de Paris)",
    "vu_le": "2026-12-03"
+  },
+  {
+   "id": "qfap-128304",
+   "titre": "Exposition des illustrations du conte «six et léo, une amitié incorrigible»",
+   "resume": "Venez découvrir un conte créé et illustré par les résidents de l'EHPAD Grenelle !",
+   "debut": "2026-11-03",
+   "fin": "2027-02-28",
+   "horaires": "Du mardi 03 novembre 2026 au dimanche 28 février 2027 : lundi, mardi, mercredi, jeudi, vendredi, samedi, dimanche de 11h00 à 18h00",
+   "lieu": "Ehpad Grenelle",
+   "adresse": "57 Rue Violet, 75015 Paris",
+   "lat": 48.8524758377758,
+   "lon": 2.29215672394133,
+   "thematiques": [
+    "Street art & BD",
+    "Jeunesse"
+   ],
+   "tarif": {
+    "type": "gratuit",
+    "prix_min": 0
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/11/25/huge-c97fd76c11168db40faa66962d2d329c.png",
+   "lien": "https://www.paris.fr/evenements/exposition-des-illustrations-du-conte-six-et-leo-une-amitie-incorrigible-128304",
+   "accessible": true,
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-11-27"
   },
   {
    "id": "qfap-128513",
@@ -5727,7 +5619,7 @@
    "resume": "Inspirez vous de l’univers de Zadkine pour créer votre propre planche dessinée.",
    "debut": "2026-11-28",
    "fin": "2027-02-28",
-   "horaires": "Le dimanche 28 février 2027 de 11h00 à 13h00 Le mercredi 17 février 2027 de 10h30 à 12h30 Le mardi 16 février 2027 de 10h30 à 12h30 Le mercredi 03 février 2027 de 14h30 à 16h30 Le samedi 23 janvier 2027 de 11h00 à 13h00 Le mercredi 06 janvier 2027 de 14h30 à 16h30 Le mercredi 30 décembre 2026 de 14h",
+   "horaires": "Le dimanche 28 février 2027 de 11h00 à 13h00 Le mercredi 17 février 2027 de 10h30 à 12h30 Le mardi 16 février 2027 de 10h30 à 12h30 Le mercredi 03 février 2027 de 14h30 à 16h30 Le samedi 23 janvier 2027 de 11h00 à 13h00 Le mercredi 06 janvier 2027 de 14h30 à 16h30",
    "lieu": "Musée Zadkine",
    "adresse": "100 bis, rue d'Assas, 75006 Paris",
    "lat": 48.843099,
