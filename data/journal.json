@@ -767,5 +767,15 @@
    "Seuils : exposition de Magdalena Pereyra",
    "Living Stills — Une performance d’Olivier Saillard avec Axelle Doué"
   ]
+ },
+ {
+  "jour": "2027-01-01",
+  "total": 327,
+  "ajoutees": 1,
+  "retirees": 15,
+  "api_ok": true,
+  "titres_ajoutes": [
+   "Exposition : Matière du mouvement / Mouvement de la matière"
+  ]
  }
 ]
