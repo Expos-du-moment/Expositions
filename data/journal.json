@@ -777,5 +777,13 @@
   "titres_ajoutes": [
    "Exposition : Matière du mouvement / Mouvement de la matière"
   ]
+ },
+ {
+  "jour": "2027-01-02",
+  "total": 327,
+  "ajoutees": 0,
+  "retirees": 0,
+  "api_ok": true,
+  "titres_ajoutes": []
  }
 ]

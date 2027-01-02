@@ -1,6 +1,6 @@
 {
- "genere": "2027-01-01T13:55:45+00:00",
- "jour": "2027-01-01",
+ "genere": "2027-01-02T12:36:30+00:00",
+ "jour": "2027-01-02",
  "api_ok": true,
  "total": 327,
  "par_tarif": {
@@ -9,9 +9,7 @@
   "payant": 176,
   "inconnu": 0
  },
- "nouvelles": [
-  "qfap-128209"
- ],
+ "nouvelles": [],
  "avec_affluence": 80,
  "expositions": [
   {
@@ -340,6 +338,33 @@
    }
   },
   {
+   "id": "qfap-124908",
+   "titre": "Kennedy Yanko. Ce qui nous rassemble",
+   "resume": "Artiste américaine de renom, Kennedy Yanko présente un ensemble inédit d’œuvres en regard des moulages de la Cité.",
+   "debut": "2026-10-16",
+   "fin": "2027-01-03",
+   "horaires": "Du vendredi 16 octobre 2026 au dimanche 03 janvier 2027 : jeudi de 11h00 à 21h00 lundi, mercredi, vendredi, samedi, dimanche de 11h00 à 19h00",
+   "lieu": "Cité de l'architecture et du patrimoine",
+   "adresse": "1, place du Trocadéro et du 11 Novembre, 75016 Paris",
+   "lat": 48.8629049988756,
+   "lon": 2.28834196100399,
+   "thematiques": [
+    "Art contemporain"
+   ],
+   "tarif": {
+    "type": "payant",
+    "detail": "De 0 à 13 euros.",
+    "prix_min": 13.0,
+    "reservation": true,
+    "billetterie": "https://billetterie.citedelarchitecture.fr/Exhibitions/Register?ID=88e54dde-aa8d-ed11-a2dd-b6a507c45f96"
+   },
+   "image": "https://cdn.paris.fr/qfapv4/2026/11/12/huge-db36fafb47c3d649e83d3f85d1e8c23c.jpg",
+   "lien": "https://www.paris.fr/evenements/kennedy-yanco-124908",
+   "accessible": true,
+   "source": "Que faire à Paris (Open Data Ville de Paris)",
+   "vu_le": "2026-12-04"
+  },
+  {
    "id": "qfap-127436",
    "titre": "Kennedy Yanko. Ce qui nous rassemble",
    "resume": "Dans le cadre du programme dédié au dialogue entre l’architecture et l'art contemporain, la Cité de l’architecture et du patrimoine invite Kennedy Yanko, artiste américaine de premier plan, à investir ses espaces. Elle y présente un ensemble inédit de sculptures conçu en résonance avec les moulages de la galerie Carlu, offrant un regard contemporain sur cet espace.",
@@ -367,33 +392,6 @@
    "lien": "https://www.paris.fr/evenements/kennedy-yanko-ce-qui-nous-rassemble-127436",
    "source": "Que faire à Paris (Open Data Ville de Paris)",
    "vu_le": "2026-11-13"
-  },
-  {
-   "id": "qfap-124908",
-   "titre": "Kennedy Yanko. Ce qui nous rassemble",
-   "resume": "Artiste américaine de renom, Kennedy Yanko présente un ensemble inédit d’œuvres en regard des moulages de la Cité.",
-   "debut": "2026-10-16",
-   "fin": "2027-01-03",
-   "horaires": "Du vendredi 16 octobre 2026 au dimanche 03 janvier 2027 : jeudi de 11h00 à 21h00 lundi, mercredi, vendredi, samedi, dimanche de 11h00 à 19h00",
-   "lieu": "Cité de l'architecture et du patrimoine",
-   "adresse": "1, place du Trocadéro et du 11 Novembre, 75016 Paris",
-   "lat": 48.8629049988756,
-   "lon": 2.28834196100399,
-   "thematiques": [
-    "Art contemporain"
-   ],
-   "tarif": {
-    "type": "payant",
-    "detail": "De 0 à 13 euros.",
-    "prix_min": 13.0,
-    "reservation": true,
-    "billetterie": "https://billetterie.citedelarchitecture.fr/Exhibitions/Register?ID=88e54dde-aa8d-ed11-a2dd-b6a507c45f96"
-   },
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/12/huge-db36fafb47c3d649e83d3f85d1e8c23c.jpg",
-   "lien": "https://www.paris.fr/evenements/kennedy-yanco-124908",
-   "accessible": true,
-   "source": "Que faire à Paris (Open Data Ville de Paris)",
-   "vu_le": "2026-12-04"
   },
   {
    "id": "qfap-113112",
@@ -852,7 +850,7 @@
    "resume": "KADIST présente Archives des invisibles, un projet de Joana Hadjithomas et Khalil Joreige. Réunissant des cinéastes et des artistes principalement issu·es du pourtour méditerranéen (Maroc, Algérie, Tunisie, Égypte, Liban, Palestine) et de France, ce premier volet, réalisé à l’occasion de la Saison Méditerranée 2026, prend la forme d’une exposition présentée à KADIST Paris du 10 octobre 2026 au 9 j",
    "debut": "2026-10-10",
    "fin": "2027-01-09",
-   "horaires": "Du samedi 10 octobre 2026 au samedi 09 janvier 2027 : samedi de 15h00 à 19h00 jeudi, vendredi de 11h00 à 19h00 mercredi de 10h00 à 18h00 Fermé du lundi 21 décembre 2026 au vendredi 01 janvier 2027",
+   "horaires": "Du samedi 10 octobre 2026 au samedi 09 janvier 2027 : samedi de 15h00 à 19h00 jeudi, vendredi de 11h00 à 19h00 mercredi de 10h00 à 18h00",
    "lieu": "KADIST",
    "adresse": "21, rue des Trois Frères, 75018 Paris",
    "lat": 48.8845490007124,
@@ -3214,7 +3212,7 @@
    "resume": "« L’été m’évoque une multitude de moments simples mais précieux mêlés à des souvenirs d’enfance : mon grand-père, à bord de son petit voilier, m’apprenant le nom des nuages, les parfums mêlés de résine et d’iode, la lumière filtrant à travers les pins, les reflets dansant à la surface de l’eau. »",
    "debut": "2026-11-27",
    "fin": "2027-01-31",
-   "horaires": "Du vendredi 27 novembre 2026 au dimanche 31 janvier 2027 : dimanche de 11h00 à 19h30 lundi, mardi, jeudi, vendredi, samedi de 10h30 à 19h30 Fermé le vendredi 01 janvier 2027",
+   "horaires": "Du vendredi 27 novembre 2026 au dimanche 31 janvier 2027 : dimanche de 11h00 à 19h30 lundi, mardi, jeudi, vendredi, samedi de 10h30 à 19h30",
    "lieu": "Artazart",
    "adresse": "83 quai de Valmy, 75010 Paris",
    "lat": 48.8726920023899,
@@ -5575,7 +5573,7 @@
    "resume": "Peintre majeur de l'École de Paris aujourd'hui largement méconnu, le tchèque Georges Kars retrouve toute sa place au mahJ dans cette première grande rétrospective depuis plus de quarante ans.",
    "debut": "2026-10-15",
    "fin": "2027-03-14",
-   "horaires": "Du jeudi 15 octobre 2026 au dimanche 14 mars 2027 : mercredi de 11h00 à 21h00 samedi, dimanche de 10h00 à 19h00 mardi, jeudi, vendredi de 11h00 à 18h00 Fermé le vendredi 01 janvier 2027",
+   "horaires": "Du jeudi 15 octobre 2026 au dimanche 14 mars 2027 : mercredi de 11h00 à 21h00 samedi, dimanche de 10h00 à 19h00 mardi, jeudi, vendredi de 11h00 à 18h00",
    "lieu": "Musée d'Art et d'Histoire du Judaïsme",
    "adresse": "71 Rue du Temple, 75004 Paris",
    "lat": 48.8610102,
